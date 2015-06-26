@@ -7,6 +7,7 @@ A collection of projects using MkDocs. Please add more!
 - [Django REST Framework](http://www.django-rest-framework.org/).
 - [Mechanická matematika](http://user.mendelu.cz/marik/mechmat/)
 - [Jellly Load Testing](http://jellly.io/)
+- [osquery](https://github.com/facebook/osquery)
 
 ## Integrating JavaScript libraries
 
