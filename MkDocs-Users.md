@@ -8,6 +8,7 @@ A collection of projects using MkDocs. Please add more!
 - [Mechanická matematika](http://user.mendelu.cz/marik/mechmat/)
 - [Jellly Load Testing](http://jellly.io/)
 - [osquery](https://github.com/facebook/osquery)
+- [GlusterFS](https://github.com/gluster/glusterdocs)
 
 ## Integrating JavaScript libraries
 
