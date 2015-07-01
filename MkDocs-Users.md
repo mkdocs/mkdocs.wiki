@@ -9,6 +9,7 @@ A collection of projects using MkDocs. Please add more!
 - [Jellly Load Testing](http://jellly.io/)
 - [osquery](https://github.com/facebook/osquery)
 - [GlusterFS](https://github.com/gluster/glusterdocs)
+- [Grafana](https://github.com/grafana/grafana)
 
 ## Integrating JavaScript libraries
 
