@@ -14,6 +14,7 @@ A collection of projects using MkDocs. Please add more!
 - [pyspider](https://github.com/binux/pyspider)
 - [angular-gantt](https://github.com/angular-gantt/angular-gantt)
 - [netmq](https://github.com/zeromq/netmq)
+- [echo](https://github.com/labstack/echo/blob/master/website/mkdocs.yml)
 
 
 ## Integrating JavaScript libraries
