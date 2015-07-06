@@ -11,6 +11,7 @@ A collection of projects using MkDocs. Please add more!
 - [GlusterFS](https://github.com/gluster/glusterdocs)
 - [Grafana](https://github.com/grafana/grafana)
 - [docker-py](https://github.com/docker/docker-py)
+- [pyspider](https://github.com/binux/pyspider)
 
 ## Integrating JavaScript libraries
 
