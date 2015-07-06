@@ -13,6 +13,7 @@ A collection of projects using MkDocs. Please add more!
 - [docker-py](https://github.com/docker/docker-py)
 - [pyspider](https://github.com/binux/pyspider)
 - [angular-gantt](https://github.com/angular-gantt/angular-gantt)
+- [netmq](https://github.com/zeromq/netmq)
 
 
 ## Integrating JavaScript libraries
