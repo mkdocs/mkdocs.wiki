@@ -5,16 +5,16 @@ A collection of projects using MkDocs. Please add more!
 ## Projects using MkDocs
 
 - [Django REST Framework](http://www.django-rest-framework.org/).
-- [Mechanická matematika](http://user.mendelu.cz/marik/mechmat/)
-- [Jellly Load Testing](https://doc.jellly.io/)
-- [osquery](https://github.com/facebook/osquery)
-- [GlusterFS](https://github.com/gluster/glusterdocs)
-- [Grafana](https://github.com/grafana/grafana)
-- [docker-py](https://github.com/docker/docker-py)
-- [pyspider](https://github.com/binux/pyspider)
-- [angular-gantt](https://github.com/angular-gantt/angular-gantt)
-- [netmq](https://github.com/zeromq/netmq)
-- [echo](https://github.com/labstack/echo/blob/master/website/mkdocs.yml)
+- [Mechanická matematika](http://user.mendelu.cz/marik/mechmat/index-en/) - Documentation about mechanical calculators.
+- [osquery](https://github.com/facebook/osquery) - SQL based operating system instrumentation by Facebook
+- [GlusterFS](https://github.com/gluster/glusterdocs) - scalable network filesystem
+- [Grafana](https://github.com/grafana/grafana) - A Graphite & InfluxDB Dashboard
+- [docker-py](https://github.com/docker/docker-py) - client for docker written in Python
+- [pyspider](https://github.com/binux/pyspider) - A Powerful Spider(Web Crawler) System in Python
+- [angular-gantt](https://github.com/angular-gantt/angular-gantt) - Gantt chart component for AngularJS
+- [netmq](https://github.com/zeromq/netmq) - C# implementation of ZeroMQ for .NET
+- [echo](https://github.com/labstack/echo/blob/master/website/mkdocs.yml) - A ￼micro web framework for Golang
+- [Drush](https://github.com/drush-ops/drush) - a command-line shell and scripting interface for Drupal
 
 
 ## Integrating JavaScript libraries
