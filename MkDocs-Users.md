@@ -12,6 +12,8 @@ A collection of projects using MkDocs. Please add more!
 - [Grafana](https://github.com/grafana/grafana)
 - [docker-py](https://github.com/docker/docker-py)
 - [pyspider](https://github.com/binux/pyspider)
+- [angular-gantt](https://github.com/angular-gantt/angular-gantt)
+
 
 ## Integrating JavaScript libraries
 
