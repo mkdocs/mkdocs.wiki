@@ -4,7 +4,7 @@ A collection of projects using MkDocs. Please add more!
 
 ## Projects using MkDocs
 
-- [Django REST Framework](http://www.django-rest-framework.org/).
+- [Django REST Framework](http://www.django-rest-framework.org/) - powerful and flexible toolkit that makes it easy to build Web APIs.
 - [Mechanická matematika](http://user.mendelu.cz/marik/mechmat/index-en/) - Documentation about mechanical calculators.
 - [osquery](https://github.com/facebook/osquery) - SQL based operating system instrumentation by Facebook
 - [GlusterFS](https://github.com/gluster/glusterdocs) - scalable network filesystem
