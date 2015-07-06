@@ -10,6 +10,7 @@ A collection of projects using MkDocs. Please add more!
 - [osquery](https://github.com/facebook/osquery)
 - [GlusterFS](https://github.com/gluster/glusterdocs)
 - [Grafana](https://github.com/grafana/grafana)
+- [docker-py](https://github.com/docker/docker-py)
 
 ## Integrating JavaScript libraries
 
