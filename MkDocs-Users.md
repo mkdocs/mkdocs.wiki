@@ -19,6 +19,6 @@ A collection of projects using MkDocs. Please add more!
 - [Pinax](https://github.com/pinax/pinax) - a Django-based platform for rapidly developing websites
 
 
-## Integrating JavaScript libraries
+## Examples and Demos
 
 - MkDocsPlus by [@bwmarrin](https://github.com/bwmarrin). [View Live.](http://bwmarrin.github.io/MkDocsPlus/) [View Source.](https://github.com/bwmarrin/MkDocsPlus)
