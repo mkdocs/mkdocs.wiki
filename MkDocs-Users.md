@@ -6,6 +6,7 @@ A collection of projects using MkDocs. Please add more!
 
 - [Django REST Framework](http://www.django-rest-framework.org/) - powerful and flexible toolkit that makes it easy to build Web APIs.
 - [Mechanická matematika](http://user.mendelu.cz/marik/mechmat/index-en/) - Documentation about mechanical calculators.
+- [Jellly Load Testing](https://doc.jellly.io/)
 - [osquery](https://github.com/facebook/osquery) - SQL based operating system instrumentation by Facebook
 - [GlusterFS](https://github.com/gluster/glusterdocs) - scalable network filesystem
 - [Grafana](https://github.com/grafana/grafana) - A Graphite & InfluxDB Dashboard
