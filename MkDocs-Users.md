@@ -15,6 +15,7 @@ A collection of projects using MkDocs. Please add more!
 - [netmq](https://github.com/zeromq/netmq) - C# implementation of ZeroMQ for .NET
 - [echo](https://github.com/labstack/echo/blob/master/website/mkdocs.yml) - A ￼micro web framework for Golang
 - [Drush](https://github.com/drush-ops/drush) - a command-line shell and scripting interface for Drupal
+- [Pinax](https://github.com/pinax/pinax) - a Django-based platform for rapidly developing websites
 
 
 ## Integrating JavaScript libraries
