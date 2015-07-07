@@ -21,4 +21,4 @@ A collection of projects using MkDocs. Please add more!
 
 ## Examples and Demos
 
-- MkDocsPlus by [@bwmarrin](https://github.com/bwmarrin). [View Live.](http://bwmarrin.github.io/MkDocsPlus/) [View Source.](https://github.com/bwmarrin/MkDocsPlus)
+- MkDocsPlus, integrating JavaScript libraries, by [@bwmarrin](https://github.com/bwmarrin). [View Live.](http://bwmarrin.github.io/MkDocsPlus/) [View Source.](https://github.com/bwmarrin/MkDocsPlus)
