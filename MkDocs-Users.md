@@ -21,7 +21,7 @@ A collection of projects using MkDocs. Please add more!
 
 ## Examples and Demos
 
-- **MkDocsPlus**, integrating JavaScript libraries, by [@bwmarrin](https://github.com/bwmarrin). [View Live.](http://bwmarrin.github.io/MkDocsPlus/) [View Source.](https://github.com/bwmarrin/MkDocsPlus)
+- **MkDocsPlus**, integrating JavaScript libraries, by [@siacn](https://github.com/siacn). [View Live.](http://bwmarrin.github.io/MkDocsPlus/) [View Source.](https://github.com/siacn/MkDocsPlus)
 
 - **Bootstrap snippets**, (a shorter version of bootstrap documentation and examples for web developers) by George Suba. [View Live.](http://docs.topfreelancer.co.uk/bootstrap-docs/)
 
