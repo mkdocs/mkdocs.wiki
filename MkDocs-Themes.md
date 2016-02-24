@@ -1,7 +1,7 @@
 This page contains a list of external MkDocs themes.
 
 ## [Cinder][cinder-link]
-![MkDocs Cinder][cinder-image]][cinder-link]
+[![MkDocs Cinder][cinder-image]][cinder-link]
 
 [cinder-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-cinder.png
 [cinder-link]: https://github.com/chrissimpkins/cinder
