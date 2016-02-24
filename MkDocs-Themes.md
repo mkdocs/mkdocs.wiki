@@ -6,14 +6,30 @@ This page contains a list of external MkDocs themes.
 [cinder-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-cinder.png
 [cinder-link]: https://github.com/chrissimpkins/cinder
 
-## [Material](https://github.com/squidfunk/mkdocs-material)
-![MkDocs Material](https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-material.png)
 
-## [Alabaster](https://github.com/iamale/mkdocs-alabaster)
-![MkDocs Alabaster](https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-alabaster.png)
+## [Material][material-link]
+[![MkDocs Material][material-image]][material-link]
 
-## [Bootswatch](https://github.com/mkdocs/mkdocs-bootswatch)
-![MkDocs Material](https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootswatch.png)
+[material-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-material.png
+[material-link]: https://github.com/squidfunk/mkdocs-material
 
-## [Bootstrap](https://github.com/mkdocs/mkdocs-bootstrap)
-![MkDocs Material](https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootstrap.png)
+
+## [Alabaster][alabaster-link]
+[![MkDocs Alabaster][alabaster-image]][alabaster-link]
+
+[alabaster-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-alabaster.png
+[alabaster-link]: https://github.com/iamale/mkdocs-alabaster
+
+
+## [Bootswatch][bootswatch-link]
+[![MkDocs Bootswatch][bootswatch-image]][bootswatch-link]
+
+[bootswatch-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootswatch.png
+[bootswatch-link]: https://github.com/mkdocs/mkdocs-bootswatch
+
+
+## [Bootstrap][bootstrap-link]
+[![MkDocs Bootstrap][bootstrap-image]][bootstrap-link]
+
+[bootswatch-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootswatch.png
+[bootswatch-link]: https://github.com/mkdocs/mkdocs-bootswatch
