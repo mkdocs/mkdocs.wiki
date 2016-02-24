@@ -1,6 +1,13 @@
 Welcome to the MkDocs wiki! This is a community resource and contains links and information that would be interesting to MkDocs users.
 
-- [MkDocs Themes](https://github.com/mkdocs/mkdocs/wiki/MkDocs-Themes)
-- [MkDocs Users](https://github.com/mkdocs/mkdocs/wiki/MkDocs-Users)
-- [Project Roadmap](https://github.com/mkdocs/mkdocs/wiki/Project-roadmap)
-- [Theme Ideas](https://github.com/mkdocs/mkdocs/wiki/Theme-Ideas)
+## [MkDocs Themes](https://github.com/mkdocs/mkdocs/wiki/MkDocs-Themes)
+A collection of gorgeous third party themes built for MkDocs. Try them out, add your own!
+
+## [MkDocs Users](https://github.com/mkdocs/mkdocs/wiki/MkDocs-Users)
+MkDocs has a large and diverse set of users. This is a small list of some of our users that want to be listed. Feel free to add yourself!
+
+## [Theme Ideas](https://github.com/mkdocs/mkdocs/wiki/Theme-Ideas)
+A collection of ideas that could be used to create new MkDocs themes.
+
+## [Project Roadmap](https://github.com/mkdocs/mkdocs/wiki/Project-roadmap)
+The original project roadmap.
