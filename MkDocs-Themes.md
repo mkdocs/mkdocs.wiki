@@ -31,5 +31,5 @@ This page contains a list of external MkDocs themes.
 ## [Bootstrap][bootstrap-link]
 [![MkDocs Bootstrap][bootstrap-image]][bootstrap-link]
 
-[bootswatch-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootswatch.png
-[bootswatch-link]: https://github.com/mkdocs/mkdocs-bootswatch
+[bootstrap-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootswatch.png
+[bootstrap-link]: https://github.com/mkdocs/mkdocs-bootstrap
