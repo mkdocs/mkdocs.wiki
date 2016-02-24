@@ -1,7 +1,16 @@
 This page contains a list of external themes:
 
-- [Bootswatch](https://github.com/mkdocs/mkdocs-bootswatch)
-- [Bootstrap](https://github.com/mkdocs/mkdocs-bootstrap)
-- [Cinder](https://github.com/chrissimpkins/cinder)
-- [Alabaster](https://github.com/iamale/mkdocs-alabaster)
-- [Material](https://github.com/squidfunk/mkdocs-material)
+## [Alabaster](https://github.com/iamale/mkdocs-alabaster)
+![MkDocs Alabaster](https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-alabaster.png)
+
+## [Cinder](https://github.com/chrissimpkins/cinder)
+![MkDocs Cinder](https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-cinder.png)
+
+## [Material](https://github.com/squidfunk/mkdocs-material)
+![MkDocs Material](https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-material.png)
+
+## [Bootswatch](https://github.com/mkdocs/mkdocs-bootswatch)
+![MkDocs Material](https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootswatch.png)
+
+## [Bootstrap](https://github.com/mkdocs/mkdocs-bootstrap)
+![MkDocs Material](https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootstrap.png)
