@@ -1,7 +1,10 @@
 This page contains a list of external MkDocs themes.
 
-## [Cinder](https://github.com/chrissimpkins/cinder)
-![MkDocs Cinder](https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-cinder.png)
+## [Cinder][cinder-link]
+![MkDocs Cinder][cinder-image]][cinder-link]
+
+[cinder-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-cinder.png
+[cinder-link]: https://github.com/chrissimpkins/cinder
 
 ## [Material](https://github.com/squidfunk/mkdocs-material)
 ![MkDocs Material](https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-material.png)
