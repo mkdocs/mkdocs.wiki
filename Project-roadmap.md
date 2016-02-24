@@ -1,5 +1,3 @@
-# Project roadmap
-
 Note: This hasn't been updated since 2014, but remains as documentation for the original project goals.
 
 This is a rough roadmap for the project, to serve as a guide of it's intended scope & audience...
