@@ -1,4 +1,4 @@
-This page contains a list of external MkDocs themes.
+This page contains a list of external MkDocs themes. 
 
 ## [Cinder][cinder-link]
 [![MkDocs Cinder][cinder-image]][cinder-link]
