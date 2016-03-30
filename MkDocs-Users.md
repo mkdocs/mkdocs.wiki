@@ -18,6 +18,7 @@ A collection of projects using MkDocs. Please add more!
 - [Drush](https://github.com/drush-ops/drush) - a command-line shell and scripting interface for Drupal
 - [Pinax](https://github.com/pinax/pinax) - a Django-based platform for rapidly developing websites
 - [ButterflyNet](https://github.com/SunDwarf/ButterflyNet) - An asyncronous network framework for Python3.4+
+- [Awesome Python](http://awesome-python.com/) - A curated list of awesome Python frameworks, libraries and software
 
 ## Examples and Demos
 
