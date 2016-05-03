@@ -33,3 +33,9 @@ This page contains a list of external MkDocs themes.
 
 [bootstrap-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootstrap.png
 [bootstrap-link]: https://github.com/mkdocs/mkdocs-bootstrap
+
+## [PSinder][psinder-link]
+[![MkDocs PSinder][psinder-image]][psinder-link]
+
+[psinder-image]: https://raw.githubusercontent.com/michaeltlombardi/mkdocs-psinder/master/mkdocs-psinder.png
+[psinder-link]: https://github.com/michaeltlombardi/mkdocs-psinder
