@@ -20,6 +20,11 @@ This page contains a list of external MkDocs themes.
 [alabaster-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-alabaster.png
 [alabaster-link]: https://github.com/iamale/mkdocs-alabaster
 
+## [PSinder][psinder-link]
+[![MkDocs PSinder][psinder-image]][psinder-link]
+
+[psinder-image]: https://raw.githubusercontent.com/michaeltlombardi/mkdocs-psinder/master/mkdocs-psinder.png
+[psinder-link]: https://github.com/michaeltlombardi/mkdocs-psinder
 
 ## [Bootswatch][bootswatch-link]
 [![MkDocs Bootswatch][bootswatch-image]][bootswatch-link]
@@ -27,15 +32,8 @@ This page contains a list of external MkDocs themes.
 [bootswatch-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootswatch.png
 [bootswatch-link]: https://github.com/mkdocs/mkdocs-bootswatch
 
-
 ## [Bootstrap][bootstrap-link]
 [![MkDocs Bootstrap][bootstrap-image]][bootstrap-link]
 
 [bootstrap-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootstrap.png
 [bootstrap-link]: https://github.com/mkdocs/mkdocs-bootstrap
-
-## [PSinder][psinder-link]
-[![MkDocs PSinder][psinder-image]][psinder-link]
-
-[psinder-image]: https://raw.githubusercontent.com/michaeltlombardi/mkdocs-psinder/master/mkdocs-psinder.png
-[psinder-link]: https://github.com/michaeltlombardi/mkdocs-psinder
