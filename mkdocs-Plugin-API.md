@@ -1,0 +1,1 @@
+GitHub issue #206 provides some insight into a long planned plugin API. The design and requirements for this API should be stated here.
