@@ -17,5 +17,6 @@ Plugins.setConvertMarkdown(MyMarkdownConvertFunction)
 Plugins.setWatcher(MyWatcher)
 ```
 
+This class or list of functions could be named 'plugins.py` and just live next to the mkdocs.yml, if it is there it is loaded, otherwise just use the defaults.
 
 
