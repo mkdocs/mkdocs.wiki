@@ -24,11 +24,13 @@ Note that registering a plugin does not activate it. Like with themes, it only m
 
 To activate a plugin, the user needs to add it to their config file as an item in the list of `plugins`. A `plugin` item may be one of either a string or an associative array (YAML's key value construct, Python dict). If a string, that string must be the name of a registered (and installed) Plugin with no config settings. If an associative array, The array must have one key which is the plugins name (as registered via an entry_point).  The value would be another associative array of keys and value config settings specific to the plugin. For example:
 
+```yaml
 plugins:
     - asimpleplugin
     - fancyplugin:
         setting1: some value
         setting2: other value
+```
 
 Plugins will be expected to supply validation for their config settings. The existing config validation may need to be modified to allow nested `Config` classes for this to work.
 
