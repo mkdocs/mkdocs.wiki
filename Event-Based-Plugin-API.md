@@ -38,3 +38,13 @@ While plugins may be able to access the entire config (and alter values via post
 
 Plugins work by registering callables with an event. During the build process, MkDocs will come upon events during different stages and call out to the registered callables (passing the config, globals, page, etc) and those callables can modify and return the passed objects. The events available would be (a work in progress):
 
+event       | vars   | Possible usage
+----------- | ------ | --------------
+pre-config  | ??     | project wide preprossesing
+post-config | config | Alter config or prepossessing based on config values
+pre-build   | config, global template vars, global nav | Alter global nav, template vars, etc.
+pre-page    | config, template, context | Alter single page and/or template
+post-page   | config, rendered template | Page specific post-processing
+post-build  | config | project wide postprocessing
+
+The specific events may need some work. For example, is the pre/post-page events enough or should we also have pre/post-template events specific to template rendering?
