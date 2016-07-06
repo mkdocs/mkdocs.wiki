@@ -44,6 +44,8 @@ event       | vars   | Possible usage
 ----------- | ------ | --------------
 pre-config  | ??     | project wide preprossesing
 post-config | config | Alter config or prepossessing based on config values
+pre-nav     | config, nav-item | Alter/intercept a nav item's creation
+post-nav    | config, nav-item, global nav (so far) | Alter a just created nav item
 pre-build   | config, global template vars, global nav | Alter global nav, template vars, etc.
 pre-page    | config, template, context | Alter single page and/or template
 post-page   | config, rendered template | Page specific post-processing
