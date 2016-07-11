@@ -1,35 +1,44 @@
 ## Proposal
 
-This is a proposal for a Plugin API based on events.
+This is a proposal for a Plugin API based on events. This is a living document.
 
 ### Plugin Registration
 
-Each Plugin would be packaged as a separate Python lib (distributed on PyPI) and would register as a Plugin via a setuptools entry_point (like [themes do][1] now). Perhaps something like:
+Plugins would be packaged as Python libs (distributed on PyPI separate from MkDocs) and each would register as a Plugin via a setuptools entry_point (like [themes do][1] now). Add the following to your `setup.py` script:
 
 [1]: http://www.mkdocs.org/user-guide/custom-themes/#package-layout
 
 ```py
 entry_points={
     'mkdocs.plugins': [
-        'pluginname = some_plugin',
+        'pluginname = path.to.some_plugin:SomePluginClass',
     ]
 }
 ```
 
-The `pluginname` would be the name used by users (in the config file) and `some_plugin` would be the importable plugin itself (perhaps a module or class??).
+The `pluginname` would be the name used by users (in the config file) and `path.to.some_plugin:SomePluginClass` would be the importable plugin itself (`from path.to.some_plugin import SomePluginClass`) where `SomePluginClass` is the class which defines the plugin behavior. Naturally, multiple Plugin classes could exist in the same module. Simply define each as a separate entry_point.
+
+```py
+entry_points={
+    'mkdocs.plugins': [
+        'featureA = path.to.my_plugins:PluginA',
+        'featureB = path.to.my_plugins:PluginB'
+    ]
+}
+```
 
 Note that registering a plugin does not activate it. Like with themes, it only makes MkDocs aware of it. The user still needs to tell MkDocs to use if via the config.
 
 ### Activating Plugins
 
-To activate a plugin, the user needs to add it to their config file as an item in the list of `plugins`. A `plugin` item may be one of either a string or an associative array (YAML's key value construct, Python dict). If a string, that string must be the name of a registered (and installed) Plugin with no config settings. If an associative array, The array must have one key which is the plugins name (as registered via an entry_point).  The value would be another associative array of keys and value config settings specific to the plugin. For example:
+To activate a plugin, the user needs to add it to their config file as an item in the list of `plugins`. A `plugin` item may be one of either a string or an associative array (YAML's key value construct, Python dict). If a string, that string must be the name of a registered (and installed) Plugin with no config settings. If an associative array, The array must have one key which is the plugin's name (as registered via an entry_point).  The value would be another associative array of key and value config settings specific to the plugin. For example:
 
 ```yaml
 plugins:
     - asimpleplugin
     - fancyplugin:
-        setting1: some value
-        setting2: other value
+        setting_1: some value
+        setting_2: other value
 ```
 
 Plugins will be expected to supply validation for their config settings. The existing config validation may need to be modified to allow nested `Config` classes for this to work.
@@ -52,3 +61,23 @@ post-page   | config, rendered template | Page specific post-processing
 post-build  | config | project wide postprocessing
 
 The specific events may need some work. For example, is the pre/post-page events enough or should we also have pre/post-template events specific to template rendering?
+
+### Implementation
+
+A base `Plugin` class will be defined by MkDocs which each plugin should subclass. On init, the class would accept the plugin specific settings as arguments and call user defined validation (via a scheme defined in the subclass) on the settings. MkDocs will store an instance of each Plugin in a list (probably replacing the `plugins` config with the list of instances, just like it replaces the list of pages with `Page` instances). The order of the plugins as they are defined in the config is retained, which may matter in some cases.
+
+Each class would also have one or more "events" defined, which would be called by MkDocs in order (the order they are listed in the config) from the appropriate point in MkDocs' execution path. Each "event" would be defined as a method on the subclass which accepted the required keywords (and `**kwargs` to future-proof it).
+
+```py
+class MyPlugin(mkdocs.Plugin):
+    config_scheme = (
+        ('setting_1', mkdocs.config_options.Type(mkdocs.utils.string_types)),
+        ('setting_2', mkdocs.config_options.Dir(default='foo', exists=True)),
+    )
+
+    def on_pre_page(self, **kwargs):
+        # implement your `pre_page` event here ...
+
+    def on_post_page(self, **kwargs):
+        # implement your `post-page` event here ...
+```
