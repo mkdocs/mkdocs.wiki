@@ -82,7 +82,7 @@ class MyPlugin(mkdocs.Plugin):
         # implement your `post-page` event here ...
 ```
 
-In the event that we include theme support for plugins (a theme can provide its own template -- see [this comment][1]), then an attribute on the class could be used to set the dir. The default would be `None` for no theme support.
+In the event that we include theme support for plugins (a theme can provide its own template -- see [this comment][1]), then an attribute on the class could be used to set the dir (relative to the location of the module where the class is defined). The default would be `None` for no theme support.
 
 [1]: https://github.com/mkdocs/mkdocs/issues/206#issuecomment-229203486
 
