@@ -92,3 +92,66 @@ class MyPlugin(mkdocs.Plugin):
     theme_dir = 'path/to/theme/dir/'
     ...
 ```
+
+### Proof of Concept
+
+Following is a (untested) proof of concept of what a complete plugin might look like. This plugin would be a "deploy script" which would replace the existing gh-deploy command. It assumes a (currently nonexistent) library called `gh_deploy` to keep the example simple. As the `deploy` event would be fired after a build is complete during the new `deploy` command, the plugin would look something like this:
+
+#### `setup.py`
+
+```python
+from setuptools import setup
+
+setup(
+    name='mkdocs2ghpages',
+    version='1.0',
+    description='Deploy MkDocs projects to Github Pages',
+    author='John Doe',
+    author_email='jdoe@example.com',
+    url='https://example.com/mkdocs_ghpages',
+    py_modules=['m2ghp'],
+    install_requires = ['mkdocs>=1.0', gh_deploy],
+    entry_points={
+        'mkdocs.plugins': [
+            '2ghpages = mghp:GhPagesPlugin',
+        ]
+    }
+)
+```
+
+#### `m2ghp.py`
+
+```python
+import mkdocs
+import gh_deploy
+
+class GhPagesPlugin(mkdocs.BasePlugin):
+    config_scheme = (
+        ('remote_branch', config_options.Type(utils.string_types, default='gh-pages')),
+        ('remote_name', config_options.Type(utils.string_types, default='origin')),
+    )
+
+    def on_deploy(self, **kwargs):
+        gh_deploy.gh_deploy(config['site_dir'], self.remote_name, self.remote_branch)
+
+```
+
+That's it. Naturally the `on_deploy` method for most situations would actually be more complex that that. The entire (imaginary) `gh_deploy` function called above could be implemented as the `on_deploy` method itself.
+
+#### The Users `mkdocs.yml` config would look like this:
+
+```yml
+site_name: Marshmallow Generator
+plugins:
+    - 2ghpages:
+        remote_name: gh-pages
+        remote_name: origin
+```
+
+Actually, as that just uses the defaults, it could look like this instead:
+
+```yml
+site_name: Marshmallow Generator
+plugins:
+    - 2ghpages
+```
