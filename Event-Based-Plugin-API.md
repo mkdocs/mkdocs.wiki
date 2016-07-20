@@ -132,7 +132,7 @@ class GhPagesPlugin(mkdocs.BasePlugin):
     )
 
     def on_deploy(self, **kwargs):
-        gh_deploy.gh_deploy(config['site_dir'], self.remote_name, self.remote_branch)
+        gh_deploy.gh_deploy(config['site_dir'], self.config['remote_name'], self.config['remote_branch'])
 
 ```
 
