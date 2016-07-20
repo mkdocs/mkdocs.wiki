@@ -108,7 +108,7 @@ setup(
     description='Deploy MkDocs projects to Github Pages',
     author='John Doe',
     author_email='jdoe@example.com',
-    url='https://example.com/mkdocs_ghpages',
+    url='https://example.com/mkdocs2ghpages',
     py_modules=['m2ghp'],
     install_requires = ['mkdocs>=1.0', 'gh_deploy'],
     entry_points={
@@ -127,8 +127,8 @@ import gh_deploy
 
 class GhPagesPlugin(mkdocs.BasePlugin):
     config_scheme = (
-        ('remote_branch', config_options.Type(utils.string_types, default='gh-pages')),
-        ('remote_name', config_options.Type(utils.string_types, default='origin')),
+        ('remote_branch', mkdocs.config_options.Type(mkdocs.utils.string_types, default='gh-pages')),
+        ('remote_name', mkdocs.config_options.Type(mkdocs.utils.string_types, default='origin')),
     )
 
     def on_deploy(self, **kwargs):
