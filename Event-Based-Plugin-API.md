@@ -110,7 +110,7 @@ setup(
     author_email='jdoe@example.com',
     url='https://example.com/mkdocs_ghpages',
     py_modules=['m2ghp'],
-    install_requires = ['mkdocs>=1.0', gh_deploy],
+    install_requires = ['mkdocs>=1.0', 'gh_deploy'],
     entry_points={
         'mkdocs.plugins': [
             '2ghpages = mghp:GhPagesPlugin',
