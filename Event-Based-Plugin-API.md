@@ -51,7 +51,6 @@ Plugins work by registering callables with an event. During the build process, M
 
 event       | vars   | Possible usage
 ----------- | ------ | --------------
-pre-config  | ??     | project wide preprossesing
 post-config | config | Alter config or prepossessing based on config values
 pre-nav     | config, nav-item | Alter/intercept a nav item's creation
 post-nav    | config, nav-item, global nav (so far) | Alter a just created nav item
@@ -59,6 +58,8 @@ pre-build   | config, global template vars, global nav | Alter global nav, templ
 pre-page    | config, template, context | Alter single page and/or template
 post-page   | config, rendered template | Page specific post-processing
 post-build  | config | project wide postprocessing
+deploy      | config | provide a deploy script (only fired from deploy command)
+pre-serve   | config, server_instance | add addition files/dirs to watcher (only fired from serve command)
 
 The specific events may need some work. For example, is the pre/post-page events enough or should we also have pre/post-template events specific to template rendering?
 
