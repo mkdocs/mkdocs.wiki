@@ -131,7 +131,7 @@ class GhPagesPlugin(mkdocs.BasePlugin):
         ('remote_name', mkdocs.config_options.Type(mkdocs.utils.string_types, default='origin')),
     )
 
-    def on_deploy(self, **kwargs):
+    def on_deploy(self, config, **kwargs):
         gh_deploy.gh_deploy(config['site_dir'], self.config['remote_name'], self.config['remote_branch'])
 
 ```
