@@ -113,7 +113,7 @@ setup(
     install_requires = ['mkdocs>=1.0', 'gh_deploy'],
     entry_points={
         'mkdocs.plugins': [
-            '2ghpages = mghp:GhPagesPlugin',
+            '2ghpages = m2ghp:GhPagesPlugin',
         ]
     }
 )
