@@ -29,3 +29,40 @@ Submitted by @grbd in [#821](https://github.com/mkdocs/mkdocs/issues/821).
 >     extra_css:
 >         - css/highlight-fix.css
 >         - css/highlight-custom.css
+
+## Add Support for Checkbox Lists
+
+As suggest in [#748](https://github.com/mkdocs/mkdocs/issues/748)
+
+Install the Pymdown [Tasklist Extension](http://facelessuser.github.io/pymdown-extensions/extensions/tasklist/)
+
+```bash
+pip install pymdown-extensions
+```
+
+Enable the extension in your `mkdown.yml` config file:
+
+```yaml
+markdown_extensions:
+    - pymdownx.tasklist
+```
+
+Add some CSS to style your task lists by creating a `css/custom.css` file:
+
+```CSS
+.task-list-item {
+  list-style-type: none;
+}
+
+.task-list-item input {
+  margin: 0 4px 0.25em -20px;
+  vertical-align: middle;
+}
+```
+
+And add that file to your `mkdocs.yml` config file:
+
+```
+extra_css:
+    - css/custom.css
+```
