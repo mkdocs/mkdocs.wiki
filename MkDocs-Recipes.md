@@ -30,6 +30,10 @@ Submitted by @grbd in [#821](https://github.com/mkdocs/mkdocs/issues/821).
 >         - css/highlight-fix.css
 >         - css/highlight-custom.css
 
+## Replace JavaScript code highlighting with Pygments
+
+See [#1019](https://github.com/mkdocs/mkdocs/issues/1019). **TODO:** Flesh this out...
+
 ## Add Support for Checkbox Lists
 
 As suggest in [#748](https://github.com/mkdocs/mkdocs/issues/748)
