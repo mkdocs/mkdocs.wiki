@@ -1,8 +1,8 @@
-A collection of user submitted snippets to customize your MkDocs site in various ways. Please add you own.
+A collection of user submitted snippets to customize your MkDocs site in various ways. Please add your own.
 
 ## Dark Theme Syntax Higlighting
 
-Submitted by @grbd in #821.
+Submitted by @grbd in [#821](https://github.com/mkdocs/mkdocs/issues/821).
 
 > First create a css file to remove the border and make the background transparent for code blocks, this is needed for dark themes.
 
