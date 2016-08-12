@@ -3,6 +3,9 @@ Welcome to the MkDocs wiki! This is a community resource and contains links and 
 ## [MkDocs Themes](https://github.com/mkdocs/mkdocs/wiki/MkDocs-Themes)
 A collection of gorgeous third party themes built for MkDocs. Try them out, add your own!
 
+## [MkDocs Recipes](https://github.com/mkdocs/mkdocs/wiki/MkDocs-Recipes)
+A collection of user submitted snippets to customize your MkDocs site in various ways. Please add you own.
+
 ## [MkDocs Users](https://github.com/mkdocs/mkdocs/wiki/MkDocs-Users)
 MkDocs has a large and diverse set of users. This is a small list of some of our users that want to be listed. Feel free to add yourself!
 
