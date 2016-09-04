@@ -70,3 +70,28 @@ And add that file to your `mkdocs.yml` config file:
 extra_css:
     - css/custom.css
 ```
+
+## Associate github page with current mkdoc page
+
+Add an extra js to enable: when click the "git" button, go to the github page corresponding with current page.
+It is like a wiki page -- when you want to modify something, go to do it.
+
+add extra.js in your `docs` dir like below:
+```
+$(document).ready(function(){
+    var repo = 'http://github.com/<your github account>/<your repo name>/edit/master/docs'
+    var t1 = window.location.pathname
+    if (t1=='/'){
+        var url = git + '/index.md'
+    }else{
+        var url = git+t1.substr(0, t1.length-1)+'.md'
+    }   
+    a_git = $('[href="https://github.com/<your github account>/<your repo name>"]')
+    a_git.attr('href', url).attr('target', '_blank')
+})
+```
+
+modify `mkdocs.yml` to enable:
+```
+extra_javascript: [extra.js]
+```
