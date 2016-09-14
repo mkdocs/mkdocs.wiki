@@ -79,12 +79,13 @@ It is like a wiki page -- when you want to modify something, go to do it.
 add extra.js in your `docs` dir like below:
 ```
 $(document).ready(function(){
-    var repo = 'http://github.com/<your github account>/<your repo name>/edit/master/docs'
+    var git = 'http://github.com/<your github account>/<your repo name>/edit/master/docs'
     var t1 = window.location.pathname
+    var url = null
     if (t1=='/'){
-        var url = git + '/index.md'
+        url = git + '/index.md'
     }else{
-        var url = git+t1.substr(0, t1.length-1)+'.md'
+        url = git+t1.substr(0, t1.length-1)+'.md'
     }   
     a_git = $('[href="https://github.com/<your github account>/<your repo name>"]')
     a_git.attr('href', url).attr('target', '_blank')
