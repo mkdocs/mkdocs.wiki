@@ -1,6 +1,6 @@
 A collection of user submitted snippets to customize your MkDocs site in various ways. Please add your own.
 
-## Dark Theme Syntax Higlighting
+# Dark Theme Syntax Higlighting
 
 Submitted by @grbd in [#821](https://github.com/mkdocs/mkdocs/issues/821).
 
@@ -30,11 +30,11 @@ Submitted by @grbd in [#821](https://github.com/mkdocs/mkdocs/issues/821).
 >         - css/highlight-fix.css
 >         - css/highlight-custom.css
 
-## Replace JavaScript code highlighting with Pygments
+# Replace JavaScript code highlighting with Pygments
 
 See [#1019](https://github.com/mkdocs/mkdocs/issues/1019). **TODO:** Flesh this out...
 
-## Add Support for Checkbox Lists
+# Add Support for Checkbox Lists
 
 As suggest in [#748](https://github.com/mkdocs/mkdocs/issues/748)
 
@@ -71,7 +71,7 @@ extra_css:
     - css/custom.css
 ```
 
-## Associate github page with current mkdoc page
+# Associate github page with current mkdoc page
 
 Add an extra js to enable: when click the "git" button, go to the github page corresponding with current page.
 It is like a wiki page -- when you want to modify something, go to do it.
@@ -97,7 +97,7 @@ modify `mkdocs.yml` to enable:
 extra_javascript: [extra.js]
 ```
 
-## Remove the "Table of Contents" sidebar from the `mkdocs` theme.
+# Remove the "Table of Contents" sidebar from the `mkdocs` theme.
 
 __Note:__ This only works on version 0.16 or later.
 
