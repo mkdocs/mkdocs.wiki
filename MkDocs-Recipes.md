@@ -96,3 +96,30 @@ modify `mkdocs.yml` to enable:
 ```
 extra_javascript: [extra.js]
 ```
+
+## Remove the "Table of Contents" sidebar from the `mkdocs` theme.
+
+__Note:__ This only works on version 0.16 or later.
+
+Adjacent to your `mkdocs.yml` config file and the `docs` directory, add a new directory `custom_theme` (or whatever name you choose). Then edit the `mkdocs.yml` file to point to it:
+
+```yml
+theme: mkdocs
+theme_dir : custom_theme
+```
+
+Note that we need to explicitly name the parent theme (via `theme: mkdocs`) or MkDocs will assume a complete theme is contained in the `theme_dir`. Instead we will only be overriding a small part of the parent theme.
+
+Finally, create a new file `custom_theme/main.html` and add the following to it:
+
+```django
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="col-md-12" role="main">{% include "content.html" %}</div>
+{% endblock %}
+```
+
+That's it. The new `content` block will replace the [`content` block][cb] defined in the `mkdocs` theme with one which does not insert the TOC. Note that if you are using a different theme than the `mkdocs` theme, the above may need to be adapted to work with your theme.
+
+[cb]: https://github.com/mkdocs/mkdocs/blob/432b0cdeeed5050ca4745f23636682631b399eb5/mkdocs/themes/mkdocs/base.html#L63-L66
