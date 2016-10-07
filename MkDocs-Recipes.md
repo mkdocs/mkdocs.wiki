@@ -1,5 +1,11 @@
 A collection of user submitted snippets to customize your MkDocs site in various ways. Please add your own.
 
+* [Dark Theme Syntax Higlighting](#dark-theme-syntax-higlighting)
+* [Replace JavaScript code highlighting with Pygments](#replace-javascript-code-highlighting-with-pygments)
+* [Add Support for Checkbox Lists](#add-support-for-checkbox-lists)
+* [Associate github page with current mkdoc page](#associate-github-page-with-current-mkdoc-page)
+* [Remove the "Table of Contents" sidebar from the `mkdocs` theme](#remove-the-table-of-contents-sidebar-from-the-mkdocs-theme)
+
 # Dark Theme Syntax Higlighting
 
 Submitted by @grbd in [#821](https://github.com/mkdocs/mkdocs/issues/821).
