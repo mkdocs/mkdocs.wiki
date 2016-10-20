@@ -21,7 +21,7 @@ class MyLoader:
         return MkdocsResponse()
 ```
 
-## Registrater loaders
+## Register loaders
 
 ```python
 # setup.py
