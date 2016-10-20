@@ -1,5 +1,3 @@
-# Loaders Based Plugin API
-
 ## Proposal
 
 This is a proposal for a Plugin API based on loaders.
