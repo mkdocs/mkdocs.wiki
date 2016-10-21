@@ -1,6 +1,6 @@
 ## Proposal
 
-This is a proposal for a Plugin API based on loaders.
+This is a proposal for a Plugin API based on loaders. Loader is used for convert raw files into html content.
 
 ## Create loader
 
@@ -66,6 +66,42 @@ class MarkdownLoader:
 
     def load(page):
         # some code of origin _build_page
+        pass
+```
+
+## Example
+
+A autodoc loader.   
+Live Demo: http://restaction.readthedocs.io/zh_CN/latest/api/
+
+### Usage
+
+docs/api.autodoc
+
+```
+mkdocs_autodoc
+mkdocs_autodoc::Demo
+```
+
+mkdocs.yml
+
+```yaml
+site_name: Demo
+pages:
+  - Home: index.md
+  - API: api.autodoc
+```
+
+### Loader
+
+```python
+class AutodocLoader:
+    def accept(self, filename):
+        # accept *.autodoc file
+        pass
+
+    def load(page):
+        # parse *.autodoc file, generate html content
         pass
 ```
 
