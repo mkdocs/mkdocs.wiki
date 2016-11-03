@@ -5,7 +5,7 @@ A collection of user submitted snippets to customize your MkDocs site in various
 * [Add Support for Checkbox Lists](#add-support-for-checkbox-lists)
 * [Associate github page with current mkdoc page](#associate-github-page-with-current-mkdoc-page)
 * [Remove the "Table of Contents" sidebar from the `mkdocs` theme](#remove-the-table-of-contents-sidebar-from-the-mkdocs-theme)
-* [Lightbox Add-on using `theme_dir`](#lightbox-add-on-using-theme-dir)
+* [Lightbox Add-on using `theme_dir`](#lightbox-add-on-using-theme_dir)
 
 # Dark Theme Syntax Higlighting
 
