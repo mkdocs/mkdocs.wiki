@@ -5,6 +5,7 @@ A collection of user submitted snippets to customize your MkDocs site in various
 * [Add Support for Checkbox Lists](#add-support-for-checkbox-lists)
 * [Associate github page with current mkdoc page](#associate-github-page-with-current-mkdoc-page)
 * [Remove the "Table of Contents" sidebar from the `mkdocs` theme](#remove-the-table-of-contents-sidebar-from-the-mkdocs-theme)
+* [Lightbox Add-on using `theme_dir`](#lightbox-add-on-using-theme-dir)
 
 # Dark Theme Syntax Higlighting
 
@@ -129,3 +130,10 @@ Finally, create a new file `custom_theme/main.html` and add the following to it:
 That's it. The new `content` block will replace the [`content` block][cb] defined in the `mkdocs` theme with one which does not insert the TOC. Note that if you are using a different theme than the `mkdocs` theme, the above may need to be adapted to work with your theme.
 
 [cb]: https://github.com/mkdocs/mkdocs/blob/432b0cdeeed5050ca4745f23636682631b399eb5/mkdocs/themes/mkdocs/base.html#L63-L66
+
+# Lightbox Add-on using `theme_dir`
+
+See the [example repo] for a complete working example. Details are provided in the [README].
+
+[example repo]: https://github.com/waylan/mkdocs-theme_dir-example
+[README]: https://github.com/waylan/mkdocs-theme_dir-example#an-example-mkdocs-custom-theme_dir
