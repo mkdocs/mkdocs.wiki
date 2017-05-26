@@ -37,3 +37,9 @@ This page contains a list of external MkDocs themes.
 
 [bootstrap-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootstrap.png
 [bootstrap-link]: https://github.com/mkdocs/mkdocs-bootstrap
+
+## [Windmill][windmill-link]
+[![MkDocs Windmill][windmill-image]][windmill-link]
+
+[windmill-image]: https://raw.githubusercontent.com/gristlabs/mkdocs-windmill/master/screenshot.png?
+[windmill-link]: https://github.com/gristlabs/mkdocs-windmill
