@@ -43,3 +43,10 @@ This page contains a list of external MkDocs themes.
 
 [windmill-image]: https://raw.githubusercontent.com/gristlabs/mkdocs-windmill/master/screenshot.png?
 [windmill-link]: https://github.com/gristlabs/mkdocs-windmill
+
+
+## [docSkimmer][docskimmer-link]
+[![MkDocs docSkimmer][docskimmer-image]][docskimmer-link]
+
+[docskimmer-image]: https://raw.githubusercontent.com/hfagerlund/mkdocs-docskimmer/master/screenshots/mkdocs-docskimmer.png
+[docskimmer-link]: https://github.com/hfagerlund/mkdocs-docskimmer
