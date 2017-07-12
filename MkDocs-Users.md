@@ -14,13 +14,14 @@ A collection of projects using MkDocs. Please add more!
 - [pyspider](https://github.com/binux/pyspider) - A Powerful Spider(Web Crawler) System in Python
 - [angular-gantt](https://github.com/angular-gantt/angular-gantt) - Gantt chart component for AngularJS
 - [netmq](https://github.com/zeromq/netmq) - C# implementation of ZeroMQ for .NET
+- [WildBeast](https://github.com/TheSharks/WildBeast) - A Discord bot for Node.JS
 - [echo](https://github.com/labstack/echo/blob/master/website/mkdocs.yml) - A ￼micro web framework for Golang
 - [Drush](https://github.com/drush-ops/drush) - a command-line shell and scripting interface for Drupal
 - [Pinax](https://github.com/pinax/pinax) - a Django-based platform for rapidly developing websites
 - [ButterflyNet](https://github.com/SunDwarf/ButterflyNet) - An asyncronous network framework for Python3.4+
 - [Awesome Python](http://awesome-python.com/) - A curated list of awesome Python frameworks, libraries and software
 - [Nebula Container Orchestrator](http://nebula.readthedocs.io/en/latest/) - A Docker orchestration tool designed to manage massive scale distributed clusters 
-- [Hifumi](http://github.com/hifumibot/hifumibot) - A multifunctional Discord bot written in Python
+- [Hifumi](https://github.com/hifumibot/hifumibot) - A multifunctional Discord bot written in Python
 
 ## Examples and Demos
 
