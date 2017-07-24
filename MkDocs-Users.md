@@ -21,7 +21,6 @@ A collection of projects using MkDocs. Please add more!
 - [ButterflyNet](https://github.com/SunDwarf/ButterflyNet) - An asyncronous network framework for Python3.4+
 - [Awesome Python](http://awesome-python.com/) - A curated list of awesome Python frameworks, libraries and software
 - [Nebula Container Orchestrator](http://nebula.readthedocs.io/en/latest/) - A Docker orchestration tool designed to manage massive scale distributed clusters 
-- [Hifumi](https://github.com/hifumibot/hifumibot) - A multifunctional Discord bot written in Python
 
 ## Examples and Demos
 
