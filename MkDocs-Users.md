@@ -4,7 +4,7 @@ A collection of projects using MkDocs. Please add more!
 
 ## Projects using MkDocs
 
-- [Hifumi](https://github.com/hifumibot/hifumibot) - A multifuncional and useful bot for Discord written in Python ([https://docs.hifumibot.xyz/](docs)]
+- [Hifumi](https://github.com/hifumibot/hifumibot) - A multifuncional and useful bot for Discord written in Python ([https://docs.hifumibot.xyz/](docs))
 - [Django REST Framework](http://www.django-rest-framework.org/) - powerful and flexible toolkit that makes it easy to build Web APIs.
 - [Mechanická matematika](http://user.mendelu.cz/marik/mechmat/index-en/) - Documentation about mechanical calculators.
 - [Jellly Load Testing](https://doc.jellly.io/)
