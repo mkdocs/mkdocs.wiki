@@ -21,7 +21,8 @@ A collection of projects using MkDocs. Please add more!
 - [Pinax](https://github.com/pinax/pinax) - a Django-based platform for rapidly developing websites
 - [ButterflyNet](https://github.com/SunDwarf/ButterflyNet) - An asyncronous network framework for Python3.4+
 - [Awesome Python](http://awesome-python.com/) - A curated list of awesome Python frameworks, libraries and software
-- [Nebula Container Orchestrator](http://nebula.readthedocs.io/en/latest/) - A Docker orchestration tool designed to manage massive scale distributed clusters 
+- [Nebula Container Orchestrator](http://nebula.readthedocs.io/en/latest/) - A Docker orchestration tool designed to manage massive scale distributed clusters
+- [Bot Dev(ibot)](https://github.com/botsdev/docs) - A Discord bot that helps user with making their own bots. written in Discord.py.
 
 ## Examples and Demos
 
