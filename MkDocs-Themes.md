@@ -44,6 +44,11 @@ This page contains a list of external MkDocs themes.
 [windmill-image]: https://raw.githubusercontent.com/gristlabs/mkdocs-windmill/master/screenshot.png?
 [windmill-link]: https://github.com/gristlabs/mkdocs-windmill
 
+## [Windmill Dark][windmill-dark-link]
+[![MkDocs Windmill Dark][windmill-dark-image]][windmill-dark-link]
+
+[windmill-dark-image]:https://i.imgur.com/Tp8mYWj.png
+[windmill-dark-link]: https://github.com/noraj1337/mkdocs-windmill-dark
 
 ## [docSkimmer][docskimmer-link]
 [![MkDocs docSkimmer][docskimmer-image]][docskimmer-link]
