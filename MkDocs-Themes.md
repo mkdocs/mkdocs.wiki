@@ -1,18 +1,4 @@
-This page contains a list of external MkDocs themes. 
-
-## [Cinder][cinder-link]
-[![MkDocs Cinder][cinder-image]][cinder-link]
-
-[cinder-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-cinder.png
-[cinder-link]: https://github.com/chrissimpkins/cinder
-
-
-## [Material][material-link]
-[![MkDocs Material][material-image]][material-link]
-
-[material-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-material.png
-[material-link]: https://github.com/squidfunk/mkdocs-material
-
+This page contains a list of some external MkDocs themes.  All these and more can be installed via pip.
 
 ## [Alabaster][alabaster-link]
 [![MkDocs Alabaster][alabaster-image]][alabaster-link]
@@ -20,23 +6,34 @@ This page contains a list of external MkDocs themes.
 [alabaster-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-alabaster.png
 [alabaster-link]: https://github.com/iamale/mkdocs-alabaster
 
-## [PSinder][psinder-link]
-[![MkDocs PSinder][psinder-image]][psinder-link]
+## [Cinder][cinder-link]
+[![MkDocs Cinder][cinder-image]][cinder-link]
 
-[psinder-image]: https://raw.githubusercontent.com/michaeltlombardi/mkdocs-psinder/master/mkdocs-psinder.png
-[psinder-link]: https://github.com/michaeltlombardi/mkdocs-psinder
+[cinder-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-cinder.png
+[cinder-link]: https://github.com/chrissimpkins/cinder
 
-## [Bootswatch][bootswatch-link]
-[![MkDocs Bootswatch][bootswatch-image]][bootswatch-link]
+## [Cluster][Cluster-link]
 
-[bootswatch-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootswatch.png
-[bootswatch-link]: https://github.com/mkdocs/mkdocs-bootswatch
+[Cluster-link]: http://pythonhosted.org/mkdocs-cluster/
+No screenshot available
 
-## [Bootstrap][bootstrap-link]
-[![MkDocs Bootstrap][bootstrap-image]][bootstrap-link]
+## [docSkimmer][docskimmer-link] 
+[![MkDocs docSkimmer][docskimmer-image]][docskimmer-link]
 
-[bootstrap-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootstrap.png
-[bootstrap-link]: https://github.com/mkdocs/mkdocs-bootstrap
+[docskimmer-image]: https://raw.githubusercontent.com/hfagerlund/mkdocs-docskimmer/master/screenshots/mkdocs-docskimmer.png
+[docskimmer-link]: https://github.com/hfagerlund/mkdocs-docskimmer
+
+## [Material][material-link]
+[![MkDocs Material][material-image]][material-link]
+
+[material-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-material.png
+[material-link]: https://github.com/squidfunk/mkdocs-material
+
+## [ReadTheDocs-Dropdown][ReadTheDocs-Dropdown-Link]
+[![ReadTheDocs-Dropdown][ReadTheDocs-Dropdown-image]][ReadTheDocs-Dropdown-Link]
+
+[ReadTheDocs-Dropdown-image]: https://github.com/cjsheets/mkdocs-rtd-dropdown/raw/master/docs/img/example.png
+[ReadTheDocs-Dropdown-Link]: https://github.com/cjsheets/mkdocs-rtd-dropdown
 
 ## [Windmill][windmill-link]
 [![MkDocs Windmill][windmill-image]][windmill-link]
@@ -50,8 +47,21 @@ This page contains a list of external MkDocs themes.
 [windmill-dark-image]:https://i.imgur.com/Tp8mYWj.png
 [windmill-dark-link]: https://github.com/noraj1337/mkdocs-windmill-dark
 
-## [docSkimmer][docskimmer-link]
-[![MkDocs docSkimmer][docskimmer-image]][docskimmer-link]
+# Broken themes on .17.x +
+## [Bootstrap][bootstrap-link] (Broken on MkDocs .17.x, use 16.x)
+[![MkDocs Bootstrap][bootstrap-image]][bootstrap-link]
 
-[docskimmer-image]: https://raw.githubusercontent.com/hfagerlund/mkdocs-docskimmer/master/screenshots/mkdocs-docskimmer.png
-[docskimmer-link]: https://github.com/hfagerlund/mkdocs-docskimmer
+[bootstrap-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootstrap.png
+[bootstrap-link]: https://github.com/mkdocs/mkdocs-bootstrap
+
+## [Bootswatch][bootswatch-link] (Broken on MkDocs .17.x, use 16.x)
+[![MkDocs Bootswatch][bootswatch-image]][bootswatch-link]
+
+[bootswatch-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootswatch.png
+[bootswatch-link]: https://github.com/mkdocs/mkdocs-bootswatch
+
+## [PSinder][psinder-link] (Broken on MkDocs .17.x, use .16.x)
+[![MkDocs PSinder][psinder-image]][psinder-link]
+
+[psinder-image]: https://raw.githubusercontent.com/michaeltlombardi/mkdocs-psinder/master/mkdocs-psinder.png
+[psinder-link]: https://github.com/michaeltlombardi/mkdocs-psinder
