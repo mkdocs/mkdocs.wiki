@@ -26,7 +26,7 @@ No screenshot available
 ## [Material][material-link]
 [![MkDocs Material][material-image]][material-link]
 
-[material-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-material.png
+[material-image]: https://squidfunk.github.io/mkdocs-material/assets/images/material.png
 [material-link]: https://github.com/squidfunk/mkdocs-material
 
 ## [ReadTheDocs-Dropdown][ReadTheDocs-Dropdown-Link]
