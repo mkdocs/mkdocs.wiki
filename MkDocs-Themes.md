@@ -47,14 +47,13 @@ No screenshot available
 [windmill-dark-image]:https://i.imgur.com/Tp8mYWj.png
 [windmill-dark-link]: https://github.com/noraj1337/mkdocs-windmill-dark
 
-# Broken themes on .17.x +
-## [Bootstrap][bootstrap-link] (Broken on MkDocs .17.x, use 16.x)
+## [Bootstrap][bootstrap-link]
 [![MkDocs Bootstrap][bootstrap-image]][bootstrap-link]
 
 [bootstrap-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootstrap.png
 [bootstrap-link]: https://github.com/mkdocs/mkdocs-bootstrap
 
-## [Bootswatch][bootswatch-link] (Broken on MkDocs .17.x, use 16.x)
+## [Bootswatch][bootswatch-link]
 [![MkDocs Bootswatch][bootswatch-image]][bootswatch-link]
 
 [bootswatch-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootswatch.png
