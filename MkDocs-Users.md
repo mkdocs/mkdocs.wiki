@@ -5,6 +5,7 @@ A collection of projects using MkDocs. Please add more!
 ## Projects using MkDocs
 
 - [Bastion](https://github.com/TheBastionBot/Bastion) - A multipurpose Discord bot. *Add Bastion to Discord and give awesome perks to your server.* [[home](https://bastionbot.org), [docs](https://docs.bastionbot.org)]
+- [Pokédex API](https://pokedevs.bastionbot.org/) - A updated & full-featured Pokédex API, based on the Pokémon series, to feed all your Pokémon needs.
 - [Hifumi](https://github.com/hifumibot/hifumibot) - A multifuncional and useful bot for Discord written in Python ([docs](http://docs.hifumibot.xyz/))
 - [Django REST Framework](http://www.django-rest-framework.org/) - powerful and flexible toolkit that makes it easy to build Web APIs.
 - [Mechanická matematika](http://user.mendelu.cz/marik/mechmat/index-en/) - Documentation about mechanical calculators.
