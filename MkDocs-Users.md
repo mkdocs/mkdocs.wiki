@@ -26,6 +26,7 @@ A collection of projects using MkDocs. Please add more!
 - [Nebula Container Orchestrator](http://nebula.readthedocs.io/en/latest/) - A Docker orchestration tool designed to manage massive scale distributed clusters
 - [Bot Dev(ibot)](https://github.com/botsdev/docs) - A Discord bot that helps user with making their own bots. written in Discord.py.
 - [code.kx.com](http://code.kx.com) – kdb+ and q documentation for [Kx Systems, Inc.](https://kx.com) 
+- [OpenFLUID community](https://community.openfluid-project.org/) - Community docs for the [OpenFLUID modelling platform](https://www.openfluid-project.org/) for landscapes and environment systems
 
 ## Examples and Demos
 
