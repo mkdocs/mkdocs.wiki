@@ -24,7 +24,7 @@ A collection of projects using MkDocs. Please add more!
 - [ButterflyNet](https://github.com/SunDwarf/ButterflyNet) - An asyncronous network framework for Python3.4+
 - [Awesome Python](http://awesome-python.com/) - A curated list of awesome Python frameworks, libraries and software
 - [Nebula Container Orchestrator](http://nebula.readthedocs.io/en/latest/) - A Docker orchestration tool designed to manage massive scale distributed clusters
-- [Bot Dev(ibot)](https://github.com/botsdev/docs) - A Discord bot that helps user with making their own bots. written in Discord.py.
+- [Lorian](https://github.com/lorian-bot/docs) - A Discord bot for Python
 - [code.kx.com](http://code.kx.com) – kdb+ and q documentation for [Kx Systems, Inc.](https://kx.com) 
 - [OpenFLUID community](https://community.openfluid-project.org/) - Community docs for the [OpenFLUID modelling platform](https://www.openfluid-project.org/) for landscapes and environment systems
 
