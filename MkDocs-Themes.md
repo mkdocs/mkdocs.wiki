@@ -61,6 +61,12 @@ No screenshot available
 [bootswatch-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-bootswatch.png
 [bootswatch-link]: https://github.com/mkdocs/mkdocs-bootswatch
 
+## [Bootstrap386][bootstrap386-link]
+[![MkDocs Bootstrap386][bootstrap386-image]][bootstrap386-link]
+
+[bootstrap386-image]: https://raw.githubusercontent.com/lramage94/mkdocs-bootstrap386/master/img/screenshot.png
+[bootstrap386-link]: https://github.com/lramage94/mkdocs-bootstrap386
+
 ## [PSinder][psinder-link] (Broken on MkDocs .17.x, use .16.x)
 [![MkDocs PSinder][psinder-image]][psinder-link]
 
