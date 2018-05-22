@@ -15,7 +15,7 @@ A collection of user submitted snippets to customize your MkDocs site in various
 
 ```css
 li.toctree-l2 > a:link,
-li.toctree-l2 > a:visited{
+li.toctree-l2 > a:visited {
   font-weight: bold;
   color: #404040
 }
