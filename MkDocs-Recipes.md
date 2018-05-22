@@ -10,6 +10,8 @@ A collection of user submitted snippets to customize your MkDocs site in various
 
 # Bold H2 titles in the menu
 
+Submitted by [@yassinphilip](https://github.com/yassinphilip).
+
 - Add a [custom css](http://www.mkdocs.org/user-guide/configuration/#extra_css)
 - Then in this CSS, add
 
