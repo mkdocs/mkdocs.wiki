@@ -19,11 +19,13 @@ Submitted by [@yPhil](https://github.com/yassinphilip).
 li.toctree-l2 > a:link,
 li.toctree-l2 > a:visited {
   font-weight: bold;
-  color: #404040
+  color: #404040;
+  margin-left: -6px;
 }
+
 ```
 
-Then, all the H2/level two "`## Chapter title`" entries will be bold in the side menu, clearly identifying the chapters of your text.
+Then, all the H2/level two "`## Chapter title`" entries will be more clearly identified as actual chapters of your text.
 
 # Dark Theme Syntax Higlighting
 
