@@ -21,7 +21,7 @@ li.toctree-l2 > a:visited {
 }
 ```
 
-Then, all the H2/level two "`##`" entries will be bold in the side menu, clearly identifying the chapters of your text.
+Then, all the H2/level two "`## Chapter title`" entries will be bold in the side menu, clearly identifying the chapters of your text.
 
 # Dark Theme Syntax Higlighting
 
