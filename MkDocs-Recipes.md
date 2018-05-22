@@ -1,6 +1,6 @@
 A collection of user submitted snippets to customize your MkDocs site in various ways. Please add your own.
 
-* [Bold H2 in the menu](#dark-theme-syntax-higlighting)
+* [Bold H2s in the menu](#bold-h2-titles-in-the-menu)
 * [Dark Theme Syntax Higlighting](#dark-theme-syntax-higlighting)
 * [Replace JavaScript code highlighting with Pygments](#replace-javascript-code-highlighting-with-pygments)
 * [Add Support for Checkbox Lists](#add-support-for-checkbox-lists)
@@ -8,7 +8,7 @@ A collection of user submitted snippets to customize your MkDocs site in various
 * [Remove the "Table of Contents" sidebar from the `mkdocs` theme](#remove-the-table-of-contents-sidebar-from-the-mkdocs-theme)
 * [Lightbox Add-on using `theme_dir`](#lightbox-add-on-using-theme_dir)
 
-# Bold H2 in the menu
+# Bold H2 titles in the menu
 
 - Add a [custom css](http://www.mkdocs.org/user-guide/configuration/#extra_css)
 - Then in this CSS, add
