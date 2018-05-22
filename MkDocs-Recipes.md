@@ -13,9 +13,13 @@ A collection of user submitted snippets to customize your MkDocs site in various
 - Add a [custom css](http://www.mkdocs.org/user-guide/configuration/#extra_css)
 - Then in this CSS, add
 
-`li.toctree-l2 > a {`
-    `font-weight: bold !important;`
-`}`
+```css
+li.toctree-l2 > a:link,
+li.toctree-l2 > a:visited{
+  font-weight: bold;
+  color: #404040
+}
+```
 
 Then, all the H2/level two "`##`" entries will be bold in the side menu, clearly identifying the chapters of your text.
 
