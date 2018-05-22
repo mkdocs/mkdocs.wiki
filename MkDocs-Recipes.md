@@ -1,11 +1,23 @@
 A collection of user submitted snippets to customize your MkDocs site in various ways. Please add your own.
 
+* [Bold H2 in the menu](#dark-theme-syntax-higlighting)
 * [Dark Theme Syntax Higlighting](#dark-theme-syntax-higlighting)
 * [Replace JavaScript code highlighting with Pygments](#replace-javascript-code-highlighting-with-pygments)
 * [Add Support for Checkbox Lists](#add-support-for-checkbox-lists)
 * [Associate github page with current mkdoc page](#associate-github-page-with-current-mkdoc-page)
 * [Remove the "Table of Contents" sidebar from the `mkdocs` theme](#remove-the-table-of-contents-sidebar-from-the-mkdocs-theme)
 * [Lightbox Add-on using `theme_dir`](#lightbox-add-on-using-theme_dir)
+
+# Bold H2 in the menu
+
+- Add a [custom css](http://www.mkdocs.org/user-guide/configuration/#extra_css)
+- Then in this CSS, add
+
+    li.toctree-l2 > a {
+      font-weight: bold !important;
+    }
+
+Then, all the H2/level two "`##`" entries will be bold in the side menu, clearly identifying the chapters of your text.
 
 # Dark Theme Syntax Higlighting
 
