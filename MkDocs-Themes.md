@@ -64,8 +64,8 @@ No screenshot available
 ## [Bootstrap386][bootstrap386-link]
 [![MkDocs Bootstrap386][bootstrap386-image]][bootstrap386-link]
 
-[bootstrap386-image]: https://raw.githubusercontent.com/lramage94/mkdocs-bootstrap386/master/img/screenshot.png
-[bootstrap386-link]: https://github.com/lramage94/mkdocs-bootstrap386
+[bootstrap386-image]: https://gitlab.com/lramage94/mkdocs-bootstrap386/raw/master/img/screenshot.png
+[bootstrap386-link]: https://gitlab.com/lramage94/mkdocs-bootstrap386
 
 ## [PSinder][psinder-link] (Broken on MkDocs .17.x, use .16.x)
 [![MkDocs PSinder][psinder-image]][psinder-link]
