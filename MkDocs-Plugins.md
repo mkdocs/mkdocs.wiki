@@ -1,10 +1,21 @@
 This page contains a list of some external MkDocs plugins.
 
-## [markdownextra](https://github.com/rosscdh/mkdocs-markdownextradata-plugin)
+## [markdownextradata](https://github.com/rosscdh/mkdocs-markdownextradata-plugin)
 *author:* Ross Crawford-d'Heureuse (github/rosscdh)
 
 Injects `mkdocs.yml->extra: *` variables into your markdown documents. Very powerful for things like `{{ client.name }}` or `<a href="{{ client.website }}"><img alt="{{ client.logo.alt }}" src="{{ client.logo.src }}" /></a>` in your markdown and not in the theme template.html files.
 
+## [macros](https://github.com/fralau/mkdocs_macros_plugin)
+
+*Expands on the excellent idea of markdownextradata plugin by @github/rosscdh*
+
+Brings the power of [jinja2](http://jinja.pocoo.org/docs/2.10/) to the markdown pages of a MkDocs website.
+ 
+Injects variables and macros into markdown pages, e.g. `{{ name }}`, `{{ client.website }}`, `{{ price(item, quantity) }}`. You can define the variables in `mkdocs.yml->extra`, and write your own macros as python functions in a `main.py` file in the website's files. Macros can be used to define your own extensions to markdown, e.g. ``{{ button('Download', 'your_url') }}``. Jinja2 variable declarations and constructs can be used within a page.
+
+This plugin is under development, but it is tested and it should probably work for you.
+
 ## [Hello Dolly]()
 
 A very basic MkDocs plugin which substitutes every occurrence of `{{dolly}}` in your documents with random lyrics from the song "Hello Dolly!".
+
