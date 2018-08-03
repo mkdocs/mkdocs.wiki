@@ -5,6 +5,7 @@ A collection of projects using MkDocs. Please add more!
 ## Projects using MkDocs
 
 - [angular-gantt](https://github.com/angular-gantt/angular-gantt) - Gantt chart component for AngularJS
+- [Awesome Home Assistant](https://www.awesome-ha.com) - A curated list of amazingly awesome Home Assistant resources.
 - [Awesome Python](http://awesome-python.com/) - A curated list of awesome Python frameworks, libraries and software
 - [Bastion](https://github.com/TheBastionBot/Bastion) - A multipurpose Discord bot. *Add Bastion to Discord and give awesome perks to your server.* [[home](https://bastionbot.org), [docs](https://docs.bastionbot.org)]
 - [ButterflyNet](https://github.com/SunDwarf/ButterflyNet) - An asyncronous network framework for Python3.4+
@@ -28,7 +29,6 @@ A collection of projects using MkDocs. Please add more!
 - [Pokédex API](https://pokedevs.bastionbot.org/) - A updated & full-featured Pokédex API, based on the Pokémon series, to feed all your Pokémon needs.
 - [pyspider](https://github.com/binux/pyspider) - A Powerful Spider(Web Crawler) System in Python
 - [WildBeast](https://github.com/TheSharks/WildBeast) - A Discord bot for Node.JS
-- [Awesome Home Assistant](https://www.awesome-ha.com) - A curated list of amazingly awesome Home Assistant resources.
 
 ## Examples and Demos
 
