@@ -28,6 +28,7 @@ A collection of projects using MkDocs. Please add more!
 - [Pokédex API](https://pokedevs.bastionbot.org/) - A updated & full-featured Pokédex API, based on the Pokémon series, to feed all your Pokémon needs.
 - [pyspider](https://github.com/binux/pyspider) - A Powerful Spider(Web Crawler) System in Python
 - [WildBeast](https://github.com/TheSharks/WildBeast) - A Discord bot for Node.JS
+- [Awesome Home Assistant)(https://www.awesome-ha.com) - A curated list of amazingly awesome Home Assistant resources.
 
 ## Examples and Demos
 
