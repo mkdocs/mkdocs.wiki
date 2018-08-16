@@ -1,7 +1,6 @@
 This page contains a list of some external MkDocs themes.  All these and more can be installed via pip.
 
 ## [Alabaster][alabaster-link]
-**0.16.x only!** See [#16](https://github.com/notpushkin/mkdocs-alabaster/issues/16).
 
 [![MkDocs Alabaster][alabaster-image]][alabaster-link]
 
