@@ -15,6 +15,11 @@ Injects variables and macros into markdown pages, e.g. `{{ name }}`, `{{ client.
 
 This plugin is under development, but it is tested and it should probably work for you.
 
+## [htmlproofer](https://github.com/manuzhang/mkdocs-htmlproofer-plugin)
+*author:* Manu Zhang
+
+This plugin validates URL in rendered html files.
+
 ## [Hello Dolly]()
 
 A very basic MkDocs plugin which substitutes every occurrence of `{{dolly}}` in your documents with random lyrics from the song "Hello Dolly!".
