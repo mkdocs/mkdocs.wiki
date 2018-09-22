@@ -29,6 +29,9 @@ A collection of projects using MkDocs. Please add more!
 - [Pokédex API](https://pokedevs.bastionbot.org/) - A updated & full-featured Pokédex API, based on the Pokémon series, to feed all your Pokémon needs.
 - [pyspider](https://github.com/binux/pyspider) - A Powerful Spider(Web Crawler) System in Python
 - [WildBeast](https://github.com/TheSharks/WildBeast) - A Discord bot for Node.JS
+- [Preuni1 - Capítulo 1](http://prolopes.net/02mkdocs/02mkdocs0002/cp001/) - About Sets and Numbers (Conjuntos e Conjuntos Numéricos)
+- [Preuni1 - Capítulo 2](http://prolopes.net/02mkdocs/02mkdocs0002/cp002/) - About Complex Numbers - Standard and Polar Forms (Números Complexos - Forma Algébrica e Forma Polar)
+- [MkDocs and Material Theme](http://prolopes.net/02mkdocs/02mkdocs0003/) - A Little Synopsis about these excellent tools
 
 ## Examples and Demos
 
