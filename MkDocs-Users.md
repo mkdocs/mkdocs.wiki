@@ -32,7 +32,7 @@ A collection of projects using MkDocs. Please add more!
 - [Preuni1 - Capítulo 1](http://prolopes.net/02mkdocs/02mkdocs0002/cp001/) - About Sets and Numbers (Conjuntos e Conjuntos Numéricos) - Em Português do Brasil
 - [Preuni1 - Capítulo 2](http://prolopes.net/02mkdocs/02mkdocs0002/cp002/) - About Complex Numbers - Standard and Polar Forms (Números Complexos - Forma Algébrica e Forma Polar) - Em Português do Brasil
 - [MkDocs and Material Theme](http://prolopes.net/02mkdocs/02mkdocs0003/) - A Little Synopsis about these excellent tools (Em Português do Brasil)
-- [Blog01](http://prolopes.net/02mkdocs/02mkdocs0001/) Blog01 é o primeiro (de vários) documento sequencial, dedicado a elencar questões matemáticas, todas resolvidas e comentadas.
+- [250s(01)](http://prolopes.net/02mkdocs/02mkdocs0001/) 250s(01) é um documento sequencial, dedicado a elencar questões matemáticas, todas resolvidas e comentadas, num total de 250(duzentas e cincoenta).
 
 ## Examples and Demos
 
