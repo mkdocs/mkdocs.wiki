@@ -12,7 +12,6 @@ A collection of projects using MkDocs. Please add more!
 - [CortexPlatform](https://docs.cortex-ag.com/en/) - A database platform (CortexPlatform) with a multi-model database (CortexDB) and standard web application to develop applications, use for big data and small data and agile database management. Also available: a free version for trial and non-commercial usage [website](https://www.cortex-ag.com/en/)
 - [code.kx.com](http://code.kx.com) – kdb+ and q documentation for [Kx Systems, Inc.](https://kx.com) 
 - [Django REST Framework](http://www.django-rest-framework.org/) - powerful and flexible toolkit that makes it easy to build Web APIs.
-- [docker-py](https://github.com/docker/docker-py) - client for docker written in Python
 - [Drush](https://github.com/drush-ops/drush) - a command-line shell and scripting interface for Drupal
 - [echo](https://github.com/labstack/echo/blob/master/website/mkdocs.yml) - A ￼micro web framework for Golang
 - [GlusterFS](https://github.com/gluster/glusterdocs) - scalable network filesystem
