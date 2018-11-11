@@ -134,6 +134,16 @@ Adjacent to your `mkdocs.yml` config file and the `docs` directory, add a new di
 theme: mkdocs
 theme_dir : custom_theme
 ```
+With the release of version 1.0, the syntax has changed (see: <https://www.mkdocs.org/about/release-notes/#theme_dir-configuration-option-fully-deprecated>):
+
+```yml
+theme:
+    name: mkdocs
+    custom_dir: custom_theme
+```
+
+
+
 
 Note that we need to explicitly name the parent theme (via `theme: mkdocs`) or MkDocs will assume a complete theme is contained in the `theme_dir`. Instead we will only be overriding a small part of the parent theme.
 
