@@ -24,3 +24,9 @@ This plugin validates URL in rendered html files.
 
 A very basic MkDocs plugin which substitutes every occurrence of `{{dolly}}` in your documents with random lyrics from the song "Hello Dolly!".
 
+## [Apache Cordova](https://gitlab.com/lramage94/mkdocs-cordova-plugin)
+*author:* Lucas Ramage
+
+Deploy documentation to any mobile device via Apache Cordova.
+
+This plugin is under development, but it is tested and it should probably work for you.
