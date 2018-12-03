@@ -30,3 +30,7 @@ A very basic MkDocs plugin which substitutes every occurrence of `{{dolly}}` in 
 Deploy documentation to any mobile device via Apache Cordova.
 
 This plugin is under development, but it is tested and it should probably work for you.
+
+## [git-revision-date](https://github.com/zhaoterryy/mkdocs-git-revision-date-plugin)
+
+A very simple plugin that uses git to fetch the last revision date per markdown file.
