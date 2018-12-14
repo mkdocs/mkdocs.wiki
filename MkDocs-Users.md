@@ -28,10 +28,9 @@ A collection of projects using MkDocs. Please add more!
 - [pyspider](https://github.com/binux/pyspider) - A Powerful Spider(Web Crawler) System in Python
 - [Roxbot](https://github.com/Roxxers/roxbot) - A multipurpose modular Discord bot for Python.
 - [WildBeast](https://github.com/TheSharks/WildBeast) - A Discord bot for Node.JS
-- [Preuni1 - Capítulo 1](http://prolopes.net/02mkdocs/02mkdocs0002/cp001/) - About Sets and Numbers (Conjuntos e Conjuntos Numéricos) - Em Português do Brasil
-- [Preuni1 - Capítulo 2](http://prolopes.net/02mkdocs/02mkdocs0002/cp002/) - About Complex Numbers - Standard and Polar Forms (Números Complexos - Forma Algébrica e Forma Polar) - Em Português do Brasil
-- [MkDocs and Material Theme](http://prolopes.net/02mkdocs/02mkdocs0003/) - A Little Synopsis about these excellent tools (Em Português do Brasil)
-- [250s(01)](http://prolopes.net/02mkdocs/02mkdocs0001/) Documento sequencial, dedicado a elencar duzentas e cincoenta questões matemáticas, todas resolvidas e comentadas.
+- [Preuni1 - Capítulo 1](https://prolopes-net.gitlab.io/preuni1conjuntos/) - About Sets and Numbers (Conjuntos e Conjuntos Numéricos) - Em Português do Brasil
+- [Preuni1 - Capítulo 2](https://prolopes-net.gitlab.io/preuni1complexos/) - About Complex Numbers - Standard and Polar Forms (Números Complexos - Forma Algébrica e Forma Polar) - Em Português do Brasil
+- [250s(01)](https://prolopes-net.gitlab.io/250s01/) Documento sequencial, dedicado a elencar duzentas e cincoenta questões matemáticas, todas resolvidas e comentadas.
 
 ## Examples and Demos
 
