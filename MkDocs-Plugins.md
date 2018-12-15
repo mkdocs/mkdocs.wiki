@@ -34,3 +34,8 @@ This plugin is under development, but it is tested and it should probably work f
 ## [git-revision-date](https://github.com/zhaoterryy/mkdocs-git-revision-date-plugin)
 
 A very simple plugin that uses git to fetch the last revision date per markdown file.
+
+## [git-committers](https://github.com/byrnereese/mkdocs-git-committers-plugin)
+
+A plugin for displaying a list of committers associated with a file, as well as the last time the file was edited.
+
