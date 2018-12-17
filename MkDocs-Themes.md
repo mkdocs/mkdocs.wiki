@@ -71,3 +71,9 @@ No screenshot available
 
 [psinder-image]: https://raw.githubusercontent.com/michaeltlombardi/mkdocs-psinder/master/mkdocs-psinder.png
 [psinder-link]: https://github.com/michaeltlombardi/mkdocs-psinder
+
+## [Bootstrap4][bootstrap4-link] 
+[![MkDocs Bootstrap4][bootstrap4-image]][bootstrap4-link]
+
+[bootstrap4-image]: https://github.com/byrnereese/mkdocs-bootstrap4/raw/master/screenshots/mkdocs-bootstrap4.png
+[bootstrap4-link]: https://github.com/byrnereese/mkdocs-bootstrap4
