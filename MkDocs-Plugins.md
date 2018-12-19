@@ -39,3 +39,7 @@ A very simple plugin that uses git to fetch the last revision date per markdown 
 
 A plugin for displaying a list of committers associated with a file, as well as the last time the file was edited.
 
+## [minify](https://github.com/byrnereese/mkdocs-minify-plugin)
+
+A plugin for minifying a page's HTML just prior to being written to disk.
+
