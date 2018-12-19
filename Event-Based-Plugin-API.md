@@ -155,3 +155,9 @@ site_name: Marshmallow Generator
 plugins:
     - 2ghpages
 ```
+
+#### Plugin Template
+
+Developers looking to build a template may find the following template helpful, which contains all possible plugin hooks one just needs to implement:
+
+* [https://github.com/byrnereese/mkdocs-plugin-template](https://github.com/byrnereese/mkdocs-plugin-template)
