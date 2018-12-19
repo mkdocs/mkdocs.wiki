@@ -158,6 +158,6 @@ plugins:
 
 #### Plugin Template
 
-Developers looking to build a template may find the following template helpful, which contains all possible plugin hooks one just needs to implement:
+Developers looking to build a plugin may find the following template helpful, which contains all possible plugin hooks that one just needs to implement:
 
 * [https://github.com/byrnereese/mkdocs-plugin-template](https://github.com/byrnereese/mkdocs-plugin-template)
