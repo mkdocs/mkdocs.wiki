@@ -77,3 +77,9 @@ No screenshot available
 
 [bootstrap4-image]: https://github.com/byrnereese/mkdocs-bootstrap4/raw/master/screenshots/mkdocs-bootstrap4.png
 [bootstrap4-link]: https://github.com/byrnereese/mkdocs-bootstrap4
+
+## [GitBook Theme][gitbook-link]
+[![MkDocs GitBook Theme][gitbook-image]][gitbook-link]
+
+[gitbook-image]: https://gitlab.com/lramage94/mkdocs-gitbook-theme/raw/master/img/screenshot.png
+[gitbook-link]: https://gitlab.com/lramage94/mkdocs-gitbook-theme
