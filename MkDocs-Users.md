@@ -31,6 +31,7 @@ A collection of projects using MkDocs. Please add more!
 - [Preuni1 - Capítulo 1](https://prolopes-net.gitlab.io/preuni1conjuntos/) - About Sets and Numbers (Conjuntos e Conjuntos Numéricos) - Em Português do Brasil
 - [Preuni1 - Capítulo 2](https://prolopes-net.gitlab.io/preuni1complexos/) - About Complex Numbers - Standard and Polar Forms (Números Complexos - Forma Algébrica e Forma Polar) - Em Português do Brasil
 - [250s(01)](https://prolopes-net.gitlab.io/250s01/) Documento sequencial, dedicado a elencar duzentas e cincoenta questões matemáticas, todas resolvidas e comentadas.
+- [250s(02)](https://prolopes-net.gitlab.io/250s02/) Documento sequencial, dedicado a elencar duzentas e cincoenta questões matemáticas, todas resolvidas e comentadas.
 
 ## Examples and Demos
 
