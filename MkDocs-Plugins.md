@@ -54,3 +54,7 @@ A plugin that lets you exclude arbitrary file paths and patterns from the input.
 ## [markdown-filter](https://github.com/byrnereese/mkdocs-markdown-filter)
 
 A plugin that adds a markdown filter to the Jinja templating engine in mkdocs.
+
+## [docstyler](https://github.com/hfagerlund/mkdocs-docstyler-plugin)
+
+Adds persistent, preferred and/or alternate stylesheet links to custom MkDocs themes.
