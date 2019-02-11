@@ -17,6 +17,7 @@ A collection of projects using MkDocs. Please add more!
 - [GlusterFS](https://github.com/gluster/glusterdocs) - scalable network filesystem
 - [Hifumi](https://github.com/hifumibot/hifumibot) - A multifuncional and useful bot for Discord written in Python ([docs](http://docs.hifumibot.xyz/))
 - [Jellly Load Testing](https://doc.jellly.io/)
+- [Kodular Docs](https://docs.kodular.io) - Documentation for Kodular Creator, a zero-coding Android app builder
 - [Lorian](https://github.com/lorian-bot/docs) - A Discord bot for Python
 - [Mechanická matematika](http://user.mendelu.cz/marik/mechmat/index-en/) - Documentation about mechanical calculators.
 - [Nebula Container Orchestrator](http://nebula.readthedocs.io/en/latest/) - A Docker orchestration tool designed to manage massive scale distributed clusters
