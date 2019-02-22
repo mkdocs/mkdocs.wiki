@@ -81,5 +81,5 @@ No screenshot available
 ## [GitBook Theme][gitbook-link]
 [![MkDocs GitBook Theme][gitbook-image]][gitbook-link]
 
-[gitbook-image]: https://gitlab.com/lramage94/mkdocs-gitbook-theme/raw/master/img/screenshot.png
-[gitbook-link]: https://gitlab.com/lramage94/mkdocs-gitbook-theme
+[gitbook-image]: https://gitlab.com/lramage/mkdocs-gitbook-theme/raw/master/img/screenshot.png
+[gitbook-link]: https://gitlab.com/lramage/mkdocs-gitbook-theme
