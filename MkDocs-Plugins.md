@@ -58,3 +58,8 @@ A plugin that adds a markdown filter to the Jinja templating engine in mkdocs.
 ## [docstyler](https://github.com/hfagerlund/mkdocs-docstyler-plugin)
 
 Adds persistent, preferred and/or alternate stylesheet links to custom MkDocs themes.
+
+## [Pheasant](https://github.com/daizutabi/pheasant/)
+
+Auto Python code execution and insertion to the original Markdown source. Any Python codes in a fenced code block of original Markdown source are executed. This process is performed by a Jupyter client. In addition to this code execution, Pheasant can automatically number headers, figures, tables, etcs. See the Pheasant official site at [Pheasant Home](https://pheasant.daizutabi.net/)
+
