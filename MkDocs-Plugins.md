@@ -20,7 +20,7 @@ This plugin is under development, but it is tested and it should probably work f
 
 This plugin validates URL in rendered html files.
 
-## [Hello Dolly]()
+## [Hello Dolly](https://github.com/fmaida/hello-dolly-mkdocs-plugin)
 
 A very basic MkDocs plugin which substitutes every occurrence of `{{dolly}}` in your documents with random lyrics from the song "Hello Dolly!".
 
