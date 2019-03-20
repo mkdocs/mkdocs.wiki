@@ -20,6 +20,11 @@ This plugin is under development, but it is tested and it should probably work f
 
 This plugin validates URL in rendered html files.
 
+## [jinja2sandbox](https://github.com/rkoe/mkdocs-jinja2sandbox)
+*author:* Roland Koebler
+
+Enable the Jinja2-sandbox in the MkDocs-templates.
+
 ## [Hello Dolly](https://github.com/fmaida/hello-dolly-mkdocs-plugin)
 
 A very basic MkDocs plugin which substitutes every occurrence of `{{dolly}}` in your documents with random lyrics from the song "Hello Dolly!".
