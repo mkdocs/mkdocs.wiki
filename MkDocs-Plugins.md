@@ -29,6 +29,11 @@ Enable the Jinja2-sandbox in the MkDocs-templates.
 
 A very basic MkDocs plugin which substitutes every occurrence of `{{dolly}}` in your documents with random lyrics from the song "Hello Dolly!".
 
+## [add-teaser](https://github.com/wilhelmer/mkdocs-add-teaser)
+*author:* Lars Wilhelmer
+
+Add a custom CSS class to the first paragraph after the first heading 1 in all pages of your project. This is useful if the first paragraph of your pages always contains information that should stand out from the rest of the text, e.g., that should be printed in bold.
+
 ## [Apache Cordova](https://gitlab.com/lramage94/mkdocs-cordova-plugin)
 *author:* Lucas Ramage
 
