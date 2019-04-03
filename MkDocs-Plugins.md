@@ -73,3 +73,6 @@ Adds persistent, preferred and/or alternate stylesheet links to custom MkDocs th
 
 Auto Python code execution and insertion to the original Markdown source. Any Python codes in a fenced code block of original Markdown source are executed. This process is performed by a Jupyter client. In addition to this code execution, Pheasant can automatically number headers, figures, tables, etcs. See the Pheasant official site at [Pheasant Home](https://pheasant.daizutabi.net/)
 
+## [mkdocs-redirects](https://pypi.org/project/mkdocs-redirects/)
+
+Makes it easy to create dynamic page redirects, so you can move docs around and prevent broken links.  Instead of using the meta "redirect:" support (which requires you to have extraneous Markdown files cluttering up your docs folder), this plugin dynamically generates the meta redirect HTML pages in the site_dir based on configuration in mkdocs.yml mapping old paths to new page locations.
