@@ -76,3 +76,8 @@ Auto Python code execution and insertion to the original Markdown source. Any Py
 ## [mkdocs-redirects](https://pypi.org/project/mkdocs-redirects/)
 
 Makes it easy to create dynamic page redirects, so you can move docs around and prevent broken links.  Instead of using the meta "redirect:" support (which requires you to have extraneous Markdown files cluttering up your docs folder), this plugin dynamically generates the meta redirect HTML pages in the site_dir based on configuration in mkdocs.yml mapping old paths to new page locations.
+
+## [mkdocs-edit-url](https://gitlab.com/paulrbr/mkdocs-edit-url/)
+
+The plugin adds the ability to use a `edit_url:` meta field in your markdown pages. Meaning you can override the default `edit_url` value built by MkDocs (from the [`edit_uri` configuration option](https://www.mkdocs.org/user-guide/configuration/#edit_uri)).
+This is particularly useful if some of your documentation pages are taken from another source (another repository, a external wiki such as github/gitlab...).
