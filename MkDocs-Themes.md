@@ -83,3 +83,9 @@ No screenshot available
 
 [gitbook-image]: https://gitlab.com/lramage/mkdocs-gitbook-theme/raw/master/img/screenshot.png
 [gitbook-link]: https://gitlab.com/lramage/mkdocs-gitbook-theme
+
+## [Ivory Theme][ivory-link]
+[![MkDocs Ivory Theme][ivory-image]][ivory-link]
+
+[ivory-image]: https://raw.githubusercontent.com/daizutabi/mkdocs-ivory/master/ivory.png
+[ivory-link]: https://github.com/daizutabi/mkdocs-ivory
