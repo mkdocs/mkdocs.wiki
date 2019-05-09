@@ -56,7 +56,7 @@ A plugin for minifying a page's HTML just prior to being written to disk.
 ## [minify-js](https://github.com/wilhelmer/mkdocs-minify-js)
 *author:* Lars Wilhelmer
 
-A plugin for minifying JS files prior to being written to disk.
+A plugin to minify JS files in the build output.
 
 ## [bootstrap-tables](https://github.com/byrnereese/mkdocs-bootstrap-tables-plugin)
 
