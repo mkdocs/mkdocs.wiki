@@ -54,6 +54,7 @@ A plugin for displaying a list of committers associated with a file, as well as 
 A plugin for minifying a page's HTML just prior to being written to disk.
 
 ## [minify-js](https://github.com/wilhelmer/mkdocs-minify-js)
+*author:* Lars Wilhelmer
 
 A plugin for minifying JS files prior to being written to disk.
 
