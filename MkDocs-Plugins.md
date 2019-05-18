@@ -81,3 +81,7 @@ Makes it easy to create dynamic page redirects, so you can move docs around and 
 
 The plugin adds the ability to use a `edit_url:` meta field in your markdown pages. Meaning you can override the default `edit_url` value built by MkDocs (from the [`edit_uri` configuration option](https://www.mkdocs.org/user-guide/configuration/#edit_uri)).
 This is particularly useful if some of your documentation pages are taken from another source (another repository, a external wiki such as github/gitlab...).
+
+## [mkdocs-swagger-plugin](https://github.com/allevo/mkdocs-swagger-plugin)
+
+The plugin allows you to create form to invoke APIs from swagger definition easily.
