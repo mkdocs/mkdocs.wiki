@@ -68,7 +68,7 @@ As suggest in [#748](https://github.com/mkdocs/mkdocs/issues/748)
 Install the Pymdown [Tasklist Extension](http://facelessuser.github.io/pymdown-extensions/extensions/tasklist/)
 
 ```bash
-pip install pymdown-extensions
+pip install --upgrade pymdown-extensions
 ```
 
 Enable the extension in your `mkdown.yml` config file:
