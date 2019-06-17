@@ -5,6 +5,7 @@ A collection of projects using MkDocs. Please add more!
 ## Projects using MkDocs
 
 - [angular-gantt](https://github.com/angular-gantt/angular-gantt) - Gantt chart component for AngularJS
+- [Annie](https://github.com/annieapp/annie) - Open source, privacy-focused analytics program
 - [Awesome Home Assistant](https://www.awesome-ha.com) - A curated list of amazingly awesome Home Assistant resources.
 - [Awesome Python](http://awesome-python.com/) - A curated list of awesome Python frameworks, libraries and software
 - [Bastion](https://github.com/TheBastionBot/Bastion) - A multipurpose Discord bot. *Add Bastion to Discord and give awesome perks to your server.* [[home](https://bastionbot.org), [docs](https://docs.bastionbot.org)]
