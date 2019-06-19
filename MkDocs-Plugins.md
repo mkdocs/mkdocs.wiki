@@ -85,3 +85,7 @@ This is particularly useful if some of your documentation pages are taken from a
 ## [mkdocs-swagger-plugin](https://github.com/allevo/mkdocs-swagger-plugin)
 
 The plugin allows you to create form to invoke APIs from swagger definition easily.
+
+## [automacdoc](https://github.com/AlexandreKempf/automacdoc/)
+
+A plugin that generate the doc automatically from your python3 project
