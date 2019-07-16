@@ -1,5 +1,14 @@
 This page contains a list of some external MkDocs plugins.
 
+## [awesome-pages](https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin)
+*author:* Lukas Geiter (github/lukasgeiter)
+
+*An MkDocs plugin that simplifies configuring page titles and their order*
+
+The awesome-pages plugin allows you to customize how your pages show up the navigation of your MkDocs without having to configure the full structure in your `mkdocs.yml`. It gives you detailed control using a small configuration file directly placed in the relevant directory of your documentation.
+
+> **Note:** This plugin works best without a `nav` or `pages` entry in your `mkdocs.yml`. Having a `nav` entry is supported, but you might not get the results you expect, especially if your `nav` structure doesn't match the file structure.
+
 ## [markdownextradata](https://github.com/rosscdh/mkdocs-markdownextradata-plugin)
 *author:* Ross Crawford-d'Heureuse (github/rosscdh)
 
