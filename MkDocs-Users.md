@@ -29,6 +29,7 @@ A collection of projects using MkDocs. Please add more!
 - [Pokédex API](https://pokedevs.bastionbot.org/) - A updated & full-featured Pokédex API, based on the Pokémon series, to feed all your Pokémon needs.
 - [pyspider](https://github.com/binux/pyspider) - A Powerful Spider(Web Crawler) System in Python
 - [Roxbot](https://github.com/Roxxers/roxbot) - A multipurpose modular Discord bot for Python.
+- [Ruby Cheatsheet](https://noraj.gitlab.io/ruby-cheatsheet/) - nice Ruby cheat sheet
 - [WildBeast](https://github.com/TheSharks/WildBeast) - A Discord bot for Node.JS
 - [Preuni1 - Capítulo 1](https://prolopes-net.gitlab.io/preuni1conjuntos/) - About Sets and Numbers (Conjuntos e Conjuntos Numéricos) - Em Português do Brasil
 - [Preuni1 - Capítulo 2](https://prolopes-net.gitlab.io/preuni1complexos/) - About Complex Numbers - Standard and Polar Forms (Números Complexos - Forma Algébrica e Forma Polar) - Em Português do Brasil
