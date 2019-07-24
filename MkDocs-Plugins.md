@@ -98,3 +98,11 @@ The plugin allows you to create form to invoke APIs from swagger definition easi
 ## [automacdoc](https://github.com/AlexandreKempf/automacdoc/)
 
 A plugin that generate the doc automatically from your python3 project
+
+## [mkdocs-nav-enhancements](https://github.com/rylon/mkdocs-nav-enhancements)
+
+A small plugin which tries to enhance the nav:
+
+* Supports more types of Markdown titles, including level 1-6 atx-style headers and Setext-style headers.
+
+* Collapses folders with only one file in, to help keep the nav clean.
