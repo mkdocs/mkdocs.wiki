@@ -43,10 +43,11 @@ No screenshot available
 [windmill-link]: https://github.com/gristlabs/mkdocs-windmill
 
 ## [Windmill Dark][windmill-dark-link]
+
 [![MkDocs Windmill Dark][windmill-dark-image]][windmill-dark-link]
 
-[windmill-dark-image]:https://i.imgur.com/Tp8mYWj.png
-[windmill-dark-link]: https://github.com/noraj1337/mkdocs-windmill-dark
+[windmill-dark-image]:https://i.imgur.com/unuowsz.png
+[windmill-dark-link]: https://github.com/noraj/mkdocs-windmill-dark
 
 ## [Bootstrap][bootstrap-link]
 [![MkDocs Bootstrap][bootstrap-image]][bootstrap-link]
