@@ -1,6 +1,12 @@
 ## Proposal
 
-This is a proposal for a Plugin API based on events. This is a living document.
+This is a proposal for a Plugin API based on events. <del>This is a living document.</del>
+
+***
+
+_**The actual implementation of the Plugin API was first committed in [73b6165](https://github.com/mkdocs/mkdocs/commit/73b6165b40f0eb326dc8640e2e79beec18e0beb6) (see [#1223](https://github.com/mkdocs/mkdocs/pull/1223)). Please consult the [documentation](https://www.mkdocs.org/user-guide/plugins/#developing-plugins) for use of the Plugin API. This document is out-of-date and exists for historical purposes only.**_
+
+***
 
 ### Plugin Registration
 
