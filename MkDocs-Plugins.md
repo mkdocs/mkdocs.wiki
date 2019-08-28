@@ -106,3 +106,7 @@ A small plugin which tries to enhance the nav:
 * Supports more types of Markdown titles, including level 1-6 atx-style headers and Setext-style headers.
 
 * Collapses folders with only one file in, to help keep the nav clean.
+
+## [autoreflinks](https://github.com/pauloue/mkdocs-autoreflinks-plugin)
+
+Automatically links heading references in the form `[My heading]`, similar to Pandoc's `implicit_header_references` [extension](https://pandoc.org/MANUAL.html#extension-implicit_header_references).
