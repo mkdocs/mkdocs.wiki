@@ -43,7 +43,7 @@ A very basic MkDocs plugin which substitutes every occurrence of `{{dolly}}` in 
 
 Add a custom CSS class to the first paragraph after the first heading 1 in all pages of your project. This is useful if the first paragraph of your pages always contains information that should stand out from the rest of the text, e.g., that should be printed in bold.
 
-## [Apache Cordova](https://gitlab.com/lramage94/mkdocs-cordova-plugin)
+## [Apache Cordova](https://gitlab.com/lramage/mkdocs-cordova-plugin)
 *author:* Lucas Ramage
 
 Deploy documentation to any mobile device via Apache Cordova.
@@ -99,7 +99,7 @@ The plugin allows you to create form to invoke APIs from swagger definition easi
 
 A plugin that generate the doc automatically from your python3 project
 
-## [mkdocs-nav-enhancements](https://github.com/rylon/mkdocs-nav-enhancements)
+## [mkdocs-nav-enhancements](https://pypi.org/project/mkdocs-nav-enhancements/)
 
 A small plugin which tries to enhance the nav:
 
