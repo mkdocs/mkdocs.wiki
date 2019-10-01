@@ -17,6 +17,7 @@ A collection of projects using MkDocs. Please add more!
 - [echo](https://github.com/labstack/echo/blob/master/website/mkdocs.yml) - A ￼micro web framework for Golang
 - [GlusterFS](https://github.com/gluster/glusterdocs) - scalable network filesystem
 - [Hifumi](https://github.com/hifumibot/hifumibot) - A multifuncional and useful bot for Discord written in Python ([docs](http://docs.hifumibot.xyz/))
+- [Hyperledger Besu](https://besu.hyperledger.org) - Hyperledger Besu is an open-source Ethereum client developed under the Apache 2.0 license and written in Java.
 - [Jellly Load Testing](https://doc.jellly.io/)
 - [Kodular Docs](https://docs.kodular.io) - Documentation for Kodular Creator, a zero-coding Android app builder
 - [Lorian](https://github.com/lorian-bot/docs) - A Discord bot for Python
