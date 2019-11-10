@@ -24,11 +24,11 @@ Injects `mkdocs.yml->extra: *` variables into your markdown documents. Very powe
 
 Brings the power of [jinja2](http://jinja.pocoo.org/docs/2.10/) to the markdown pages of a MkDocs website.
 
-- Use the jinja2 directives to produce a configurable website
+- Use the jinja2 directives to produce a configurable website. Jinja2 variable declarations and constructs can be used within a page.
 - Define the configuration variables in `mkdocs.yml->extra` and use them in the markdown pages as e.g. `{{ name }}`, `{{ client.website }}`, `{{ price(item, quantity) }}`, or as variables for conditions, loops, etc. 
 - Include external files (markdown, html) with the `{% include ... % }` directive.
-- Write your own macros as python functions in a `main.py` file in the website's files and a simple decorator (`@env.macro`). Macros can be used to define your own extensions to markdown, e.g. ``{{ button('Download', 'your_url') }}``. Jinja2 variable declarations and constructs can be used within a page.
-- Write your own custom jinja2 filters
+- Write your own macros as python functions in a `main.py` file and a simple decorator (`@env.macro`). Macros can be used to define your own extensions to markdown, e.g. ``{{ button('Download', 'your_url') }}``. 
+- Easily write your own custom jinja2 filters
 
 This plugin is under active development, but it is tested.
 
