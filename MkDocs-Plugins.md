@@ -62,6 +62,10 @@ This plugin is under development, but it is tested and it should probably work f
 
 A very simple plugin that uses git to fetch the last revision date per markdown file.
 
+## [git-revision-date-localized](https://github.com/timvink/mkdocs-git-revision-date-localized-plugin)
+
+A plugin that uses git to fetch the last revision date per markdown file and display it a localized way (f.e. '9 December 2019' or '5 days ago')
+
 ## [git-committers](https://github.com/byrnereese/mkdocs-git-committers-plugin)
 
 A plugin for displaying a list of committers associated with a file, as well as the last time the file was edited.
