@@ -122,3 +122,7 @@ A small plugin which tries to enhance the nav:
 ## [autoreflinks](https://github.com/pauloue/mkdocs-autoreflinks-plugin)
 
 Automatically links heading references in the form `[My heading]`, similar to Pandoc's `implicit_header_references` [extension](https://pandoc.org/MANUAL.html#extension-implicit_header_references).
+
+## [branchcustomization](https://github.com/effigies/mkdocs-branchcustomization-plugin)
+
+Update or override configuration entries based on the current branch. Compatible with ReadTheDocs.
