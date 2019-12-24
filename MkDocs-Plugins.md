@@ -130,3 +130,7 @@ Automatically links heading references in the form `[My heading]`, similar to Pa
 ## [branchcustomization](https://github.com/effigies/mkdocs-branchcustomization-plugin)
 
 Update or override configuration entries based on the current branch. Compatible with ReadTheDocs.
+
+## [Draw.io Exporter](https://github.com/LukeCarrier/mkdocs-drawio-exporter)
+
+Exports your Draw.io diagrams at build time for easier embedding into your documentation. Just embed them like any other image.
