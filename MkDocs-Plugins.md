@@ -1,7 +1,9 @@
 
 This page contains a list of some external MkDocs plugins, organized in the following categories:
 
-[Complex site management](#complex-site-management) \| [Navigation & page building](#navigation--page-building) \| [Search & tables of content](#search--tables-of-content) \| [Links & references](#links--references) \| [HTML processing & CSS styling](#html-processing--css-styling) \| [Code execution, variables & templating](#code-execution-variables--templating) \| [Reusing content, snippets & includes](#reusing-content-snippets--includes) \| [Git repos & info](#git-repos--info) \| [API documentation building](#api-documentation-building) \| [Authoring](#authoring) \| [PDF & standalone apps](#pdf--standalone-apps) \| [Blogging](#blogging) \| [Web services](#web-services) \| [Citations & bibliography](#citations--bibliography) \| [Images, charts & graphs](#images-charts--graphs) \| [Other](#other) \| [Example & custom plugins](#example--custom-plugins) \| [Contributing to this page](#contributing-to-this-page)
+[Complex site management](#complex-site-management) \| [Navigation & page building](#navigation--page-building) \| [Search & tables of content](#search--tables-of-content) \| [Links & references](#links--references) \| [HTML processing & CSS styling](#html-processing--css-styling) \| [Code execution, variables & templating](#code-execution-variables--templating) \| [Reusing content, snippets & includes](#reusing-content-snippets--includes) \| [Git repos & info](#git-repos--info) \| [API documentation building](#api-documentation-building) \| [Authoring](#authoring) \| [PDF & standalone apps](#pdf--standalone-apps) \| [Blogging](#blogging) \| [Web services](#web-services) \| [Citations & bibliography](#citations--bibliography) \| [Images, charts & graphs](#images-charts--graphs) \| [Other](#other) \| [Example & custom plugins](#example--custom-plugins) 
+
+Read about [using plugins](https://www.mkdocs.org/user-guide/configuration/#plugins), if you find a plugin not listed here, [contribute to this page](#contributing-to-this-page).
 
 
 
