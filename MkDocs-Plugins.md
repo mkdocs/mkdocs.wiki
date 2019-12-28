@@ -2,7 +2,7 @@ This page contains a list of some external MkDocs plugins, organized in the foll
 
 - [Complex site management](#complex-site-management)
 - [Navigation &amp; page building](#navigation--page-building)
-- [Search and tables of content](#search-and-tables-of-content)
+- [Search &amp; tables of content](#search--tables-of-content)
 - [Links &amp; references](#links--references)
 - [HTML processing &amp; CSS styling](#html-processing--css-styling)
 - [Code execution, variables &amp; templating](#code-execution-variables--templating)
@@ -16,7 +16,7 @@ This page contains a list of some external MkDocs plugins, organized in the foll
 - [Citations &amp; bibliography](#citations--bibliography)
 - [Images, charts &amp; graphs](#images-charts--graphs)
 - [Other](#other)
-- [Example and custom plugins](#example-and-custom-plugins)
+- [Example &amp; custom plugins](#example--custom-plugins)
 - [Contributing to this page](#contributing-to-this-page)
 
 ## Complex site management
@@ -123,7 +123,7 @@ Injects social media cards for each entry in an awesome-list.
 
 
 
-## Search and tables of content
+## Search & tables of content
 
 ### [tags](https://github.com/jldiaz/mkdocs-plugin-tags)
 
@@ -622,7 +622,7 @@ Looks in each MkDocs article for the presence of a tag like this `{{ pico-8: 123
 
 
 
-## Example and custom plugins
+## Example & custom plugins
 
 These plugins don’t offer obvious out-of-the-box functionality but may contain useful code that can be adapted for your purposes.
 
