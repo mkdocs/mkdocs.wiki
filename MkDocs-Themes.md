@@ -1,4 +1,4 @@
-This page contains a list of some external MkDocs themes.  All these and more can be installed via pip.
+This page contains a list of some external MkDocs themes.  All these and more can be installed via pip. You can find additional themes on [Wheelodex](https://www.wheelodex.org/entry-points/mkdocs.themes/)
 
 ## [Alabaster][alabaster-link]
 
