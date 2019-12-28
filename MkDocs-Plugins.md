@@ -1,23 +1,4 @@
-This page contains a list of some external MkDocs plugins, organized in the following categories:
 
-- [Complex site management](#complex-site-management)
-- [Navigation &amp; page building](#navigation--page-building)
-- [Search &amp; tables of content](#search--tables-of-content)
-- [Links &amp; references](#links--references)
-- [HTML processing &amp; CSS styling](#html-processing--css-styling)
-- [Code execution, variables &amp; templating](#code-execution-variables--templating)
-- [Reusing content, snippets &amp; includes](#reusing-content-snippets--includes)
-- [Git repos &amp; info](#git-repos--info)
-- [API documentation building](#api-documentation-building)
-- [Authoring](#authoring)
-- [PDF &amp; standalone apps](#pdf--standalone-apps)
-- [Blogging](#blogging)
-- [Web services](#web-services)
-- [Citations &amp; bibliography](#citations--bibliography)
-- [Images, charts &amp; graphs](#images-charts--graphs)
-- [Other](#other)
-- [Example &amp; custom plugins](#example--custom-plugins)
-- [Contributing to this page](#contributing-to-this-page)
 This page contains a list of some external MkDocs plugins, organized in the following categories:
 
 [Complex site management](#complex-site-management) \| [Navigation & page building](#navigation--page-building) \| [Search & tables of content](#search--tables-of-content) \| [Links & references](#links--references) \| [HTML processing & CSS styling](#html-processing--css-styling) \| [Code execution, variables & templating](#code-execution-variables--templating) \| [Reusing content, snippets & includes](#reusing-content-snippets--includes) \| [Git repos & info](#git-repos--info) \| [API documentation building](#api-documentation-building) \| [Authoring](#authoring) \| [PDF & standalone apps](#pdf--standalone-apps) \| [Blogging](#blogging) \| [Web services](#web-services) \| [Citations & bibliography](#citations--bibliography) \| [Images, charts & graphs](#images-charts--graphs) \| [Other](#other) \| [Example & custom plugins](#example--custom-plugins) \| [Contributing to this page](#contributing-to-this-page)
@@ -671,4 +652,3 @@ entry_points={
         ]
     },
 ```
-
