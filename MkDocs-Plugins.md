@@ -1,14 +1,14 @@
 This page contains a list of some 3rd-party MkDocs plugins, organized in the following categories:
 
-[Complex site management](#complex-site-management) \| [Navigation & page building](#navigation--page-building) \| [Search & tables of content](#search--tables-of-content) \| [Links & references](#links--references) \| [HTML processing & CSS styling](#html-processing--css-styling) \| [Code execution, variables & templating](#code-execution-variables--templating) \| [Reusing content, snippets & includes](#reusing-content-snippets--includes) \| [Git repos & info](#git-repos--info) \| [API documentation building](#api-documentation-building) \| [Authoring](#authoring) \| [PDF & site conversion](#pdf--site-conversion) \| [Blogging](#blogging) \| [Web services](#web-services) \| [Citations & bibliography](#citations--bibliography) \| [Images, charts & graphs](#images-charts--graphs) \| [Other](#other) \| [Links only](#links-only) \| [Example & custom plugins](#example--custom-plugins)
+[Site management](#site-management) \| [Internationalization & localization](#internationalization--localization) \| [Navigation & page building](#navigation--page-building) \| [Search & tables of content](#search--tables-of-content) \| [Links & references](#links--references) \| [HTML processing & CSS styling](#html-processing--css-styling) \| [Code execution, variables & templating](#code-execution-variables--templating) \| [Reusing content, snippets & includes](#reusing-content-snippets--includes) \| [Git repos & info](#git-repos--info) \| [API documentation building](#api-documentation-building) \| [Authoring](#authoring) \| [PDF & site conversion](#pdf--site-conversion) \| [Blogging](#blogging) \| [Web services](#web-services) \| [Citations & bibliography](#citations--bibliography) \| [Images, charts & graphs](#images-charts--graphs) \| [Other](#other) \| [Example & custom plugins](#example--custom-plugins)
 
 -   Read about [using plugins](https://www.mkdocs.org/user-guide/configuration/#plugins)
--   If you find a plugin not listed here, [contribute to this page](#contributing-to-this-page)
--   You can find additional MkDocs plugins on [Wheelodex](https://www.wheelodex.org/entry-points/mkdocs.plugins/) and on [Github](https://github.com/search?l=Python&q=%22from+mkdocs.plugins+import%22&type=Code)
+-   If you find a plugin that is not listed here, [contribute to this page](#contributing-to-this-page)
+-   Check [Additional resources](#additional-resources) for more plugins
 
 
 
-## Complex site management
+## Site management
 
 
 ### [monorepo](https://github.com/spotify/mkdocs-monorepo-plugin)
@@ -63,13 +63,26 @@ mkversion is a plugin for MkDocs which helps version your docs.
 -   links: [Pypi](https://pypi.org/project/mkversion/)
 -   installation: `pip install mkversion`
 
+
+
+## Internationalization & localization
+
+
 ### [multilang](https://pypi.org/project/mkdocs-multilang/)
 
-Multilingual support.
+Serving locale-dependent pages. _No documentation at this point_.
 
--   author: Avente
+-   author: Avente LLC
 -   links: [Pypi](https://pypi.org/project/mkdocs-multilang/)
 -   installation: `pip install mkdocs-multilang`
+
+### [image-localization](https://pypi.org/project/mkdocs-image-localization/)
+
+Serving locale-dependent images. _No documentation at this point_.
+
+-   author: Avente LLC
+-   links: [Pypi](https://pypi.org/project/mkdocs-image-localization/)
+-   installation: `pip install mkdocs-image-localization/`
 
 
 
@@ -732,13 +745,13 @@ Looks in each MkDocs article for the presence of a tag like this `{{ pico-8: 123
 -   links: [Pypi](https://pypi.org/project/pico8-mkdocs-plugin/) \| [Github](https://github.com/fmaida/pico8-mkdocs-plugin) \| [Docs](https://github.com/fmaida/pico8-mkdocs-plugin/blob/master/README.md)
 -   installation: `pip install pico8-mkdocs-plugin`
 
+### [file-selector](https://pypi.org/project/mkdocs-file-selector/)
 
+_No description at this point._
 
-## Links only
-
-
--   <https://pypi.org/project/mkdocs-file-selector/>
--   <https://pypi.org/project/mkdocs-image-localization/>
+-   author: Avente LLC
+-   links: [Pypi](https://pypi.org/project/mkdocs-file-selector/)
+-   installation: `pip install mkdocs-file-selector`
 
 
 
@@ -775,6 +788,14 @@ Example renaming plugin.
 
 -   author: Tim VanZant [t-vnznt](https://github.com/t-vnznt)
 -   links: [Github](https://github.com/t-vnznt/tdev/tree/master/mkdocs-mkrename-plugin)
+
+
+
+## Additional resources
+
+
+-   Find more MkDocs plugins on [Wheelodex](https://www.wheelodex.org/entry-points/mkdocs.plugins/)
+-   Find more MkDocs plugins on [Github](https://github.com/search?l=Python&q=%22from+mkdocs.plugins+import%22&type=Code)
 
 
 
