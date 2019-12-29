@@ -813,6 +813,7 @@ No need to write “An MkDocs plugin that...”, just start the sentence with th
 
 - author: name-of-author [handle-of-author](url-to-author)
 - links: [Pypi](https://pypi.org/project/link-to-plugin-on-pypi/) | [Github](https://github.com/plugin-url) | [Gitlab](https://gitlab.com/plugin-url) | [Docs](link-to-docs-page-or-readme)
+- installation: `pip install plugin-location`
 ```
 
 As `name-of-plugin` on this page, please use the `mkdocs.plugins` entry point name in `setup.py` , as in:
@@ -824,3 +825,5 @@ entry_points={
         ]
     },
 ```
+
+If the plugin is on Pypi, the `plugin-location` in the `installation` line should be the Pypi package name. If it’s only available as a publicly hosted git repo, the `plugin-location` should be `git+https//url-to-the-public-repo`. 
