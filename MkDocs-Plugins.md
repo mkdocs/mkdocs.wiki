@@ -801,8 +801,7 @@ Example renaming plugin.
 
 ## Contributing to this page
 
-
-If you add info about a new plugin, you may use the following template.
+If you add info about a new plugin, you may use the following template. The plugins are categorized in some broad categories. Place the info about the plugin into the most appropriate category. If you’re unsure, place it into the “Other” category, or — if it makes sense — add a new category (then also add it in the top list of categories, with a link).
 
 ```markdown
 ### [name-of-plugin](best-source-to-obtain-the-plugin)
