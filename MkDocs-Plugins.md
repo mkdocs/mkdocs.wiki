@@ -816,7 +816,7 @@ No need to write “An MkDocs plugin that...”, just start the sentence with th
 - installation: `pip install plugin-location`
 ```
 
-As `name-of-plugin` on this page, please use the `mkdocs.plugins` entry point name in `setup.py` (see below), linked to the “best” location where more info about the plugin can be found. If multiple plugins with the same name exist, add some distinguisher in parantheses after the linked `name-of-plugin`, for example the `handle-of-author`. 
+As `name-of-plugin` on this page, please use the `mkdocs.plugins` entry point name in `setup.py` (see below), linked to the “best” location where more info about the plugin can be found. If multiple plugins with the same name exist, add some distinguisher in parantheses after the linked `name-of-plugin`, for example `(handle-of-author)`. 
 
 ```python
 entry_points={
