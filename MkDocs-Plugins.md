@@ -698,7 +698,7 @@ Exports your Draw.io diagrams at build time for easier embedding into your docum
 
 -   author: Luke Carrier [LukeCarrier](https://github.com/LukeCarrier)
 -   links: [Github](https://github.com/LukeCarrier/mkdocs-drawio-exporter) \| [Docs](https://github.com/LukeCarrier/mkdocs-drawio-exporter/blob/master/README.md)
--   installation: `pip install git+https://github.com/LukeCarrier/mkdocs-drawio-exporter`
+-   installation: `pip install mkdocs-drawio-exporter`
 
 ### [mkgantt](https://github.com/urbvantransit/mkgantt)
 
