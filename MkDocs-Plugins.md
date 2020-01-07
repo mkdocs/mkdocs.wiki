@@ -219,6 +219,14 @@ Mkdocs absolute to relative link converter. Mkdocs officially only supports rela
 -   links: [Github](https://github.com/sander76/mkdocs-abs-rel-plugin) \| [Docs](https://github.com/sander76/mkdocs-abs-rel-plugin/blob/master/readme.md)
 -   installation: `pip install git+https://github.com/sander76/mkdocs-abs-rel-plugin`
 
+### [emailprotect](https://github.com/rkoe/mkdocs-emailprotect)
+
+Try to obscure email-addresses from address-harvesting spam-bots.
+
+-   author: Roland Freikamp [rkoe](https://github.com/rkoe)
+-   links [Github](https://github.com/rkoe/mkdocs-emailprotect) \| [Docs](https://github.com/rkoe/mkdocs-emailprotect/blob/master/README.md)
+-   installation: `pip install git+https://github.com/rkoe/mkdocs-emailprotect`
+
 ### [linkpatcher-plugin](https://github.com/sekikawattt/mkdocs-linkpatcher-plugin)
 
 Extends the Markdown syntax by providing an alternative `:` header prefix, and provides special autolinking functionality for such headers.
