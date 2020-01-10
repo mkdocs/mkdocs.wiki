@@ -745,9 +745,23 @@ Helps building plantuml images.
 -   links: [Pypi](https://pypi.org/project/mkdocs-build-plantuml-plugin/) \| [Github](https://github.com/christo-ph/mkdocs_build_plantuml) \| [Docs](https://github.com/christo-ph/mkdocs_build_plantuml/blob/master/README.md)
 -   installation: `pip install mkdocs-build-plantuml-plugin`
 
+### [sequence-js](https://github.com/fcannizzaro/mkdocs-sequence-js-plugin)
 
+Renders [js-sequence-diagrams](https://bramp.github.io/js-sequence-diagrams/) blocks.
+
+- author: Francesco Saverio Cannizzaro [fcannizzaro](https://github.com/fcannizzaro/)
+- links: [Github](https://github.com/fcannizzaro/mkdocs-sequence-js-plugin) | [Docs](https://github.com/fcannizzaro/mkdocs-sequence-js-plugin/blob/master/README.md)
+- installation `pip install git+https://github.com/fcannizzaro/mkdocs-sequence-js-plugin`
 
 ## Other
+
+### [webmsx](https://github.com/fmaida/webmsx-mkdocs-plugin)
+
+Replaces custom tags with web players that launch the WebMSX game emulator. 
+
+-   author: Francesco Maida [fmaida](https://github.com/fmaida)
+-   links: [Github](https://github.com/fmaida/webmsx-mkdocs-plugin) 
+-   installation: `pip install git+https://github.com/fmaida/webmsx-mkdocs-plugin`
 
 
 ### [pico-8](https://github.com/fmaida/pico8-mkdocs-plugin)
