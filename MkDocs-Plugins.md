@@ -819,10 +819,10 @@ If you add info about a new plugin, you may use the following template. The plug
 ```markdown
 ### [name-of-plugin](source-to-obtain-plugin) (optional-variant)
 
-Does this or that. One or more paragraphs about the plugin.
-
-No need to write “An MkDocs plugin that...”, just start the sentence 
-with the verb, such as “Adds more headings” or “Lets you merge” etc.
+Does this or that. Concise description of what the plugin does, 
+one paragraph or a few. No need to write “An MkDocs plugin that...”, 
+just start the sentence with the verb, such as “Adds more headings” 
+or “Lets you merge” etc.
 
 - author: name-of-author [handle-of-author](url-to-author)
 - links: [Pypi](https://pypi.org/project/link-to-plugin-on-pypi/) | [Github](https://github.com/plugin-url) | [Docs](link-to-docs-page-or-readme)
@@ -839,6 +839,6 @@ entry_points={
     },
 ```
 
-If the plugin is on Pypi, add a `[Pypi](https://pypi.org/project/link-to-plugin-on-pypi/)` link in the `links` list item. Follow with additional links, separating them with ` | `. Use a short link descriptor such as `Github`, `Gitlab`, `Site`, `Docs`, `Demo` etc.
+If the plugin is on Pypi, add a `[Pypi](https://pypi.org/project/link-to-plugin-on-pypi/)` link in the `links` line. Follow with additional links, separating them with ` | `. Use a short link descriptor such as `Github`, `Gitlab`, `Site`, `Docs`, `Demo` etc.
 
 If the plugin is on Pypi, the `plugin-location` in the `installation` line should be the Pypi package name. If it’s only available as a publicly hosted git repo, the `plugin-location` should be `git+https://url-to-the-public-repo`. 
