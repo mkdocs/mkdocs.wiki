@@ -817,18 +817,19 @@ Example renaming plugin.
 If you add info about a new plugin, you may use the following template. The plugins are categorized in some broad categories. Place the info about the plugin into the most appropriate category. If you’re unsure, place it into the “Other” category, or — if it makes sense — add a new category (then also add it in the top list of categories, with a link).
 
 ```markdown
-### [name-of-plugin](best-source-to-obtain-the-plugin)
+### [name-of-plugin](source-to-obtain-plugin) (optional-variant)
 
 Does this or that. One or more paragraphs about the plugin.
 
-No need to write “An MkDocs plugin that...”, just start the sentence with the verb, such as “Adds more headings” or “Lets you merge” etc.
+No need to write “An MkDocs plugin that...”, just start the sentence 
+with the verb, such as “Adds more headings” or “Lets you merge” etc.
 
 - author: name-of-author [handle-of-author](url-to-author)
-- links: [Pypi](https://pypi.org/project/link-to-plugin-on-pypi/) | [Github](https://github.com/plugin-url) | [Gitlab](https://gitlab.com/plugin-url) | [Docs](link-to-docs-page-or-readme)
+- links: [Pypi](https://pypi.org/project/link-to-plugin-on-pypi/) | [Github](https://github.com/plugin-url) | [Docs](link-to-docs-page-or-readme)
 - installation: `pip install plugin-location`
 ```
 
-As `name-of-plugin` on this page, please use the `mkdocs.plugins` entry point name in `setup.py` (see below), linked to the “best” location where more info about the plugin can be found. If multiple plugins with the same name exist, add some distinguisher in parantheses after the linked `name-of-plugin`, for example `(handle-of-author)`. 
+As `name-of-plugin` on this page, please use the `mkdocs.plugins` entry point name in `setup.py` (see below), linked to the “best” location where more info about the plugin can be found. If multiple plugins with the same name exist, add an `optional-variant` in parantheses after the linked `name-of-plugin`, for example `(handle-of-author)`. 
 
 ```python
 entry_points={
