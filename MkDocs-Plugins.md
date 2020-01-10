@@ -221,7 +221,7 @@ Mkdocs absolute to relative link converter. Mkdocs officially only supports rela
 
 ### [emailprotect](https://github.com/rkoe/mkdocs-emailprotect)
 
-Try to obscure email-addresses from address-harvesting spam-bots.
+Obscures email addresses from address-harvesting spam bots.
 
 -   author: Roland Freikamp [rkoe](https://github.com/rkoe)
 -   links [Github](https://github.com/rkoe/mkdocs-emailprotect) \| [Docs](https://github.com/rkoe/mkdocs-emailprotect/blob/master/README.md)
