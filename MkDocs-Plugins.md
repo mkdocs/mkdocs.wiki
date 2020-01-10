@@ -839,4 +839,6 @@ entry_points={
     },
 ```
 
+If the plugin is on Pypi, add a `[Pypi](https://pypi.org/project/link-to-plugin-on-pypi/)` link in the `links` list item. Follow with additional links, separating them with ` | `. Use a short link descriptor such as `Github`, `Gitlab`, `Site`, `Docs`, `Demo` etc.
+
 If the plugin is on Pypi, the `plugin-location` in the `installation` line should be the Pypi package name. If it’s only available as a publicly hosted git repo, the `plugin-location` should be `git+https://url-to-the-public-repo`. 
