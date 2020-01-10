@@ -409,7 +409,12 @@ Lets you use Jinja2 filters.
 -   links: [Github](https://github.com/burnedikt/mkdocs-jinja2-filters-plugin) \| [Docs](https://github.com/burnedikt/mkdocs-jinja2-filters-plugin/blob/master/README.md)
 -   installation: `pip install git+https://github.com/burnedikt/mkdocs-jinja2-filters-plugin`
 
+### [mathy](https://github.com/justindujardin/mathy/tree/master/libraries/mathy_mkdocs)
 
+Renders [mathy](https://mathy.ai/)-specific elements in a mkdocs page by template substitution. Mathy is a A modern computer algebra system and reinforcement learning environments platform for interpretable symbolic mathematics.
+
+- author Justin DuJardin [justindujardin](https://github.com/justindujardin)
+- links: [Plugin on Github](https://github.com/justindujardin/mathy/tree/master/libraries/mathy_mkdocs) | [Mathy on Github](https://github.com/justindujardin/mathy) | [Site](https://mathy.ai/)
 
 ## Reusing content, snippets & includes
 
