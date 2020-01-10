@@ -839,4 +839,4 @@ entry_points={
     },
 ```
 
-If the plugin is on Pypi, the `plugin-location` in the `installation` line should be the Pypi package name. If it’s only available as a publicly hosted git repo, the `plugin-location` should be `git+https//url-to-the-public-repo`. 
+If the plugin is on Pypi, the `plugin-location` in the `installation` line should be the Pypi package name. If it’s only available as a publicly hosted git repo, the `plugin-location` should be `git+https://url-to-the-public-repo`. 
