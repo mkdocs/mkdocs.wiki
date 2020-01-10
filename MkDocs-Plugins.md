@@ -826,6 +826,14 @@ Example renaming plugin.
 
 _(If you discover an interesting plugin there that isn’t listed here, please add it to this page.)_
 
+### More plugins (links only)
+
+This section contains only simple links to some plugin locations. _Feel free to turn these links into proper entries on this page._
+
+- https://github.com/cmitu/mkdocs-altlink-plugin
+- https://github.com/rahult/mkdocs-user-defined-values
+- https://github.com/Netflix/atlas-docs/blob/master/plugins/mkdocs-atlas-formatting-plugin/README.md
+
 ## Contributing to this page
 
 If you add info about a new plugin, you may use the following template. The plugins are categorized in some broad categories. Place the info about the plugin into the most appropriate category. If you’re unsure, place it into the “Other” category, or — if it makes sense — add a new category (then also add it in the top list of categories, with a link).
