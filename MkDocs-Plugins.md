@@ -62,7 +62,7 @@ mkversion is a plugin for MkDocs which helps version your docs.
 
 ### [mkdocs-new-features-notifier](https://github.com/obuya/mkdocs-new-features-notifier)
 
-Notifies users of new features in software project
+Lets you notify users of new features in your product. It does this by identifying new documentation files, and having these listed under a blinking navigation entry.
 
 - author: Kevin Obuya [Obuya](https://github.com/obuya)
 - links: [Pypi](https://pypi.org/project/mkdocs-new-features-notifier/) | [Github](https://github.com/obuya/mkdocs-new-features-notifier) | [Docs](https://github.com/obuya/mkdocs-new-features-notifier/blob/master/README.md)
