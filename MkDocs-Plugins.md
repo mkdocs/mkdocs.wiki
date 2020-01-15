@@ -154,6 +154,13 @@ Injects social media cards for each entry in an awesome-list.
 -   links: [Github](https://github.com/carlosperate/mkdocs-awesome-list-plugin) \| [Docs](https://github.com/carlosperate/mkdocs-awesome-list-plugin/blob/master/README.md)
 -   installation: `pip install git+https://github.com/carlosperate/mkdocs-awesome-list-plugin`
 
+### [toc-sidebar](https://pypi.org/project/mkdocs-toc-sidebar-plugin/)
+
+Allows users to add additional content to the ToC sidebar using the Material theme.
+
+- author: Zach Hannum [midnightprioriem](https://github.com/midnightprioriem)
+- links: [Pypi](https://pypi.org/project/mkdocs-toc-sidebar-plugin/) | [Github](https://github.com/midnightprioriem/mkdocs-toc-sidebar-plugin) | [Docs](https://github.com/midnightprioriem/mkdocs-toc-sidebar-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-toc-sidebar-plugin`
 
 
 ## Search & tables of content
@@ -218,6 +225,14 @@ Automatically links heading references in the form `[My heading]`, similar to Pa
 -   links: [Github](https://github.com/pauloue/mkdocs-autoreflinks-plugin)
 -   installation: `pip install git+https://github.com/pauloue/mkdocs-autoreflinks-plugin`
 
+### [autolinks](https://github.com/midnightprioriem/mkdocs-autolinks-plugin/)
+
+Simplifies relative linking between documents. Allows you to link to pages and images within your MkDocs site without providing the entire relative path to the file in your document structure.
+
+- author: Zach Hannum [midnightprioriem](https://github.com/midnightprioriem)
+- links: [Github](https://github.com/midnightprioriem/mkdocs-autolinks-plugin) | [Docs](https://github.com/midnightprioriem/mkdocs-autolinks-plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/midnightprioriem/mkdocs-autolinks-plugin`
+
 ### [abs-to-rel](https://github.com/sander76/mkdocs-abs-rel-plugin)
 
 Mkdocs absolute to relative link converter. Mkdocs officially only supports relative links. While this makes sense there are situation where it is useful to make use of absolute links. For example when creating a document with absolute links to an image folder. If that file is to be moved later on, links are kept intact.
@@ -258,6 +273,13 @@ Validates URLs in rendered HTML files.
 -   links: [Pypi](https://pypi.org/project/mkdocs-htmlproofer-plugin/) \| [Github](https://github.com/manuzhang/mkdocs-htmlproofer-plugin) \| [Docs](https://github.com/manuzhang/mkdocs-htmlproofer-plugin/blob/master/README.md)
 -   installation: `pip install mkdocs-htmlproofer-plugin`
 
+### [tooltipster-links](https://pypi.org/project/mkdocs-tooltipster-links-plugin/)
+
+Adds tooltips to preview the content of page links using tooltipster.
+
+- author: Zach Hannum [midnightprioriem](https://github.com/midnightprioriem)
+- links: [Pypi](https://pypi.org/project/mkdocs-tooltipster-links-plugin/) | [Github](https://github.com/midnightprioriem/mkdocs-tooltipster-links-plugin) | [Docs](https://github.com/midnightprioriem/mkdocs-tooltipster-links-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-tooltipster-links-plugin`
 
 
 ## HTML processing & CSS styling
@@ -795,7 +817,13 @@ _No description at this point._
 -   links: [Pypi](https://pypi.org/project/mkdocs-file-selector/)
 -   installation: `pip install mkdocs-file-selector`
 
+### [vim-md-tags](https://pypi.org/project/mkdocs-vim-md-tags-plugin/)
 
+Creates a vim tag file of all markdown files for autocompleting and navigating through markdown pages in `vim`.
+
+- author: Zach Hannum [midnightprioriem](https://github.com/midnightprioriem)
+- links: [Pypi](https://pypi.org/project/mkdocs-vim-md-tags-plugin/) | [Github](https://github.com/midnightprioriem/mkdocs-vim-md-tags-plugin) | [Docs](https://github.com/midnightprioriem/mkdocs-vim-md-tags-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-vim-md-tags-plugin`
 
 ## Example & custom plugins
 
