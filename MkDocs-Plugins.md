@@ -63,6 +63,13 @@ mkversion is a plugin for MkDocs which helps version your docs.
 -   links: [Pypi](https://pypi.org/project/mkversion/)
 -   installation: `pip install mkversion`
 
+### [mkdocs-new-features-notifier](https://github.com/obuya/mkdocs-new-features-notifier) 
+
+Notifies users of new features in software project
+
+- author: Kevin Obuya [Obuya](https://github.com/obuya)
+- links: [Pypi](https://pypi.org/project/mkdocs-new-features-notifier/) | [Github](https://github.com/obuya/mkdocs-new-features-notifier) | [Docs](https://github.com/obuya/mkdocs-new-features-notifier/blob/master/README.md)
+- installation: `pip install mkdocs-new-features-notifier`
 
 
 ## Internationalization & localization
