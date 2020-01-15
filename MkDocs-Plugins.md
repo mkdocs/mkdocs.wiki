@@ -619,6 +619,14 @@ Exports content pages as PDF files. The pdf-export plugin will export all markdo
 -   links: [Pypi](https://pypi.org/project/mkdocs-pdf-export-plugin/) \| [Github](https://github.com/zhaoterryy/mkdocs-pdf-export-plugin) \| [Docs](https://github.com/zhaoterryy/mkdocs-pdf-export-plugin/blob/master/README.md)
 -   installation: `pip install mkdocs-pdf-export-plugin`
 
+### [mk2pdf-export](https://github.com/HaoLiuHust/mkdocs-mk2pdf-plugin)
+
+The plugin will export all markdown pages in your MkDocs repository as PDF files using pandoc. The exported documents support many advanced features missing in most other PDF exports, such as PDF navigation, PDF pagenum.
+
+-   author: Liu, Hao [HaoLiuHust](https://github.com/HaoLiuHust)
+-   links: [Pypi](https://pypi.org/project/mkdocs-mk2pdf-plugin/) \| [Github](https://github.com/HaoLiuHust/mkdocs-mk2pdf-plugin) \| [Docs](https://github.com/HaoLiuHust/mkdocs-mk2pdf-plugin/blob/master/README.md)
+-   installation: `pip install mkdocs-mk2pdf-plugin`
+
 ### [cordova](https://gitlab.com/lramage/mkdocs-cordova-plugin)
 
 Deploys documentation to any mobile device via [Apache Cordova](https://cordova.apache.org/).
