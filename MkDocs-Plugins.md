@@ -609,6 +609,15 @@ Read a page’s metadata to search for a field called `edit_url` and forces to u
 - author: DHIS2 [dhis2](https://github.com/dhis2)
 - links: [Github](https://github.com/dhis2/dhis2-docs/blob/master/tools/python/edit_url/) \| [Docs](https://github.com/dhis2/dhis2-docs/blob/master/tools/python/edit_url/README.md)
 
+### [vim-md-tags](https://pypi.org/project/mkdocs-vim-md-tags-plugin/)
+
+Creates a vim tag file of all markdown files for autocompleting and navigating through markdown pages in `vim`.
+
+- author: Zach Hannum [midnightprioriem](https://github.com/midnightprioriem)
+- links: [Pypi](https://pypi.org/project/mkdocs-vim-md-tags-plugin/) | [Github](https://github.com/midnightprioriem/mkdocs-vim-md-tags-plugin) | [Docs](https://github.com/midnightprioriem/mkdocs-vim-md-tags-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-vim-md-tags-plugin`
+
+
 ## PDF & site conversion
 
 ### [mkpdfs](https://github.com/comwes/mkpdfs-mkdocs-plugin)
@@ -789,14 +798,6 @@ _No description at this point._
 - author: Avente LLC
 - links: [Pypi](https://pypi.org/project/mkdocs-file-selector/)
 - installation: `pip install mkdocs-file-selector`
-
-### [vim-md-tags](https://pypi.org/project/mkdocs-vim-md-tags-plugin/)
-
-Creates a vim tag file of all markdown files for autocompleting and navigating through markdown pages in `vim`.
-
-- author: Zach Hannum [midnightprioriem](https://github.com/midnightprioriem)
-- links: [Pypi](https://pypi.org/project/mkdocs-vim-md-tags-plugin/) | [Github](https://github.com/midnightprioriem/mkdocs-vim-md-tags-plugin) | [Docs](https://github.com/midnightprioriem/mkdocs-vim-md-tags-plugin/blob/master/README.md)
-- installation: `pip install mkdocs-vim-md-tags-plugin`
 
 ## Example & custom plugins
 
