@@ -2,14 +2,11 @@ This page contains a list of some 3rd-party MkDocs plugins, organized in the fol
 
 [Site management](#site-management) \| [Internationalization & localization](#internationalization--localization) \| [Navigation & page building](#navigation--page-building) \| [Search & tables of content](#search--tables-of-content) \| [Links & references](#links--references) \| [HTML processing & CSS styling](#html-processing--css-styling) \| [Code execution, variables & templating](#code-execution-variables--templating) \| [Reusing content, snippets & includes](#reusing-content-snippets--includes) \| [Git repos & info](#git-repos--info) \| [API documentation building](#api-documentation-building) \| [Authoring](#authoring) \| [PDF & site conversion](#pdf--site-conversion) \| [Blogging](#blogging) \| [Web services](#web-services) \| [Citations & bibliography](#citations--bibliography) \| [Images, charts & graphs](#images-charts--graphs) \| [Other](#other) \| [Example & custom plugins](#example--custom-plugins)
 
--   Read about [using plugins](https://www.mkdocs.org/user-guide/configuration/#plugins)
--   If you find a plugin that is not listed here, [contribute to this page](#contributing-to-this-page)
--   Check [Additional resources](#additional-resources) for more plugins
-
-
+- Read about [using plugins](https://www.mkdocs.org/user-guide/configuration/#plugins)
+- If you find a plugin that is not listed here, [contribute to this page](#contributing-to-this-page)
+- Check [Additional resources](#additional-resources) for more plugins
 
 ## Site management
-
 
 ### [monorepo](https://github.com/spotify/mkdocs-monorepo-plugin)
 
@@ -17,53 +14,53 @@ Build multiple documentation in a single Mkdocs. Designed for large codebases.
 
 This plugin enables you to build multiple sets of documentation in a single Mkdocs. It is designed to address writing documentation in Spotify’s largest and most business-critical codebases (typically monoliths or monorepos).
 
--   **Support for multiple `docs/` folders in Mkdocs.** Having a single `docs/` folder in a large codebase is hard to maintain. Who owns which documentation? What code is it associated with? Bringing docs closer to the associated code enables you to update them better, as well as leverage folder-based features such as [GitHub Codeowners].
+- **Support for multiple `docs/` folders in Mkdocs.** Having a single `docs/` folder in a large codebase is hard to maintain. Who owns which documentation? What code is it associated with? Bringing docs closer to the associated code enables you to update them better, as well as leverage folder-based features such as [GitHub Codeowners].
 
--   **Support for multiple navigations.** In Spotify, large repositories typically are split up by multiple owners. These are split by folders. By introducing multiple `mkdocs.yml` files along with multiple `docs/` folder, each team can take ownership of their own navigation. This plugin then intelligently merges of the documentation together into a single repository.
+- **Support for multiple navigations.** In Spotify, large repositories typically are split up by multiple owners. These are split by folders. By introducing multiple `mkdocs.yml` files along with multiple `docs/` folder, each team can take ownership of their own navigation. This plugin then intelligently merges of the documentation together into a single repository.
 
--   **Support across multiple repositories.** Using [Git Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) it is possible to merge documentation across multiple repositories into a single codebase dynamically.
+- **Support across multiple repositories.** Using [Git Submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) it is possible to merge documentation across multiple repositories into a single codebase dynamically.
 
--   **The same great Mkdocs developer experience.** It is possible to run `mkdocs serve` in the root to merge all of your documentation together, or in a subfolder to build specific documentation. Autoreload still works as usual. No more using [symlinks](https://devdojo.com/tutorials/what-is-a-symlink**)!
+- **The same great Mkdocs developer experience.** It is possible to run `mkdocs serve` in the root to merge all of your documentation together, or in a subfolder to build specific documentation. Autoreload still works as usual. No more using [symlinks](https://devdojo.com/tutorials/what-is-a-symlink**)!
 
 > **Note: This plugin is in beta.** Whilst it is not expected to significantly change in functionality, it may not yet be fully compatible with other Mkdocs configuration and thus may break with some advanced configurations. Once these have been resolved and all bugs have been ironed out, we will move this to a stable release.
 
--   author: Spotify [spotify](https://github.com/spotify)
--   links: [Pypi](https://pypi.org/project/mkdocs-monorepo-plugin/) \| [Github](https://github.com/spotify/mkdocs-monorepo-plugin) \| [Docs](https://spotify.github.io/mkdocs-monorepo-plugin/) \| [Demo](https://spotify.github.io/mkdocs-monorepo-plugin/monorepo-example/) \| [Blog Post](https://labs.spotify.com/2019/10/01/solving-documentation-for-monoliths-and-monorepos/)
--   installation: `pip install mkdocs-monorepo-plugin`
+- author: Spotify [spotify](https://github.com/spotify)
+- links: [Pypi](https://pypi.org/project/mkdocs-monorepo-plugin/) \| [Github](https://github.com/spotify/mkdocs-monorepo-plugin) \| [Docs](https://spotify.github.io/mkdocs-monorepo-plugin/) \| [Demo](https://spotify.github.io/mkdocs-monorepo-plugin/monorepo-example/) \| [Blog Post](https://labs.spotify.com/2019/10/01/solving-documentation-for-monoliths-and-monorepos/)
+- installation: `pip install mkdocs-monorepo-plugin`
 
 ### [subsite](https://github.com/inuits/mkdocs-subsite)
 
 Lets you integrate standalone MkDocs git submodules into a main repo.
 
--   author: Jakub Zárybnický [inuits](https://github.com/inuits)
--   links: [Github](https://github.com/inuits/mkdocs-subsite) \| [Docs](https://github.com/inuits/mkdocs-subsite/blob/master/README.md)
--   installation: `pip install git+https://github.com/inuits/mkdocs-subsite`
+- author: Jakub Zárybnický [inuits](https://github.com/inuits)
+- links: [Github](https://github.com/inuits/mkdocs-subsite) \| [Docs](https://github.com/inuits/mkdocs-subsite/blob/master/README.md)
+- installation: `pip install git+https://github.com/inuits/mkdocs-subsite`
 
 ### [multiple](https://github.com/experimaestro/mkdocs-multiple)
 
 Allows to merge mkdocs documentations dynamically
 
--   author: [experimaestro](https://github.com/experimaestro)
--   links: [Github](https://github.com/experimaestro/mkdocs-multiple) \| [Docs](https://github.com/experimaestro/mkdocs-multiple/blob/master/README.md)
--   installation: `pip install git+https://github.com/experimaestro/mkdocs-multiple`
+- author: [experimaestro](https://github.com/experimaestro)
+- links: [Github](https://github.com/experimaestro/mkdocs-multiple) \| [Docs](https://github.com/experimaestro/mkdocs-multiple/blob/master/README.md)
+- installation: `pip install git+https://github.com/experimaestro/mkdocs-multiple`
 
 ### [mkdocs-versioning](https://github.com/zayd62/mkdocs-versioning)
 
 Lets you build different versions of documentation. For example, a newer versions of some software may work differently from an older version and it is important that users of an older version of the software reads the appropriate version of the documentation in order to ensure that the user has the correct information and uses the software appropriately.
 
--   author: Zayd Patel [zayd62](https://github.com/zayd62)
--   links: [Pypi](https://pypi.org/project/mkdocs-versioning/) \| [Github](https://github.com/zayd62/mkdocs-versioning) \| [Docs](https://zayd62.github.io/mkdocs-versioning/)
--   installation: `pip install mkdocs-versioning`
+- author: Zayd Patel [zayd62](https://github.com/zayd62)
+- links: [Pypi](https://pypi.org/project/mkdocs-versioning/) \| [Github](https://github.com/zayd62/mkdocs-versioning) \| [Docs](https://zayd62.github.io/mkdocs-versioning/)
+- installation: `pip install mkdocs-versioning`
 
 ### [mkversion](https://pypi.org/project/mkversion/)
 
 mkversion is a plugin for MkDocs which helps version your docs.
 
--   author: Jonathan Gray [greenape](https://github.com/greenape)
--   links: [Pypi](https://pypi.org/project/mkversion/)
--   installation: `pip install mkversion`
+- author: Jonathan Gray [greenape](https://github.com/greenape)
+- links: [Pypi](https://pypi.org/project/mkversion/)
+- installation: `pip install mkversion`
 
-### [mkdocs-new-features-notifier](https://github.com/obuya/mkdocs-new-features-notifier) 
+### [mkdocs-new-features-notifier](https://github.com/obuya/mkdocs-new-features-notifier)
 
 Notifies users of new features in software project
 
@@ -71,46 +68,41 @@ Notifies users of new features in software project
 - links: [Pypi](https://pypi.org/project/mkdocs-new-features-notifier/) | [Github](https://github.com/obuya/mkdocs-new-features-notifier) | [Docs](https://github.com/obuya/mkdocs-new-features-notifier/blob/master/README.md)
 - installation: `pip install mkdocs-new-features-notifier`
 
-
 ## Internationalization & localization
-
 
 ### [multilang](https://pypi.org/project/mkdocs-multilang/)
 
 Serving locale-dependent pages. _No documentation at this point_.
 
--   author: Avente LLC
--   links: [Pypi](https://pypi.org/project/mkdocs-multilang/)
--   installation: `pip install mkdocs-multilang`
+- author: Avente LLC
+- links: [Pypi](https://pypi.org/project/mkdocs-multilang/)
+- installation: `pip install mkdocs-multilang`
 
 ### [image-localization](https://pypi.org/project/mkdocs-image-localization/)
 
 Serving locale-dependent images. _No documentation at this point_.
 
--   author: Avente LLC
--   links: [Pypi](https://pypi.org/project/mkdocs-image-localization/)
--   installation: `pip install mkdocs-image-localization/`
-
-
+- author: Avente LLC
+- links: [Pypi](https://pypi.org/project/mkdocs-image-localization/)
+- installation: `pip install mkdocs-image-localization/`
 
 ## Navigation & page building
 
-
 ### [exclude](https://github.com/apenwarr/mkdocs-exclude)
 
-Lets you exclude arbitrary file paths and patterns from the input.  Normally, mkdocs will include every file in the docs directory in the output, which is not always what you want.
+Lets you exclude arbitrary file paths and patterns from the input. Normally, mkdocs will include every file in the docs directory in the output, which is not always what you want.
 
--   author: [apenwarr](https://github.com/apenwarr)
--   links: [Github](https://github.com/apenwarr/mkdocs-exclude) \| [Docs](https://github.com/apenwarr/mkdocs-exclude/blob/master/README.md)
--   installation: `pip install git+https://github.com/apenwarr/mkdocs-exclude`
+- author: [apenwarr](https://github.com/apenwarr)
+- links: [Github](https://github.com/apenwarr/mkdocs-exclude) \| [Docs](https://github.com/apenwarr/mkdocs-exclude/blob/master/README.md)
+- installation: `pip install git+https://github.com/apenwarr/mkdocs-exclude`
 
 ### [select-files](https://github.com/supcik/mkdocs-select-files)
 
 Filters out files (pages) using a parametrized regular expression.
 
--   author: Jacques Supcik [supcik](https://github.com/supcik)
--   links: [Pypi](https://pypi.org/project/mkdocs-select-files/) \| [Github](https://github.com/supcik/mkdocs-select-files) \| [Docs](https://github.com/supcik/mkdocs-select-files/blob/master/README.md)
--   installation: `pip install mkdocs-select-files`
+- author: Jacques Supcik [supcik](https://github.com/supcik)
+- links: [Pypi](https://pypi.org/project/mkdocs-select-files/) \| [Github](https://github.com/supcik/mkdocs-select-files) \| [Docs](https://github.com/supcik/mkdocs-select-files/blob/master/README.md)
+- installation: `pip install mkdocs-select-files`
 
 ### [awesome-pages](https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin)
 
@@ -118,41 +110,41 @@ Simplifies configuring page titles and their order. Allows you to customize how 
 
 > **Note:** This plugin works best without a `nav` or `pages` entry in your `mkdocs.yml`. Having a `nav` entry is supported, but you might not get the results you expect, especially if your `nav` structure doesn’t match the file structure.
 
--   author: Lukas Geiter [lukasgeiter](https://github.com/lukasgeiter)
--   links: [Pypi](https://pypi.org/project/mkdocs-awesome-pages-plugin/) \| [Github](https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin) \| [Docs](https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin/blob/master/README.md)
--   installation: `pip install git+`
+- author: Lukas Geiter [lukasgeiter](https://github.com/lukasgeiter)
+- links: [Pypi](https://pypi.org/project/mkdocs-awesome-pages-plugin/) \| [Github](https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin) \| [Docs](https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin/blob/master/README.md)
+- installation: `pip install git+`
 
 ### [mkdocs-nav-enhancements](https://pypi.org/project/mkdocs-nav-enhancements/)
 
 Enhances the nav. Supports more types of Markdown titles, including level 1–6 atx-style headers and Setext-style headers. Collapses folders with only one file in, to help keep the nav clean.
 
--   author: Ryan Conway [rylon](https://github.com/rylon/)
--   links: [Pypi](https://pypi.org/project/mkdocs-nav-enhancements/)
--   installation: `pip install mkdocs-nav-enhancements`
+- author: Ryan Conway [rylon](https://github.com/rylon/)
+- links: [Pypi](https://pypi.org/project/mkdocs-nav-enhancements/)
+- installation: `pip install mkdocs-nav-enhancements`
 
 ### [navtitles](https://github.com/andyoakley/mkdocs-navtitles)
 
 Ensures that all entries in the site navigation are shown with their best title. By default, if titles are not specified in the configuration yaml, the file name is used in their place which may not always be aesthetically pleasing. The plugin will add some build overhead as it effectively loads all pages twice.
 
--   author: Andy Oakley [andyoakley](https://github.com/andyoakley)
--   links: [Github](https://github.com/andyoakley/mkdocs-navtitles) \| [Docs](https://github.com/andyoakley/mkdocs-navtitles/blob/master/README.md)
--   installation: `pip install git+https://github.com/andyoakley/mkdocs-navtitles`
+- author: Andy Oakley [andyoakley](https://github.com/andyoakley)
+- links: [Github](https://github.com/andyoakley/mkdocs-navtitles) \| [Docs](https://github.com/andyoakley/mkdocs-navtitles/blob/master/README.md)
+- installation: `pip install git+https://github.com/andyoakley/mkdocs-navtitles`
 
 ### [encryptcontent](https://github.com/CoinK0in/mkdocs-encryptcontent-plugin)
 
 Allows you to have password protected articles and pages in MkDocs. The content is encrypted with AES-256 in Python using PyCrypto, and decrypted in the browser with Crypto-JS. It has been tested in Python 2.7 and Python 3.5.
 
--   author: [CoinK0in](https://github.com/CoinK0in)
--   links: [Github](https://github.com/CoinK0in/mkdocs-encryptcontent-plugin) \| [Docs](https://github.com/CoinK0in/mkdocs-encryptcontent-plugin/blob/master/README.md)
--   installation: `pip install git+https://github.com/CoinK0in/mkdocs-encryptcontent-plugin`
+- author: [CoinK0in](https://github.com/CoinK0in)
+- links: [Github](https://github.com/CoinK0in/mkdocs-encryptcontent-plugin) \| [Docs](https://github.com/CoinK0in/mkdocs-encryptcontent-plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/CoinK0in/mkdocs-encryptcontent-plugin`
 
 ### [awesome-list](https://github.com/carlosperate/mkdocs-awesome-list-plugin)
 
 Injects social media cards for each entry in an awesome-list.
 
--   author: Carlos Pereira Atencio [carlosperate](https://github.com/carlosperate)
--   links: [Github](https://github.com/carlosperate/mkdocs-awesome-list-plugin) \| [Docs](https://github.com/carlosperate/mkdocs-awesome-list-plugin/blob/master/README.md)
--   installation: `pip install git+https://github.com/carlosperate/mkdocs-awesome-list-plugin`
+- author: Carlos Pereira Atencio [carlosperate](https://github.com/carlosperate)
+- links: [Github](https://github.com/carlosperate/mkdocs-awesome-list-plugin) \| [Docs](https://github.com/carlosperate/mkdocs-awesome-list-plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/carlosperate/mkdocs-awesome-list-plugin`
 
 ### [toc-sidebar](https://pypi.org/project/mkdocs-toc-sidebar-plugin/)
 
@@ -162,9 +154,7 @@ Allows users to add additional content to the ToC sidebar using the Material the
 - links: [Pypi](https://pypi.org/project/mkdocs-toc-sidebar-plugin/) | [Github](https://github.com/midnightprioriem/mkdocs-toc-sidebar-plugin) | [Docs](https://github.com/midnightprioriem/mkdocs-toc-sidebar-plugin/blob/master/README.md)
 - installation: `pip install mkdocs-toc-sidebar-plugin`
 
-
 ## Search & tables of content
-
 
 ### [search](https://www.mkdocs.org/user-guide/configuration/#plugins)
 
@@ -174,17 +164,17 @@ Built-in MkDocs search plugin.
 
 Fork of the built-in search plugin that excludes code blocks and tables, which becomes necessary when hosting notebooks and other large content.
 
--   author: Andy Oakley [andyoakley](https://github.com/andyoakley)
--   links: [Github](https://github.com/andyoakley/mkdocs-fastsearch) \| [Docs](https://github.com/andyoakley/mkdocs-fastsearch/blob/master/README.md)
--   installation: `pip install git+https://github.com/andyoakley/mkdocs-fastsearch`
+- author: Andy Oakley [andyoakley](https://github.com/andyoakley)
+- links: [Github](https://github.com/andyoakley/mkdocs-fastsearch) \| [Docs](https://github.com/andyoakley/mkdocs-fastsearch/blob/master/README.md)
+- installation: `pip install git+https://github.com/andyoakley/mkdocs-fastsearch`
 
 ### [localsearch](https://github.com/wilhelmer/mkdocs-localsearch)
 
 A MkDocs plugin to replace the native “search” plugin with a search plugin that also works locally (file:// protocol). This plugin currently only works with the Material for MkDocs theme.
 
--   author: [wilhelmer](https://github.com/wilhelmer)
--   links: [Pypi](https://pypi.org/project/mkdocs-localsearch/) \| [Github](https://github.com/wilhelmer/mkdocs-localsearch) \| [Docs](https://github.com/wilhelmer/mkdocs-localsearch/blob/master/README.md)
--   installation `pip install mkdocs-localsearch`
+- author: [wilhelmer](https://github.com/wilhelmer)
+- links: [Pypi](https://pypi.org/project/mkdocs-localsearch/) \| [Github](https://github.com/wilhelmer/mkdocs-localsearch) \| [Docs](https://github.com/wilhelmer/mkdocs-localsearch/blob/master/README.md)
+- installation `pip install mkdocs-localsearch`
 
 ### [tags](https://github.com/jldiaz/mkdocs-plugin-tags)
 
@@ -194,36 +184,34 @@ Support for tags in the yaml-metadata in the header of markdown files. Extracts 
 ---
 title: Welcome
 tags:
- - testing
- - unimportant
+  - testing
+  - unimportant
 ---
+
 # Welcome to MkDocs
 ```
 
--   author: [jldiaz](https://github.com/jldiaz)
--   links: [Github](https://github.com/jldiaz/mkdocs-plugin-tags) \| [Docs](https://github.com/jldiaz/mkdocs-plugin-tags/blob/master/README.md)
--   installation: `pip install git+https://github.com/jldiaz/mkdocs-plugin-tags`
+- author: [jldiaz](https://github.com/jldiaz)
+- links: [Github](https://github.com/jldiaz/mkdocs-plugin-tags) \| [Docs](https://github.com/jldiaz/mkdocs-plugin-tags/blob/master/README.md)
+- installation: `pip install git+https://github.com/jldiaz/mkdocs-plugin-tags`
 
 ### [mdoctag](https://github.com/srymh/MkdocsTagPlugin)
 
 This plugin just make a json file that contains meta data “tags”. To display aggregation of tag, you need to make pages referencing the json file.
 
--   author: [srymh](https://github.com/srymh)
--   links: [Github](https://github.com/srymh/MkdocsTagPlugin) \| [Docs](https://github.com/srymh/MkdocsTagPlugin/blob/master/README.md) \| [Demo](https://srymh.github.io/mdoctag-demo/)
--   installation: `pip install git+https://github.com/srymh/MkdocsTagPlugin`
-
-
+- author: [srymh](https://github.com/srymh)
+- links: [Github](https://github.com/srymh/MkdocsTagPlugin) \| [Docs](https://github.com/srymh/MkdocsTagPlugin/blob/master/README.md) \| [Demo](https://srymh.github.io/mdoctag-demo/)
+- installation: `pip install git+https://github.com/srymh/MkdocsTagPlugin`
 
 ## Links & references
-
 
 ### [autoreflinks](https://github.com/pauloue/mkdocs-autoreflinks-plugin)
 
 Automatically links heading references in the form `[My heading]`, similar to Pandoc’s `implicit_header_references` [extension](https://pandoc.org/MANUAL.html#extension-implicit_header_references).
 
--   author: Paul Ouellette [pauloue](https://github.com/pauloue)
--   links: [Github](https://github.com/pauloue/mkdocs-autoreflinks-plugin)
--   installation: `pip install git+https://github.com/pauloue/mkdocs-autoreflinks-plugin`
+- author: Paul Ouellette [pauloue](https://github.com/pauloue)
+- links: [Github](https://github.com/pauloue/mkdocs-autoreflinks-plugin)
+- installation: `pip install git+https://github.com/pauloue/mkdocs-autoreflinks-plugin`
 
 ### [autolinks](https://github.com/midnightprioriem/mkdocs-autolinks-plugin/)
 
@@ -237,41 +225,41 @@ Simplifies relative linking between documents. Allows you to link to pages and i
 
 Mkdocs absolute to relative link converter. Mkdocs officially only supports relative links. While this makes sense there are situation where it is useful to make use of absolute links. For example when creating a document with absolute links to an image folder. If that file is to be moved later on, links are kept intact.
 
--   author: Sander [sander76](https://github.com/sander76)
--   links: [Github](https://github.com/sander76/mkdocs-abs-rel-plugin) \| [Docs](https://github.com/sander76/mkdocs-abs-rel-plugin/blob/master/readme.md)
--   installation: `pip install git+https://github.com/sander76/mkdocs-abs-rel-plugin`
+- author: Sander [sander76](https://github.com/sander76)
+- links: [Github](https://github.com/sander76/mkdocs-abs-rel-plugin) \| [Docs](https://github.com/sander76/mkdocs-abs-rel-plugin/blob/master/readme.md)
+- installation: `pip install git+https://github.com/sander76/mkdocs-abs-rel-plugin`
 
 ### [emailprotect](https://github.com/rkoe/mkdocs-emailprotect)
 
 Obscures email addresses from address-harvesting spam bots.
 
--   author: Roland Freikamp [rkoe](https://github.com/rkoe)
--   links [Github](https://github.com/rkoe/mkdocs-emailprotect) \| [Docs](https://github.com/rkoe/mkdocs-emailprotect/blob/master/README.md)
--   installation: `pip install git+https://github.com/rkoe/mkdocs-emailprotect`
+- author: Roland Freikamp [rkoe](https://github.com/rkoe)
+- links [Github](https://github.com/rkoe/mkdocs-emailprotect) \| [Docs](https://github.com/rkoe/mkdocs-emailprotect/blob/master/README.md)
+- installation: `pip install git+https://github.com/rkoe/mkdocs-emailprotect`
 
 ### [linkpatcher-plugin](https://github.com/sekikawattt/mkdocs-linkpatcher-plugin)
 
 Extends the Markdown syntax by providing an alternative `:` header prefix, and provides special autolinking functionality for such headers.
 
--   author: [sekikawattt](https://github.com/sekikawattt)
--   links: [Github](https://github.com/sekikawattt/mkdocs-linkpatcher-plugin) \| [Docs](https://github.com/sekikawattt/mkdocs-linkpatcher-plugin/blob/master/README.md)
--   installation: `pip install git+https://github.com/sekikawattt/mkdocs-linkpatcher-plugin`
+- author: [sekikawattt](https://github.com/sekikawattt)
+- links: [Github](https://github.com/sekikawattt/mkdocs-linkpatcher-plugin) \| [Docs](https://github.com/sekikawattt/mkdocs-linkpatcher-plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/sekikawattt/mkdocs-linkpatcher-plugin`
 
 ### [redirects](https://pypi.org/project/mkdocs-redirects/)
 
-Makes it easy to create dynamic page redirects, so you can move docs around and prevent broken links.  Instead of using the meta “redirect:” support (which requires you to have extraneous Markdown files cluttering up your docs folder), this plugin dynamically generates the meta redirect HTML pages in the site_dir based on configuration in mkdocs.yml mapping old paths to new page locations.
+Makes it easy to create dynamic page redirects, so you can move docs around and prevent broken links. Instead of using the meta “redirect:” support (which requires you to have extraneous Markdown files cluttering up your docs folder), this plugin dynamically generates the meta redirect HTML pages in the site_dir based on configuration in mkdocs.yml mapping old paths to new page locations.
 
--   author: [datarobot](https://github.com/datarobot)
--   links: [Pypi](https://pypi.org/project/mkdocs-redirects/) \| [Github](https://github.com/datarobot/mkdocs-redirects) \| [Docs](https://github.com/datarobot/mkdocs-redirects/blob/master/README.md)
--   installation: `pip install mkdocs-redirects`
+- author: [datarobot](https://github.com/datarobot)
+- links: [Pypi](https://pypi.org/project/mkdocs-redirects/) \| [Github](https://github.com/datarobot/mkdocs-redirects) \| [Docs](https://github.com/datarobot/mkdocs-redirects/blob/master/README.md)
+- installation: `pip install mkdocs-redirects`
 
 ### [htmlproofer](https://github.com/manuzhang/mkdocs-htmlproofer-plugin)
 
 Validates URLs in rendered HTML files.
 
--   author: Manu Zhang [manuzhang](https://github.com/manuzhang)
--   links: [Pypi](https://pypi.org/project/mkdocs-htmlproofer-plugin/) \| [Github](https://github.com/manuzhang/mkdocs-htmlproofer-plugin) \| [Docs](https://github.com/manuzhang/mkdocs-htmlproofer-plugin/blob/master/README.md)
--   installation: `pip install mkdocs-htmlproofer-plugin`
+- author: Manu Zhang [manuzhang](https://github.com/manuzhang)
+- links: [Pypi](https://pypi.org/project/mkdocs-htmlproofer-plugin/) \| [Github](https://github.com/manuzhang/mkdocs-htmlproofer-plugin) \| [Docs](https://github.com/manuzhang/mkdocs-htmlproofer-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-htmlproofer-plugin`
 
 ### [tooltipster-links](https://pypi.org/project/mkdocs-tooltipster-links-plugin/)
 
@@ -281,102 +269,105 @@ Adds tooltips to preview the content of page links using tooltipster.
 - links: [Pypi](https://pypi.org/project/mkdocs-tooltipster-links-plugin/) | [Github](https://github.com/midnightprioriem/mkdocs-tooltipster-links-plugin) | [Docs](https://github.com/midnightprioriem/mkdocs-tooltipster-links-plugin/blob/master/README.md)
 - installation: `pip install mkdocs-tooltipster-links-plugin`
 
+### [alternate-link](https://github.com/cmitu/mkdocs-altlink-plugin)
+
+Simplifies internal links. Very simple mkdocs plugin to enable an alternate syntax for internal links, removing the need to add the .md suffix for the target page.
+
+- author: Cristi Mitrana [cmitu](https://github.com/cmitu)
+- links: [Github](https://github.com/cmitu/mkdocs-altlink-plugin) | [Docs](https://github.com/cmitu/mkdocs-altlink-plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/cmitu/mkdocs-altlink-plugin/`
 
 ## HTML processing & CSS styling
-
 
 ### [docstyler](https://github.com/hfagerlund/mkdocs-docstyler-plugin)
 
 Adds persistent, preferred and/or alternate stylesheet links to custom MkDocs themes.
 
--   author: Heini Fagerlund [hfagerlund](https://github.com/hfagerlund)
--   links: [Github](https://github.com/hfagerlund/mkdocs-docstyler-plugin) \| [Docs](https://github.com/hfagerlund/mkdocs-docstyler-plugin/blob/master/README.md)
--   installation: `pip install git+https://github.com/hfagerlund/mkdocs-docstyler-plugin`
+- author: Heini Fagerlund [hfagerlund](https://github.com/hfagerlund)
+- links: [Github](https://github.com/hfagerlund/mkdocs-docstyler-plugin) \| [Docs](https://github.com/hfagerlund/mkdocs-docstyler-plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/hfagerlund/mkdocs-docstyler-plugin`
 
 ### [mkdocs-add-teaser](https://github.com/wilhelmer/mkdocs-add-teaser)
 
 Adds a custom CSS class to the first paragraph after the first heading 1 in all pages of your project. This is useful if the first paragraph of your pages always contains information that should stand out from the rest of the text, e.g., that should be printed in bold.
 
--   author: Lars Wilhelmer [wilhelmer](https://github.com/wilhelmer)
--   links: [Github](https://github.com/wilhelmer/mkdocs-add-teaser)
--   installation: `pip install git+https://github.com/wilhelmer/mkdocs-add-teaser`
+- author: Lars Wilhelmer [wilhelmer](https://github.com/wilhelmer)
+- links: [Github](https://github.com/wilhelmer/mkdocs-add-teaser)
+- installation: `pip install git+https://github.com/wilhelmer/mkdocs-add-teaser`
 
 ### [mkdocs_safe_text](https://github.com/raimon49/mkdocs-safe-text-plugin)
 
 Filter HTML tags from Markdown sources. Only allows raw HTML tags specified in the plugin’s whitelist.
 
--   author: raimon [raimon49](https://github.com/raimon49)
--   links: [Pypi](https://pypi.org/project/mkdocs-safe-text-plugin/) \| [Github](https://github.com/raimon49/mkdocs-safe-text-plugin) \| [Docs](https://github.com/raimon49/mkdocs-safe-text-plugin/blob/master/README.md)
--   installation: `pip install mkdocs-safe-text-plugin`
+- author: raimon [raimon49](https://github.com/raimon49)
+- links: [Pypi](https://pypi.org/project/mkdocs-safe-text-plugin/) \| [Github](https://github.com/raimon49/mkdocs-safe-text-plugin) \| [Docs](https://github.com/raimon49/mkdocs-safe-text-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-safe-text-plugin`
 
 ### [minify](https://github.com/byrnereese/mkdocs-minify-plugin)
 
 Minifies the HTML of the page just prior to being written to disk.
 
--   author: Byrne Reese [byrnereese](https://github.com/byrnereese)
--   links: [Pypi](https://pypi.org/project/mkdocs-minify-plugin/) \| [Github](https://github.com/byrnereese/mkdocs-minify-plugin) \| [Docs](https://github.com/byrnereese/mkdocs-minify-plugin/blob/master/README.md)
--   installation: `pip install mkdocs-minify-plugin`
+- author: Byrne Reese [byrnereese](https://github.com/byrnereese)
+- links: [Pypi](https://pypi.org/project/mkdocs-minify-plugin/) \| [Github](https://github.com/byrnereese/mkdocs-minify-plugin) \| [Docs](https://github.com/byrnereese/mkdocs-minify-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-minify-plugin`
 
 ### [bootstrap-tables](https://github.com/byrnereese/mkdocs-bootstrap-tables-plugin)
 
 Adds Bootstrap classes to plain/naked tables generated by Markdown. This improves styling of tables if you are using the Bootstrap CSS framework. It should have no effect for all other tables.
 
--   author: Byrne Reese [byrnereese](https://github.com/byrnereese)
--   links: [Github](https://github.com/byrnereese/mkdocs-bootstrap-tables-plugin) \| [Docs](https://github.com/byrnereese/mkdocs-bootstrap-tables-plugin/blob/master/README.md)
--   installation: `pip install git+https://github.com/byrnereese/mkdocs-bootstrap-tables-plugin`
+- author: Byrne Reese [byrnereese](https://github.com/byrnereese)
+- links: [Github](https://github.com/byrnereese/mkdocs-bootstrap-tables-plugin) \| [Docs](https://github.com/byrnereese/mkdocs-bootstrap-tables-plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/byrnereese/mkdocs-bootstrap-tables-plugin`
 
 ### [mkdocs-add-number-plugin](https://github.com/ignorantshr/mkdocs-add-number-plugin)
 
 Automatically numbers the title (h1~h6) of each page you have. This only affects your HTML rendering results and does not affect the Markdown files.
 
--   author: [ignorantshr](https://github.com/ignorantshr)
--   links: [Github](https://github.com/ignorantshr/mkdocs-add-number-plugin) \| [Docs](https://github.com/ignorantshr/mkdocs-add-number-plugin/blob/master/README.md)
--   installation: `pip install git+https://github.com/ignorantshr/mkdocs-add-number-plugin`
-
-
+- author: [ignorantshr](https://github.com/ignorantshr)
+- links: [Github](https://github.com/ignorantshr/mkdocs-add-number-plugin) \| [Docs](https://github.com/ignorantshr/mkdocs-add-number-plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/ignorantshr/mkdocs-add-number-plugin`
 
 ## Code execution, variables & templating
-
 
 ### [pheasant](https://pypi.org/project/pheasant/)
 
 Auto Python code execution and insertion to the original Markdown source. Any Python codes in a fenced code block of original Markdown source are executed. This process is performed by a Jupyter client. In addition to this code execution, Pheasant can automatically number headers, figures, tables, etc. See the Pheasant official site at [Pheasant Home](https://pheasant.daizutabi.net/)
 
--   author: [daizutabi](https://github.com/daizutabi)
--   links: [Pypi](https://pypi.org/project/pheasant/) \| [Github](https://github.com/daizutabi/pheasant/) \| [Docs](https://pheasant.daizutabi.net/)
--   installation: `pip install pheasant`
+- author: [daizutabi](https://github.com/daizutabi)
+- links: [Pypi](https://pypi.org/project/pheasant/) \| [Github](https://github.com/daizutabi/pheasant/) \| [Docs](https://pheasant.daizutabi.net/)
+- installation: `pip install pheasant`
 
 ### [macros](https://github.com/fralau/mkdocs_macros_plugin)
 
 Brings the power of [jinja2](http://jinja.pocoo.org/docs/2.10/) to the markdown pages of a MkDocs website.
 
--   Use the jinja2 directives to produce a configurable website. Jinja2 variable declarations and constructs can be used within a page.
--   Define the configuration variables in `mkdocs.yml->extra` and use them in the markdown pages as e.g. `{{ name }}`, `{{ client.website }}`, `{{ price(item, quantity) }}`, or as variables for conditions, loops, etc.
--   Include external files (markdown, html) with the `{% include ... % }` directive.
--   Write your own macros as python functions in a `main.py` file and a simple decorator (`@env.macro`). Macros can be used to define your own extensions to markdown, e.g. `{{ button('Download', 'your_url') }}`.
--   Easily write your own custom jinja2 filters
+- Use the jinja2 directives to produce a configurable website. Jinja2 variable declarations and constructs can be used within a page.
+- Define the configuration variables in `mkdocs.yml->extra` and use them in the markdown pages as e.g. `{{ name }}`, `{{ client.website }}`, `{{ price(item, quantity) }}`, or as variables for conditions, loops, etc.
+- Include external files (markdown, html) with the `{% include ... % }` directive.
+- Write your own macros as python functions in a `main.py` file and a simple decorator (`@env.macro`). Macros can be used to define your own extensions to markdown, e.g. `{{ button('Download', 'your_url') }}`.
+- Easily write your own custom jinja2 filters
 
 This plugin is under active development, but it is tested. Expands on the excellent idea of `markdownextradata` plugin by @github/rosscdh
 
--   author: Laurent Franceschetti [fralau](https://github.com/fralau)
--   links: [Pypi](https://pypi.org/project/mkdocs-macros-plugin/) \| [Github](https://github.com/fralau/mkdocs_macros_plugin) \| [Docs](https://github.com/fralau/mkdocs_macros_plugin/blob/master/README.md)
--   installation: `pip install mkdocs-macros-plugin`
+- author: Laurent Franceschetti [fralau](https://github.com/fralau)
+- links: [Pypi](https://pypi.org/project/mkdocs-macros-plugin/) \| [Github](https://github.com/fralau/mkdocs_macros_plugin) \| [Docs](https://github.com/fralau/mkdocs_macros_plugin/blob/master/README.md)
+- installation: `pip install mkdocs-macros-plugin`
 
 ### [markdownextradata](https://github.com/rosscdh/mkdocs-markdownextradata-plugin)
 
 Injects `mkdocs.yml->extra: *` variables into your markdown documents. Very powerful for things like `{{ client.name }}` or `<a href="{{ client.website }}"><img alt="{{ client.logo.alt }}" src="{{ client.logo.src }}" /></a>` in your markdown and not in the theme template.html files.
 
--   author: Ross Crawford-d’Heureuse [rosscdh](https://github.com/rosscdh)
--   links: [Pypi](https://pypi.org/project/mkdocs-markdownextradata-plugin/) \| [Github](https://github.com/rosscdh/mkdocs-markdownextradata-plugin) \| [Docs](https://github.com/rosscdh/mkdocs-markdownextradata-plugin/blob/master/README.md)
--   installation: `pip install mkdocs-markdownextradata-plugin`
+- author: Ross Crawford-d’Heureuse [rosscdh](https://github.com/rosscdh)
+- links: [Pypi](https://pypi.org/project/mkdocs-markdownextradata-plugin/) \| [Github](https://github.com/rosscdh/mkdocs-markdownextradata-plugin) \| [Docs](https://github.com/rosscdh/mkdocs-markdownextradata-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-markdownextradata-plugin`
 
 ### [jinja2sandbox](https://github.com/rkoe/mkdocs-jinja2sandbox)
 
 Enables the Jinja2-sandbox in the MkDocs-templates.
 
--   author: Roland Koebler [rkoe](https://github.com/rkoe)
--   links [Github](https://github.com/rkoe/mkdocs-jinja2sandbox) \| [Docs](https://github.com/rkoe/mkdocs-jinja2sandbox/blob/master/README.md)
--   installation: `pip install git+https://github.com/rkoe/mkdocs-jinja2sandbox`
+- author: Roland Koebler [rkoe](https://github.com/rkoe)
+- links [Github](https://github.com/rkoe/mkdocs-jinja2sandbox) \| [Docs](https://github.com/rkoe/mkdocs-jinja2sandbox/blob/master/README.md)
+- installation: `pip install git+https://github.com/rkoe/mkdocs-jinja2sandbox`
 
 ### [jinja2](https://github.com/andyoakley/mkdocs-jinja2)
 
@@ -394,49 +385,49 @@ Example:
 {% endfor %}
 ```
 
--   author: Andy Oakley [andyoakley](https://github.com/andyoakley)
--   links: [Github](https://github.com/andyoakley/mkdocs-jinja2) \| [Docs](https://github.com/andyoakley/mkdocs-jinja2/blob/master/README.md)
--   installation: `pip install git+https://github.com/andyoakley/mkdocs-jinja2`
+- author: Andy Oakley [andyoakley](https://github.com/andyoakley)
+- links: [Github](https://github.com/andyoakley/mkdocs-jinja2) \| [Docs](https://github.com/andyoakley/mkdocs-jinja2/blob/master/README.md)
+- installation: `pip install git+https://github.com/andyoakley/mkdocs-jinja2`
 
 ### [nbconvert](https://github.com/andyoakley/mkdocs-nbconvert)
 
 This mkdocs plugin uses `nbconvert` to convert Jupyter notebooks into Markdown as they are loaded.
 
--   author: Andy Oakley [andyoakley](https://github.com/andyoakley)
--   links: [Github](https://github.com/andyoakley/mkdocs-nbconvert) \| [Docs](https://github.com/andyoakley/mkdocs-nbconvert/blob/master/README.md)
--   installation: `pip install git+https://github.com/andyoakley/mkdocs-nbconvert`
+- author: Andy Oakley [andyoakley](https://github.com/andyoakley)
+- links: [Github](https://github.com/andyoakley/mkdocs-nbconvert) \| [Docs](https://github.com/andyoakley/mkdocs-nbconvert/blob/master/README.md)
+- installation: `pip install git+https://github.com/andyoakley/mkdocs-nbconvert`
 
 ### [mknotebooks](https://pypi.org/project/mknotebooks/)
 
 Includes Jupyter notebooks in your project documentation.
 
--   author: Jonathan Gray [greenape](https://github.com/greenape)
--   links: [Pypi](https://pypi.org/project/mknotebooks/) \| [Github](https://github.com/greenape/mknotebooks) \| [Docs](https://github.com/greenape/mknotebooks/blob/master/README.md)
--   installation: `pip install mknotebooks`
+- author: Jonathan Gray [greenape](https://github.com/greenape)
+- links: [Pypi](https://pypi.org/project/mknotebooks/) \| [Github](https://github.com/greenape/mknotebooks) \| [Docs](https://github.com/greenape/mknotebooks/blob/master/README.md)
+- installation: `pip install mknotebooks`
 
 ### [codeyaml](https://github.com/textileio/mkdocs-codeyaml-plugin)
 
 Injects the mkdocs.yml extra variables PLUS extra YML files into the markdown template.
 
--   author: textile.io [textileio](https://github.com/textileio)
--   links: [Github](https://github.com/textileio/mkdocs-codeyaml-plugin) \| [Docs](https://github.com/textileio/mkdocs-codeyaml-plugin/blob/master/README.md)
--   installation: `pip install git+https://github.com/textileio/mkdocs-codeyaml-plugin`
+- author: textile.io [textileio](https://github.com/textileio)
+- links: [Github](https://github.com/textileio/mkdocs-codeyaml-plugin) \| [Docs](https://github.com/textileio/mkdocs-codeyaml-plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/textileio/mkdocs-codeyaml-plugin`
 
 ### [markdown-filter](https://github.com/byrnereese/mkdocs-markdown-filter)
 
 Adds a markdown filter to the Jinja templating engine in mkdocs.
 
--   author: Byrne Reese [byrnereese](https://github.com/byrnereese)
--   links: [Pypi](https://pypi.org/project/mkdocs-markdown-filter/) \| [Github](https://github.com/byrnereese/mkdocs-markdown-filter) \| [Docs](https://github.com/byrnereese/mkdocs-markdown-filter/blob/master/README.md)
--   installation: `pip install mkdocs-markdown-filter`
+- author: Byrne Reese [byrnereese](https://github.com/byrnereese)
+- links: [Pypi](https://pypi.org/project/mkdocs-markdown-filter/) \| [Github](https://github.com/byrnereese/mkdocs-markdown-filter) \| [Docs](https://github.com/byrnereese/mkdocs-markdown-filter/blob/master/README.md)
+- installation: `pip install mkdocs-markdown-filter`
 
 ### [theme-jinja2-filters](https://github.com/burnedikt/mkdocs-jinja2-filters-plugin)
 
 Lets you use Jinja2 filters.
 
--   author: Benedikt Reiser [burnedikt](https://github.com/burnedikt)
--   links: [Github](https://github.com/burnedikt/mkdocs-jinja2-filters-plugin) \| [Docs](https://github.com/burnedikt/mkdocs-jinja2-filters-plugin/blob/master/README.md)
--   installation: `pip install git+https://github.com/burnedikt/mkdocs-jinja2-filters-plugin`
+- author: Benedikt Reiser [burnedikt](https://github.com/burnedikt)
+- links: [Github](https://github.com/burnedikt/mkdocs-jinja2-filters-plugin) \| [Docs](https://github.com/burnedikt/mkdocs-jinja2-filters-plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/burnedikt/mkdocs-jinja2-filters-plugin`
 
 ### [mathy](https://github.com/justindujardin/mathy/tree/master/libraries/mathy_mkdocs)
 
@@ -445,106 +436,107 @@ Renders [mathy](https://mathy.ai/)-specific elements in a mkdocs page by templat
 - author Justin DuJardin [justindujardin](https://github.com/justindujardin)
 - links: [Plugin on Github](https://github.com/justindujardin/mathy/tree/master/libraries/mathy_mkdocs) | [Mathy on Github](https://github.com/justindujardin/mathy) | [Site](https://mathy.ai/)
 
-## Reusing content, snippets & includes
+### [user-defined-values](https://pypi.org/project/mkdocs-user-defined-values/)
 
+Allows pages to have user-defined input values.
+
+- author: Rahul Trikha [rahult](https://github.com/rahult)
+- links: [Pypi](https://pypi.org/project/mkdocs-user-defined-values/) | [Github](https://github.com/rahult/mkdocs-user-defined-values) | [Docs](https://github.com/rahult/mkdocs-user-defined-values/blob/master/README.md)
+- installation: `pip install mkdocs-user-defined-values`
+
+## Reusing content, snippets & includes
 
 ### [codeinclude](https://github.com/rnorth/mkdocs-codeinclude-plugin)
 
 Allows some advanced 'includes’ functionality to be used for embedded code blocks. This is effectively an extended Markdown format, but is intended to degrade gracefully when rendered with a different renderer.
 
--   author: Richard North [rnorth](https://github.com/rnorth)
--   links: [Github](https://github.com/rnorth/mkdocs-codeinclude-plugin) \| [Docs](https://github.com/rnorth/mkdocs-codeinclude-plugin/blob/master/README.md)
--   installation: `pip install git+https://github.com/rnorth/mkdocs-codeinclude-plugin`
+- author: Richard North [rnorth](https://github.com/rnorth)
+- links: [Github](https://github.com/rnorth/mkdocs-codeinclude-plugin) \| [Docs](https://github.com/rnorth/mkdocs-codeinclude-plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/rnorth/mkdocs-codeinclude-plugin`
 
 ### [replace](https://github.com/SivagiriVisakan/mkdocs-replace-plugin)
 
 The `markdown-include` plugin provides a way to “embed” the contents of one file in another markdown file. The `replace` plugin allows in reusing the repeating portions of the documentation, instead of rewriting them everywhere.
 
--   author: Sivagiri Visakan [SivagiriVisakan](https://github.com/SivagiriVisakan)
--   links: [Github](https://github.com/SivagiriVisakan/mkdocs-replace-plugin) \| [Docs](https://github.com/SivagiriVisakan/mkdocs-replace-plugin/blob/master/README.md)
--   installation: `pip install git+https://github.com/SivagiriVisakan/mkdocs-replace-plugin`
+- author: Sivagiri Visakan [SivagiriVisakan](https://github.com/SivagiriVisakan)
+- links: [Github](https://github.com/SivagiriVisakan/mkdocs-replace-plugin) \| [Docs](https://github.com/SivagiriVisakan/mkdocs-replace-plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/SivagiriVisakan/mkdocs-replace-plugin`
 
 ### [snippet](https://github.com/mprivat/mkdocs-snippet-plugin)
 
 Injects snippets from a file in a git repository.
 
--   author: Michael Privat [mprivat](https://github.com/mprivat)
--   links: [Pypi](https://pypi.org/project/mkdocs-snippet-plugin/) \| [Github](https://github.com/mprivat/mkdocs-snippet-plugin) \| [Docs](https://github.com/mprivat/mkdocs-snippet-plugin/blob/master/README.md)
--   installation: `pip install mkdocs-snippet-plugin`
-
-
+- author: Michael Privat [mprivat](https://github.com/mprivat)
+- links: [Pypi](https://pypi.org/project/mkdocs-snippet-plugin/) \| [Github](https://github.com/mprivat/mkdocs-snippet-plugin) \| [Docs](https://github.com/mprivat/mkdocs-snippet-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-snippet-plugin`
 
 ## Git repos & info
-
 
 ### [branchcustomization](https://github.com/effigies/mkdocs-branchcustomization-plugin)
 
 Update or override configuration entries based on the current Git branch. Compatible with ReadTheDocs.
 
--   author: Chris Markiewicz [effigies](https://github.com/effigies)
--   links: [Github](https://github.com/effigies/mkdocs-branchcustomization-plugin) \| [Docs](https://github.com/effigies/mkdocs-branchcustomization-plugin/blob/master/README.md)
--   installation: `pip install git+https://github.com/effigies/mkdocs-branchcustomization-plugin`
+- author: Chris Markiewicz [effigies](https://github.com/effigies)
+- links: [Github](https://github.com/effigies/mkdocs-branchcustomization-plugin) \| [Docs](https://github.com/effigies/mkdocs-branchcustomization-plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/effigies/mkdocs-branchcustomization-plugin`
 
 ### [git-revision-date-localized](https://github.com/timvink/mkdocs-git-revision-date-localized-plugin)
 
 Uses git to fetch the last revision date per markdown file and display it a localized way (f.e. “9 December 2019” or '5 days ago’)
 
--   author: Tim Vink [timvink](https://github.com/timvink)
--   links: [Pypi](https://pypi.org/project/mkdocs-git-revision-date-localized-plugin/) \| [Github](https://github.com/timvink/mkdocs-git-revision-date-localized-plugin) \| [Docs](https://github.com/timvink/mkdocs-git-revision-date-localized-plugin/blob/master/README.md)
--   installation: `pip install mkdocs-git-revision-date-localized-plugin`
+- author: Tim Vink [timvink](https://github.com/timvink)
+- links: [Pypi](https://pypi.org/project/mkdocs-git-revision-date-localized-plugin/) \| [Github](https://github.com/timvink/mkdocs-git-revision-date-localized-plugin) \| [Docs](https://github.com/timvink/mkdocs-git-revision-date-localized-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-git-revision-date-localized-plugin`
 
 ### [git-revision-date](https://github.com/zhaoterryy/mkdocs-git-revision-date-plugin)
 
 Uses git to fetch the last revision date per markdown file.
 
--   author: Terry Zhao [zhaoterryy](https://github.com/zhaoterryy)
--   links: [Pypi](https://pypi.org/project/mkdocs-git-revision-date-plugin/) \| [Github](https://github.com/zhaoterryy/mkdocs-git-revision-date-plugin) \| [Docs](https://github.com/zhaoterryy/mkdocs-git-revision-date-plugin/blob/master/README.md)
--   installation: `pip install mkdocs-git-revision-date-plugin`
+- author: Terry Zhao [zhaoterryy](https://github.com/zhaoterryy)
+- links: [Pypi](https://pypi.org/project/mkdocs-git-revision-date-plugin/) \| [Github](https://github.com/zhaoterryy/mkdocs-git-revision-date-plugin) \| [Docs](https://github.com/zhaoterryy/mkdocs-git-revision-date-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-git-revision-date-plugin`
 
 ### [git-authors](https://github.com/timvink/mkdocs-git-authors-plugin)
 
 Displays the git authors of a file, for example: 'written by: [Jane Doe](mailto:#), [John Doe](mailto:#)'
 
--   author: Tim Vink [timvink](https://github.com/timvink)
--   links: [Pypi](https://pypi.org/project/mkdocs-git-authors-plugin/) \| [Github](https://github.com/timvink/mkdocs-git-authors-plugin) \| [Docs](https://github.com/timvink/mkdocs-git-authors-plugin/blob/master/README.md)
--   installation: `pip install mkdocs-git-authors-plugin`
+- author: Tim Vink [timvink](https://github.com/timvink)
+- links: [Pypi](https://pypi.org/project/mkdocs-git-authors-plugin/) \| [Github](https://github.com/timvink/mkdocs-git-authors-plugin) \| [Docs](https://github.com/timvink/mkdocs-git-authors-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-git-authors-plugin`
 
 ### [git-committers](https://pypi.org/project/mkdocs-git-committers-plugin-2/) (ojacques)
 
 Displays a list of committers associated with a file, as well as the last time the file was edited. This is a plugin which is a fork from the original mkdocs-git-committers-plugin by @byrnereese.
 
--   author: Olivier Jacques [ojacques](https://github.com/ojacques)
--   links: [Pypi](https://pypi.org/project/mkdocs-git-committers-plugin/) \| [Github](https://github.com/ojacques/mkdocs-git-committers-plugin-2/) \| [Docs](https://github.com/ojacques/mkdocs-git-committers-plugin-2/blob/master/README.md)
--   installation: `pip install mkdocs-git-committers-plugin-2`
+- author: Olivier Jacques [ojacques](https://github.com/ojacques)
+- links: [Pypi](https://pypi.org/project/mkdocs-git-committers-plugin/) \| [Github](https://github.com/ojacques/mkdocs-git-committers-plugin-2/) \| [Docs](https://github.com/ojacques/mkdocs-git-committers-plugin-2/blob/master/README.md)
+- installation: `pip install mkdocs-git-committers-plugin-2`
 
 ### [git-committers](https://github.com/byrnereese/mkdocs-git-committers-plugin) (byrnereese)
 
 Displays a list of committers associated with a file, as well as the last time the file was edited.
 
--   author: Byrne Reese [byrnereese](https://github.com/byrnereese)
--   links: [Pypi](https://pypi.org/project/mkdocs-git-committers-plugin/) \| [Github](https://github.com/byrnereese/mkdocs-git-committers-plugin) \| [Docs](https://github.com/byrnereese/mkdocs-git-committers-plugin/blob/master/README.md)
--   installation: `pip install mkdocs-git-committers-plugin`
+- author: Byrne Reese [byrnereese](https://github.com/byrnereese)
+- links: [Pypi](https://pypi.org/project/mkdocs-git-committers-plugin/) \| [Github](https://github.com/byrnereese/mkdocs-git-committers-plugin) \| [Docs](https://github.com/byrnereese/mkdocs-git-committers-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-git-committers-plugin`
 
 ### [git-latest-tag](https://github.com/agarthetiger/mkdocs_latest_release_plugin)
 
 Displays the latest version based on git tags. Replaces `{{ git_latest_version }}` and `{{ git_revision_date }}` with Git-based latest version and revision date info.
 
--   author: Andrew Garner [agarthetiger](https://github.com/agarthetiger)
--   links: [Pypi](https://pypi.org/project/mkdocs-latest-release-plugin/) \| [Github](https://github.com/agarthetiger/mkdocs_latest_release_plugin) \| [Docs](https://github.com/agarthetiger/mkdocs_latest_release_plugin/blob/master/docs/docs/index.md)
--   installation: `pip install mkdocs-latest-release-plugin`
-
-
+- author: Andrew Garner [agarthetiger](https://github.com/agarthetiger)
+- links: [Pypi](https://pypi.org/project/mkdocs-latest-release-plugin/) \| [Github](https://github.com/agarthetiger/mkdocs_latest_release_plugin) \| [Docs](https://github.com/agarthetiger/mkdocs_latest_release_plugin/blob/master/docs/docs/index.md)
+- installation: `pip install mkdocs-latest-release-plugin`
 
 ## API documentation building
-
 
 ### [automacdoc](https://github.com/AlexandreKempf/automacdoc/)
 
 Automatically generates API docs from your Python 3 project.
 
--   author: Alexandre Kempf [AlexandreKempf](https://github.com/AlexandreKempf)
--   links: [Github](https://github.com/AlexandreKempf/automacdoc/) \| [Docs](https://github.com/AlexandreKempf/automacdoc/blob/master/README.md)
--   installation: `pip install git+https://github.com/AlexandreKempf/automacdoc/`
+- author: Alexandre Kempf [AlexandreKempf](https://github.com/AlexandreKempf)
+- links: [Github](https://github.com/AlexandreKempf/automacdoc/) \| [Docs](https://github.com/AlexandreKempf/automacdoc/blob/master/README.md)
+- installation: `pip install git+https://github.com/AlexandreKempf/automacdoc/`
 
 ### [mkdocstrings](https://github.com/pawamoy/mkdocstrings)
 
@@ -552,9 +544,9 @@ Automatic documentation from docstrings, for mkdocs.
 
 This plugin is still in alpha status.
 
--   author: Timothée Mazzucotelli [pawamoy](https://github.com/pawamoy)
--   links: [Pypi](https://pypi.org/project/mkdocstrings/) \| [Github](https://github.com/pawamoy/mkdocstrings) \| [Docs](https://github.com/pawamoy/mkdocstrings/blob/master/README.md)
--   installation: `pip install mkdocstrings`
+- author: Timothée Mazzucotelli [pawamoy](https://github.com/pawamoy)
+- links: [Pypi](https://pypi.org/project/mkdocstrings/) \| [Github](https://github.com/pawamoy/mkdocstrings) \| [Docs](https://github.com/pawamoy/mkdocstrings/blob/master/README.md)
+- installation: `pip install mkdocstrings`
 
 ### [doxygen](https://github.com/pieterdavid/mkdocs-doxygen-plugin)
 
@@ -563,91 +555,85 @@ Doxygen is run (post-build) for each entry in the `packages` configuration entry
 (a list of mappings) and the html output moved to a subdirectory of `site_dir`,
 with the same name as the entry’s key.
 
--   author: Pieter David [pieterdavid](https://github.com/pieterdavid)
--   links: [Github](https://github.com/pieterdavid/mkdocs-doxygen-plugin) \| [Docs](https://github.com/pieterdavid/mkdocs-doxygen-plugin/blob/master/README.md)
--   installation: `pip install git+https://github.com/pieterdavid/mkdocs-doxygen-plugin`
+- author: Pieter David [pieterdavid](https://github.com/pieterdavid)
+- links: [Github](https://github.com/pieterdavid/mkdocs-doxygen-plugin) \| [Docs](https://github.com/pieterdavid/mkdocs-doxygen-plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/pieterdavid/mkdocs-doxygen-plugin`
 
 ### [dodoc](https://github.com/plasmatech8/Python-Mkdocs-Autodoc-Plugin)
 
 An low-effort attempt to create autodocumentation of class and function definitions/docstrings.
 
--   author: Mark Connelly [plasmatech8](https://github.com/plasmatech8)
--   links: [Github](https://github.com/plasmatech8/Python-Mkdocs-Autodoc-Plugin) \| [Docs](https://github.com/plasmatech8/Python-Mkdocs-Autodoc-Plugin/blob/master/README.md)
--   installation: `pip install git+https://github.com/plasmatech8/Python-Mkdocs-Autodoc-Plugin`
+- author: Mark Connelly [plasmatech8](https://github.com/plasmatech8)
+- links: [Github](https://github.com/plasmatech8/Python-Mkdocs-Autodoc-Plugin) \| [Docs](https://github.com/plasmatech8/Python-Mkdocs-Autodoc-Plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/plasmatech8/Python-Mkdocs-Autodoc-Plugin`
 
 ### [inari](https://github.com/tkamenoko/inari)
 
 Write docstrings in Markdown.
 
--   author: T.Kameyama [tkamenoko](https://github.com/tkamenoko/)
--   links: [Pypi](https://pypi.org/project/inari/) \| [Github](https://github.com/tkamenoko/inari) \| [Docs](https://tkamenoko.github.io/inari/)
--   installation: `pip install inari`
+- author: T.Kameyama [tkamenoko](https://github.com/tkamenoko/)
+- links: [Pypi](https://pypi.org/project/inari/) \| [Github](https://github.com/tkamenoko/inari) \| [Docs](https://tkamenoko.github.io/inari/)
+- installation: `pip install inari`
 
 ### [pydoc](https://pypi.org/project/mkdocs-pydoc/)
 
 Python documentation for MkDocs
 
--   author: Axel Haustant
--   links: [Pypi](https://pypi.org/project/mkdocs-pydoc/)
--   installation: `pip install mkdocs-pydoc`
+- author: Axel Haustant
+- links: [Pypi](https://pypi.org/project/mkdocs-pydoc/)
+- installation: `pip install mkdocs-pydoc`
 
 ### [mktheapidocs](https://pypi.org/project/mktheapidocs/)
 
 Generate markdown API documentation from Numpydoc docstrings.
 
--   author: Jonathan Gray [greenape](https://github.com/greenape)
--   links: [Pypi](https://pypi.org/project/mktheapidocs/) \| [Github](https://github.com/greenape/mktheapidocs) \| [Docs](https://github.com/greenape/mktheapidocs/blob/master/README.md)
--   installation: `pip install mktheapidocs`
-
-
+- author: Jonathan Gray [greenape](https://github.com/greenape)
+- links: [Pypi](https://pypi.org/project/mktheapidocs/) \| [Github](https://github.com/greenape/mktheapidocs) \| [Docs](https://github.com/greenape/mktheapidocs/blob/master/README.md)
+- installation: `pip install mktheapidocs`
 
 ## Authoring
-
 
 ### [edit_url](https://gitlab.com/paulrbr/mkdocs-edit-url/) (paulrbr)
 
 Adds the ability to use a `edit_url:` meta field in your markdown pages. Meaning you can override the default `edit_url` value built by MkDocs (from the [`edit_uri` configuration option](https://www.mkdocs.org/user-guide/configuration/#edit_uri)).
 This is particularly useful if some of your documentation pages are taken from another source (another repository, a external wiki such as github/gitlab…).
 
--   author: [paulrbr](https://gitlab.com/paulrbr)
--   links: [Gitlab](https://gitlab.com/paulrbr/mkdocs-edit-url/) \| [Docs](https://gitlab.com/paulrbr/mkdocs-edit-url/blob/master/README.md)
--   installation: `pip install git+https://gitlab.com/paulrbr/mkdocs-edit-url/`
+- author: [paulrbr](https://gitlab.com/paulrbr)
+- links: [Gitlab](https://gitlab.com/paulrbr/mkdocs-edit-url/) \| [Docs](https://gitlab.com/paulrbr/mkdocs-edit-url/blob/master/README.md)
+- installation: `pip install git+https://gitlab.com/paulrbr/mkdocs-edit-url/`
 
 ### [edit_url](https://github.com/dhis2/dhis2-docs/blob/master/tools/python/edit_url/) (dhis2)
 
 Read a page’s metadata to search for a field called `edit_url` and forces to use that value when generating the docs as the `edit_url` (behind the edit button).
 
--   author: DHIS2 [dhis2](https://github.com/dhis2)
--   links: [Github](https://github.com/dhis2/dhis2-docs/blob/master/tools/python/edit_url/) \| [Docs](https://github.com/dhis2/dhis2-docs/blob/master/tools/python/edit_url/README.md)
-
-
+- author: DHIS2 [dhis2](https://github.com/dhis2)
+- links: [Github](https://github.com/dhis2/dhis2-docs/blob/master/tools/python/edit_url/) \| [Docs](https://github.com/dhis2/dhis2-docs/blob/master/tools/python/edit_url/README.md)
 
 ## PDF & site conversion
-
 
 ### [mkpdfs](https://github.com/comwes/mkpdfs-mkdocs-plugin)
 
 Generate nice documentation PDFs. What makes this plugin different to other MkDocs pdf generator plugins, is that it’s not dependent to a given plugin and may work with absolutely any MkDocs theme. depends on WeasyPrint which depends on cairo, Pango and GDK-PixBuf. They need to be installed separately.
 
--   author: Gerry Ntabuhashe [comwes](https://github.com/comwes)
--   links: [Pypi](https://pypi.org/project/mkpdfs-mkdocs/) \| [Github](https://github.com/comwes/mkpdfs-mkdocs-plugin) \| [Docs](https://comwes.github.io/mkpdfs-mkdocs-plugin/)
--   installation: `pip install mkpdfs-mkdocs`
+- author: Gerry Ntabuhashe [comwes](https://github.com/comwes)
+- links: [Pypi](https://pypi.org/project/mkpdfs-mkdocs/) \| [Github](https://github.com/comwes/mkpdfs-mkdocs-plugin) \| [Docs](https://comwes.github.io/mkpdfs-mkdocs-plugin/)
+- installation: `pip install mkpdfs-mkdocs`
 
 ### [pdf-export](https://github.com/zhaoterryy/mkdocs-pdf-export-plugin)
 
 Exports content pages as PDF files. The pdf-export plugin will export all markdown pages in your MkDocs repository as PDF files using [WeasyPrint](http://weasyprint.org/). The exported documents support many advanced features missing in most other PDF exports, such as a PDF Index and support for [CSS paged media module](https://drafts.csswg.org/css-page-3/).
 
--   author: Terry Zhao [zhaoterryy](https://github.com/zhaoterryy)
--   links: [Pypi](https://pypi.org/project/mkdocs-pdf-export-plugin/) \| [Github](https://github.com/zhaoterryy/mkdocs-pdf-export-plugin) \| [Docs](https://github.com/zhaoterryy/mkdocs-pdf-export-plugin/blob/master/README.md)
--   installation: `pip install mkdocs-pdf-export-plugin`
+- author: Terry Zhao [zhaoterryy](https://github.com/zhaoterryy)
+- links: [Pypi](https://pypi.org/project/mkdocs-pdf-export-plugin/) \| [Github](https://github.com/zhaoterryy/mkdocs-pdf-export-plugin) \| [Docs](https://github.com/zhaoterryy/mkdocs-pdf-export-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-pdf-export-plugin`
 
 ### [mk2pdf-export](https://github.com/HaoLiuHust/mkdocs-mk2pdf-plugin)
 
 The plugin will export all markdown pages in your MkDocs repository as PDF files using pandoc. The exported documents support many advanced features missing in most other PDF exports, such as PDF navigation, PDF pagenum.
 
--   author: Liu, Hao [HaoLiuHust](https://github.com/HaoLiuHust)
--   links: [Pypi](https://pypi.org/project/mkdocs-mk2pdf-plugin/) \| [Github](https://github.com/HaoLiuHust/mkdocs-mk2pdf-plugin) \| [Docs](https://github.com/HaoLiuHust/mkdocs-mk2pdf-plugin/blob/master/README.md)
--   installation: `pip install mkdocs-mk2pdf-plugin`
+- author: Liu, Hao [HaoLiuHust](https://github.com/HaoLiuHust)
+- links: [Pypi](https://pypi.org/project/mkdocs-mk2pdf-plugin/) \| [Github](https://github.com/HaoLiuHust/mkdocs-mk2pdf-plugin) \| [Docs](https://github.com/HaoLiuHust/mkdocs-mk2pdf-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-mk2pdf-plugin`
 
 ### [cordova](https://gitlab.com/lramage/mkdocs-cordova-plugin)
 
@@ -657,69 +643,57 @@ Apache Cordova (formerly PhoneGap) is a mobile application development framework
 
 This plugin is under development, but it is tested and it should probably work for you.
 
--   author: Lucas Ramage [lramage](https://gitlab.com/lramage)
--   links: [Gitlab](https://gitlab.com/lramage/mkdocs-cordova-plugin) \| [Docs](https://gitlab.com/lramage/mkdocs-cordova-plugin/blob/master/README.md)
--   installation: `pip install git+https://gitlab.com/lramage/mkdocs-cordova-plugin`
+- author: Lucas Ramage [lramage](https://gitlab.com/lramage)
+- links: [Gitlab](https://gitlab.com/lramage/mkdocs-cordova-plugin) \| [Docs](https://gitlab.com/lramage/mkdocs-cordova-plugin/blob/master/README.md)
+- installation: `pip install git+https://gitlab.com/lramage/mkdocs-cordova-plugin`
 
 ### [helm-repo](https://pypi.org/project/mkdocs-helm/)
 
 Turns docs website into [Helm](https://helm.sh/) repository
 
--   author: [M00nF1sh](https://github.com/M00nF1sh)
--   links: [Pypi](https://pypi.org/project/mkdocs-helm/) \| [Github](https://github.com/M00nF1sh/mkdocs-helm)
--   installation: `pip install mkdocs-helm`
-
-
+- author: [M00nF1sh](https://github.com/M00nF1sh)
+- links: [Pypi](https://pypi.org/project/mkdocs-helm/) \| [Github](https://github.com/M00nF1sh/mkdocs-helm)
+- installation: `pip install mkdocs-helm`
 
 ## Blogging
-
 
 ### [blog](https://github.com/andyoakley/mkdocs-blog)
 
 Allows mkdocs to be used as a simple blog. Assumes paths are of the format `///title/`. Uses file modification time to provide chronological ordering within months.
 
--   author: Andy Oakley [andyoakley](https://github.com/andyoakley)
--   links: [Github](https://github.com/andyoakley/mkdocs-blog) \| [Docs](https://github.com/andyoakley/mkdocs-blog/blob/master/README.md)
--   installation: `pip install git+https://github.com/andyoakley/mkdocs-blog`
-
-
+- author: Andy Oakley [andyoakley](https://github.com/andyoakley)
+- links: [Github](https://github.com/andyoakley/mkdocs-blog) \| [Docs](https://github.com/andyoakley/mkdocs-blog/blob/master/README.md)
+- installation: `pip install git+https://github.com/andyoakley/mkdocs-blog`
 
 ## Web services
-
 
 ### [swagger](https://github.com/allevo/mkdocs-swagger-plugin)
 
 Lets you create a form to invoke APIs from [swagger](https://swagger.io/) definition easily.
 
--   author: Tommaso Allevi [allevo](https://github.com/allevo)
--   links: [Github](https://github.com/allevo/mkdocs-swagger-plugin) \| [Docs](https://github.com/allevo/mkdocs-swagger-plugin/blob/master/README.md)
--   installation: `pip install git+https://github.com/allevo/mkdocs-swagger-plugin`
+- author: Tommaso Allevi [allevo](https://github.com/allevo)
+- links: [Github](https://github.com/allevo/mkdocs-swagger-plugin) \| [Docs](https://github.com/allevo/mkdocs-swagger-plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/allevo/mkdocs-swagger-plugin`
 
 ### [factsheet](https://github.com/inuits/mkdocs-factsheet)
 
 Generates overviews from YAML descriptions, intended for micro-services and their deployments.
 
--   author: Jakub Zárybnický [inuits](https://github.com/inuits)
--   links: [Github](https://github.com/inuits/mkdocs-factsheet) \| [Docs](https://github.com/inuits/mkdocs-factsheet/blob/master/mkdocs_factsheet/factsheet.py)
--   installation: `pip install git+https://github.com/inuits/mkdocs-factsheet`
-
-
+- author: Jakub Zárybnický [inuits](https://github.com/inuits)
+- links: [Github](https://github.com/inuits/mkdocs-factsheet) \| [Docs](https://github.com/inuits/mkdocs-factsheet/blob/master/mkdocs_factsheet/factsheet.py)
+- installation: `pip install git+https://github.com/inuits/mkdocs-factsheet`
 
 ## Citations & bibliography
-
 
 ### [bibtex](https://github.com/materialsproject/mkdocs-bibtex)
 
 Citation management using bibtex.
 
--   author: Materials Project [materialsproject](https://github.com/materialsproject)
--   links: [Github](https://github.com/materialsproject/mkdocs-bibtex) \| [Docs](https://github.com/materialsproject/mkdocs-bibtex/blob/master/README.md)
--   installation: `pip install git+https://github.com/materialsproject/mkdocs-bibtex`
-
-
+- author: Materials Project [materialsproject](https://github.com/materialsproject)
+- links: [Github](https://github.com/materialsproject/mkdocs-bibtex) \| [Docs](https://github.com/materialsproject/mkdocs-bibtex/blob/master/README.md)
+- installation: `pip install git+https://github.com/materialsproject/mkdocs-bibtex`
 
 ## Images, charts & graphs
-
 
 ### [img2fig](https://github.com/stuebersystems/mkdocs-img2fig-plugin)
 
@@ -733,54 +707,54 @@ into
 
 ```html
 <figure class="figure-image">
-  <img src="\assets\images\my-image.png" alt="An image caption">
+  <img src="\assets\images\my-image.png" alt="An image caption" />
   <figcaption>An image caption</figcaption>
 </figure>
 ```
 
--   author: Stüber Systems [stuebersystems](https://github.com/stuebersystems)
--   links: [Github](https://github.com/stuebersystems/mkdocs-img2fig-plugin) \| [Docs](https://github.com/stuebersystems/mkdocs-img2fig-plugin/blob/develop/README.md)
--   installation: `pip install git+https://github.com/stuebersystems/mkdocs-img2fig-plugin`
+- author: Stüber Systems [stuebersystems](https://github.com/stuebersystems)
+- links: [Github](https://github.com/stuebersystems/mkdocs-img2fig-plugin) \| [Docs](https://github.com/stuebersystems/mkdocs-img2fig-plugin/blob/develop/README.md)
+- installation: `pip install git+https://github.com/stuebersystems/mkdocs-img2fig-plugin`
 
 ### [drawio-exporter](https://github.com/LukeCarrier/mkdocs-drawio-exporter)
 
 Exports your Draw.io diagrams at build time for easier embedding into your documentation. Just embed them like any other image.
 
--   author: Luke Carrier [LukeCarrier](https://github.com/LukeCarrier)
--   links: [Github](https://github.com/LukeCarrier/mkdocs-drawio-exporter) \| [Docs](https://github.com/LukeCarrier/mkdocs-drawio-exporter/blob/master/README.md)
--   installation: `pip install mkdocs-drawio-exporter`
+- author: Luke Carrier [LukeCarrier](https://github.com/LukeCarrier)
+- links: [Github](https://github.com/LukeCarrier/mkdocs-drawio-exporter) \| [Docs](https://github.com/LukeCarrier/mkdocs-drawio-exporter/blob/master/README.md)
+- installation: `pip install mkdocs-drawio-exporter`
 
 ### [mkgantt](https://github.com/urbvantransit/mkgantt)
 
 Renders mermaid diagrams.
 
--   author: Urbvan Transit [urbvantransit](https://github.com/urbvantransit)
--   links: [Github](https://github.com/urbvantransit/mkgantt) \| [Docs](https://github.com/urbvantransit/mkgantt/)
--   installation: `pip install git+https://github.com/urbvantransit/mkgantt`
+- author: Urbvan Transit [urbvantransit](https://github.com/urbvantransit)
+- links: [Github](https://github.com/urbvantransit/mkgantt) \| [Docs](https://github.com/urbvantransit/mkgantt/)
+- installation: `pip install git+https://github.com/urbvantransit/mkgantt`
 
 ### [markdownmermaid](https://github.com/pugong/mkdocs-mermaid-plugin)
 
 This is a mkdocs plugin that could enable the mermaid graph in the markdown file.
 
--   author: PuGong [pugong](https://github.com/pugong)
--   links: [Pypi](https://pypi.org/project/mkdocs-mermaid-plugin/) \| [Github](https://github.com/pugong/mkdocs-mermaid-plugin) \| [Docs](https://github.com/pugong/mkdocs-mermaid-plugin/blob/master/README.md)
--   installation: `pip install mkdocs-mermaid-plugin`
+- author: PuGong [pugong](https://github.com/pugong)
+- links: [Pypi](https://pypi.org/project/mkdocs-mermaid-plugin/) \| [Github](https://github.com/pugong/mkdocs-mermaid-plugin) \| [Docs](https://github.com/pugong/mkdocs-mermaid-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-mermaid-plugin`
 
 ### [markdownwavedrom](https://github.com/kuri65536/mkdocs-wavedrom-plugin)
 
 Renders waveform charts in the wavedrom style.
 
--   author: Shimoda dragon [kuri65536](https://github.com/kuri65536)
--   links: [Pypi](https://pypi.org/project/mkdocs-wavedrom-plugin/) \| [Github](https://github.com/kuri65536/mkdocs-wavedrom-plugin) \| [Docs](https://github.com/kuri65536/mkdocs-wavedrom-plugin/blob/master/README.md)
--   installation: `pip install mkdocs-wavedrom-plugin`
+- author: Shimoda dragon [kuri65536](https://github.com/kuri65536)
+- links: [Pypi](https://pypi.org/project/mkdocs-wavedrom-plugin/) \| [Github](https://github.com/kuri65536/mkdocs-wavedrom-plugin) \| [Docs](https://github.com/kuri65536/mkdocs-wavedrom-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-wavedrom-plugin`
 
 ### [build_plantuml](https://pypi.org/project/mkdocs-build-plantuml-plugin/)
 
 Helps building plantuml images.
 
--   author: Christoph Galler [christo-ph](https://github.com/christo-ph)
--   links: [Pypi](https://pypi.org/project/mkdocs-build-plantuml-plugin/) \| [Github](https://github.com/christo-ph/mkdocs_build_plantuml) \| [Docs](https://github.com/christo-ph/mkdocs_build_plantuml/blob/master/README.md)
--   installation: `pip install mkdocs-build-plantuml-plugin`
+- author: Christoph Galler [christo-ph](https://github.com/christo-ph)
+- links: [Pypi](https://pypi.org/project/mkdocs-build-plantuml-plugin/) \| [Github](https://github.com/christo-ph/mkdocs_build_plantuml) \| [Docs](https://github.com/christo-ph/mkdocs_build_plantuml/blob/master/README.md)
+- installation: `pip install mkdocs-build-plantuml-plugin`
 
 ### [sequence-js](https://github.com/fcannizzaro/mkdocs-sequence-js-plugin)
 
@@ -794,28 +768,27 @@ Renders [js-sequence-diagrams](https://bramp.github.io/js-sequence-diagrams/) bl
 
 ### [webmsx](https://github.com/fmaida/webmsx-mkdocs-plugin)
 
-Replaces custom tags with web players that launch the WebMSX game emulator. 
+Replaces custom tags with web players that launch the WebMSX game emulator.
 
--   author: Francesco Maida [fmaida](https://github.com/fmaida)
--   links: [Github](https://github.com/fmaida/webmsx-mkdocs-plugin) 
--   installation: `pip install git+https://github.com/fmaida/webmsx-mkdocs-plugin`
-
+- author: Francesco Maida [fmaida](https://github.com/fmaida)
+- links: [Github](https://github.com/fmaida/webmsx-mkdocs-plugin)
+- installation: `pip install git+https://github.com/fmaida/webmsx-mkdocs-plugin`
 
 ### [pico-8](https://github.com/fmaida/pico8-mkdocs-plugin)
 
 Looks in each MkDocs article for the presence of a tag like this `{{ pico-8: 12345 }}`. Then, it will replace it with a web player that will allow the reader of a page to enjoy pico-8 games through the page.
 
--   author: Francesco Maida [fmaida](https://github.com/fmaida)
--   links: [Pypi](https://pypi.org/project/pico8-mkdocs-plugin/) \| [Github](https://github.com/fmaida/pico8-mkdocs-plugin) \| [Docs](https://github.com/fmaida/pico8-mkdocs-plugin/blob/master/README.md)
--   installation: `pip install pico8-mkdocs-plugin`
+- author: Francesco Maida [fmaida](https://github.com/fmaida)
+- links: [Pypi](https://pypi.org/project/pico8-mkdocs-plugin/) \| [Github](https://github.com/fmaida/pico8-mkdocs-plugin) \| [Docs](https://github.com/fmaida/pico8-mkdocs-plugin/blob/master/README.md)
+- installation: `pip install pico8-mkdocs-plugin`
 
 ### [file-selector](https://pypi.org/project/mkdocs-file-selector/)
 
 _No description at this point._
 
--   author: Avente LLC
--   links: [Pypi](https://pypi.org/project/mkdocs-file-selector/)
--   installation: `pip install mkdocs-file-selector`
+- author: Avente LLC
+- links: [Pypi](https://pypi.org/project/mkdocs-file-selector/)
+- installation: `pip install mkdocs-file-selector`
 
 ### [vim-md-tags](https://pypi.org/project/mkdocs-vim-md-tags-plugin/)
 
@@ -827,45 +800,41 @@ Creates a vim tag file of all markdown files for autocompleting and navigating t
 
 ## Example & custom plugins
 
-
 These plugins don’t offer obvious out-of-the-box functionality but may contain useful code that can be adapted for your purposes.
 
 ### [your-plugin](https://github.com/byrnereese/mkdocs-plugin-template)
 
 This is a template for a MkDocs plugin.
 
--   author: Byrne Reese [byrnereese](https://github.com/byrnereese)
--   links: [Github](https://github.com/byrnereese/mkdocs-plugin-template)
+- author: Byrne Reese [byrnereese](https://github.com/byrnereese)
+- links: [Github](https://github.com/byrnereese/mkdocs-plugin-template)
 
 ### [hello-dolly](https://github.com/fmaida/hello-dolly-mkdocs-plugin)
 
 A very basic MkDocs plugin which substitutes every occurrence of `{{dolly}}` in your documents with random lyrics from the song “Hello Dolly!”.
 
--   author: Francesco Maida [fmaida](https://github.com/fmaida)
--   links: [Github](https://github.com/fmaida/hello-dolly-mkdocs-plugin) \| [Docs](https://github.com/fmaida/hello-dolly-mkdocs-plugin/blob/master/README.md)
--   installation: `pip install git+https://github.com/fmaida/hello-dolly-mkdocs-plugin`
+- author: Francesco Maida [fmaida](https://github.com/fmaida)
+- links: [Github](https://github.com/fmaida/hello-dolly-mkdocs-plugin) \| [Docs](https://github.com/fmaida/hello-dolly-mkdocs-plugin/blob/master/README.md)
+- installation: `pip install git+https://github.com/fmaida/hello-dolly-mkdocs-plugin`
 
 ### [tiexport](https://github.com/t-vnznt/tdev/tree/master/mkdocs-tiexport-rename)
 
 Example renaming plugin.
 
--   author: Tim VanZant [t-vnznt](https://github.com/t-vnznt)
--   links: [Github](https://github.com/t-vnznt/tdev/tree/master/mkdocs-tiexport-rename)
+- author: Tim VanZant [t-vnznt](https://github.com/t-vnznt)
+- links: [Github](https://github.com/t-vnznt/tdev/tree/master/mkdocs-tiexport-rename)
 
 ### [mkrename](https://github.com/t-vnznt/tdev/tree/master/mkdocs-mkrename-plugin)
 
 Example renaming plugin.
 
--   author: Tim VanZant [t-vnznt](https://github.com/t-vnznt)
--   links: [Github](https://github.com/t-vnznt/tdev/tree/master/mkdocs-mkrename-plugin)
-
-
+- author: Tim VanZant [t-vnznt](https://github.com/t-vnznt)
+- links: [Github](https://github.com/t-vnznt/tdev/tree/master/mkdocs-mkrename-plugin)
 
 ## Additional resources
 
-
--   Find more MkDocs plugins on **[Wheelodex](https://www.wheelodex.org/entry-points/mkdocs.plugins/)**
--   Find more MkDocs plugins on **[Github](https://github.com/search?l=Python&o=desc&q=%22from+mkdocs.plugins+import%22&s=indexed&type=Code)**
+- Find more MkDocs plugins on **[Wheelodex](https://www.wheelodex.org/entry-points/mkdocs.plugins/)**
+- Find more MkDocs plugins on **[Github](https://github.com/search?l=Python&o=desc&q=%22from+mkdocs.plugins+import%22&s=indexed&type=Code)**
 
 _(If you discover an interesting plugin there that isn’t listed here, please add it to this page.)_
 
@@ -873,8 +842,6 @@ _(If you discover an interesting plugin there that isn’t listed here, please a
 
 This section contains only simple links to some plugin locations. _Feel free to turn these links into proper entries on this page._
 
-- https://github.com/cmitu/mkdocs-altlink-plugin
-- https://github.com/rahult/mkdocs-user-defined-values
 - https://github.com/Netflix/atlas-docs/blob/master/plugins/mkdocs-atlas-formatting-plugin/README.md
 
 ## Contributing to this page
@@ -884,9 +851,9 @@ If you add info about a new plugin, you may use the following template. The plug
 ```markdown
 ### [name-of-plugin](source-to-obtain-plugin) (optional-variant)
 
-Does this or that. Concise description of what the plugin does, 
-one paragraph or a few. No need to write “An MkDocs plugin that...”, 
-just start the sentence with the verb, such as “Adds more headings” 
+Does this or that. Concise description of what the plugin does,
+one paragraph or a few. No need to write “An MkDocs plugin that...”,
+just start the sentence with the verb, such as “Adds more headings”
 or “Lets you merge” etc.
 
 - author: name-of-author [handle-of-author](url-to-author)
@@ -894,7 +861,7 @@ or “Lets you merge” etc.
 - installation: `pip install plugin-location`
 ```
 
-As `name-of-plugin` on this page, please use the `mkdocs.plugins` entry point name in `setup.py` (see below), linked to the “best” location where more info about the plugin can be found. If multiple plugins with the same name exist, add an `optional-variant` in parantheses after the linked `name-of-plugin`, for example `(handle-of-author)`. 
+As `name-of-plugin` on this page, please use the `mkdocs.plugins` entry point name in `setup.py` (see below), linked to the “best” location where more info about the plugin can be found. If multiple plugins with the same name exist, add an `optional-variant` in parantheses after the linked `name-of-plugin`, for example `(handle-of-author)`.
 
 ```python
 entry_points={
@@ -904,6 +871,6 @@ entry_points={
     },
 ```
 
-If the plugin is on Pypi, add a `[Pypi](https://pypi.org/project/link-to-plugin-on-pypi/)` link in the `links` line. Follow with additional links, separating them with ` | `. Use a short link descriptor such as `Github`, `Gitlab`, `Site`, `Docs`, `Demo` etc.
+If the plugin is on Pypi, add a `[Pypi](https://pypi.org/project/link-to-plugin-on-pypi/)` link in the `links` line. Follow with additional links, separating them with `|`. Use a short link descriptor such as `Github`, `Gitlab`, `Site`, `Docs`, `Demo` etc.
 
-If the plugin is on Pypi, the `plugin-location` in the `installation` line should be the Pypi package name. If it’s only available as a publicly hosted git repo, the `plugin-location` should be `git+https://url-to-the-public-repo`. 
+If the plugin is on Pypi, the `plugin-location` in the `installation` line should be the Pypi package name. If it’s only available as a publicly hosted git repo, the `plugin-location` should be `git+https://url-to-the-public-repo`.
