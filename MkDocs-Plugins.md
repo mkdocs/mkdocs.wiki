@@ -674,6 +674,14 @@ Allows mkdocs to be used as a simple blog. Assumes paths are of the format `///t
 - links: [Github](https://github.com/andyoakley/mkdocs-blog) \| [Docs](https://github.com/andyoakley/mkdocs-blog/blob/master/README.md)
 - installation: `pip install git+https://github.com/andyoakley/mkdocs-blog`
 
+### [Blogs for MkDocs](https://github.com/fmaida/mkdocs-blog-plugin)
+
+This plugin for MkDocs allows you to keep a really simple blog section inside your documentation site.
+
+- author: Francesco Maida [fmaida](https://github.com/fmaida)
+- links: [Github](https://github.com/fmaida/mkdocs-blog-plugin) \| [Docs](https://github.com/fmaida/mkdocs-blog-plugin/blob/master/README.rst)
+- installation: `pip install git+https://github.com/fmaida/mkdocs-blog-plugin`
+
 ## Web services
 
 ### [swagger](https://github.com/allevo/mkdocs-swagger-plugin)
