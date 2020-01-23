@@ -60,7 +60,7 @@ mkversion is a plugin for MkDocs which helps version your docs.
 - links: [Pypi](https://pypi.org/project/mkversion/)
 - installation: `pip install mkversion`
 
-### [mkdocs-new-features-notifier](https://github.com/obuya/mkdocs-new-features-notifier)
+### [mkdocs-new-features-notifier](https://pypi.org/project/mkdocs-new-features-notifier/)
 
 Lets you notify users of new features in your product. It does this by identifying new documentation files, and having these listed under a blinking navigation entry.
 
@@ -389,13 +389,13 @@ Example:
 - links: [Github](https://github.com/andyoakley/mkdocs-jinja2) \| [Docs](https://github.com/andyoakley/mkdocs-jinja2/blob/master/README.md)
 - installation: `pip install git+https://github.com/andyoakley/mkdocs-jinja2`
 
-### [nbconvert](https://github.com/andyoakley/mkdocs-nbconvert)
+### [nbconvert](https://pypi.org/project/mkdocs-nbconvert/)
 
 This mkdocs plugin uses `nbconvert` to convert Jupyter notebooks into Markdown as they are loaded.
 
 - author: Andy Oakley [andyoakley](https://github.com/andyoakley)
-- links: [Github](https://github.com/andyoakley/mkdocs-nbconvert) \| [Docs](https://github.com/andyoakley/mkdocs-nbconvert/blob/master/README.md)
-- installation: `pip install git+https://github.com/andyoakley/mkdocs-nbconvert`
+- links: [Pypi](https://pypi.org/project/mkdocs-nbconvert/) | [Github](https://github.com/andyoakley/mkdocs-nbconvert) \| [Docs](https://github.com/andyoakley/mkdocs-nbconvert/blob/master/README.md)
+- installation: `pip install https://pypi.org/project/mkdocs-nbconvert/`
 
 ### [mknotebooks](https://pypi.org/project/mknotebooks/)
 
