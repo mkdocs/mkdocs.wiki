@@ -389,13 +389,24 @@ Example:
 - links: [Github](https://github.com/andyoakley/mkdocs-jinja2) \| [Docs](https://github.com/andyoakley/mkdocs-jinja2/blob/master/README.md)
 - installation: `pip install git+https://github.com/andyoakley/mkdocs-jinja2`
 
-### [nbconvert](https://pypi.org/project/mkdocs-nbconvert/)
+### [nbconvert](https://pypi.org/project/mkdocs-nbconvert/) (tanbro)
+
+Source parser for `*.ipynb` [Jupyter](https://jupyter.org/) Notebook files
+
+- doc: <https://tanbro.github.io/mkdocs-nbconvert/>
+- ref: <https://www.mkdocs.org/user-guide/plugins/>
+
+- author: liu xue yan [tanbro](https://github.com/tanbro)
+- links: [Pypi](https://pypi.org/project/mkdocs-nbconvert/) | [Github](https://github.com/tanbro/mkdocs-nbconvert) \| [Docs](https://tanbro.github.io/mkdocs-nbconvert/)
+- installation: `pip install https://pypi.org/project/mkdocs-nbconvert/`
+
+### [nbconvert](https://github.com/andyoakley/mkdocs-nbconvert) (andyoakley)
 
 This mkdocs plugin uses `nbconvert` to convert Jupyter notebooks into Markdown as they are loaded.
 
 - author: Andy Oakley [andyoakley](https://github.com/andyoakley)
-- links: [Pypi](https://pypi.org/project/mkdocs-nbconvert/) | [Github](https://github.com/andyoakley/mkdocs-nbconvert) \| [Docs](https://github.com/andyoakley/mkdocs-nbconvert/blob/master/README.md)
-- installation: `pip install https://pypi.org/project/mkdocs-nbconvert/`
+- links: [Github](https://github.com/andyoakley/mkdocs-nbconvert) \| [Docs](https://github.com/andyoakley/mkdocs-nbconvert/blob/master/README.md)
+- installation: `pip install git+https://github.com/andyoakley/mkdocs-nbconvert/`
 
 ### [mknotebooks](https://pypi.org/project/mknotebooks/)
 
