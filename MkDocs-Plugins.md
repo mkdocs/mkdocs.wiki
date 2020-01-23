@@ -393,9 +393,6 @@ Example:
 
 Source parser for `*.ipynb` [Jupyter](https://jupyter.org/) Notebook files
 
-- doc: <https://tanbro.github.io/mkdocs-nbconvert/>
-- ref: <https://www.mkdocs.org/user-guide/plugins/>
-
 - author: liu xue yan [tanbro](https://github.com/tanbro)
 - links: [Pypi](https://pypi.org/project/mkdocs-nbconvert/) | [Github](https://github.com/tanbro/mkdocs-nbconvert) \| [Docs](https://tanbro.github.io/mkdocs-nbconvert/)
 - installation: `pip install https://pypi.org/project/mkdocs-nbconvert/`
