@@ -556,6 +556,14 @@ This plugin is still in alpha status.
 - links: [Pypi](https://pypi.org/project/mkdocstrings/) \| [Github](https://github.com/pawamoy/mkdocstrings) \| [Docs](https://github.com/pawamoy/mkdocstrings/blob/master/README.md)
 - installation: `pip install mkdocstrings`
 
+### [MkAutoDoc](https://github.com/tomchristie/mkautodoc)
+
+A Markdown extension which adds autodoc style support, for use with MkDocs.
+
+- author: Tom Christie [tomchristie](https://github.com/tomchristie)
+- links: [PyPI](https://pypi.org/project/mkautodoc/) \ [GitHub](https://github.com/tomchristie/mkautodoc)
+- installation: `pip install mkautodoc`
+
 ### [doxygen](https://github.com/pieterdavid/mkdocs-doxygen-plugin)
 
 Allows to generate Doxygen documentation as part of the build process.
