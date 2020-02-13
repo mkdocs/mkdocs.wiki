@@ -757,14 +757,6 @@ Exports your Draw.io diagrams at build time for easier embedding into your docum
 - links: [Github](https://github.com/LukeCarrier/mkdocs-drawio-exporter) \| [Docs](https://github.com/LukeCarrier/mkdocs-drawio-exporter/blob/master/README.md)
 - installation: `pip install mkdocs-drawio-exporter`
 
-### [mkgantt](https://github.com/urbvantransit/mkgantt)
-
-Renders mermaid diagrams.
-
-- author: Urbvan Transit [urbvantransit](https://github.com/urbvantransit)
-- links: [Github](https://github.com/urbvantransit/mkgantt) \| [Docs](https://github.com/urbvantransit/mkgantt/)
-- installation: `pip install git+https://github.com/urbvantransit/mkgantt`
-
 ### [markdownmermaid](https://github.com/pugong/mkdocs-mermaid-plugin)
 
 This is a mkdocs plugin that could enable the mermaid graph in the markdown file.
