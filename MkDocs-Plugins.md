@@ -68,6 +68,14 @@ Lets you notify users of new features in your product. It does this by identifyi
 - links: [PyPI](https://pypi.org/project/mkdocs-new-features-notifier/) | [Github](https://github.com/obuya/mkdocs-new-features-notifier) | [Docs](https://github.com/obuya/mkdocs-new-features-notifier/blob/master/README.md)
 - installation: `pip install mkdocs-new-features-notifier`
 
+### [progress](https://github.com/rdilweb/mkdocs-plugin-progress)
+
+Outputs real-time updates from the build to the console.
+
+- author: [Reece Dunham](https://rdil.rocks/)
+- links: [GitHub](https://github.com/rdilweb/mkdocs-plugin-progress) \| [Docs](https://docs.rdil.rocks/libraries/mkdocs-plugin-progress/)
+- installation: `pip install mkdocs-plugin-progress`
+
 ## Internationalization & localization
 
 ### [multilang](https://pypi.org/project/mkdocs-multilang/)
