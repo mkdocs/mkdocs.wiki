@@ -25,7 +25,7 @@ This plugin enables you to build multiple sets of documentation in a single Mkdo
 > **Note: This plugin is in beta.** Whilst it is not expected to significantly change in functionality, it may not yet be fully compatible with other Mkdocs configuration and thus may break with some advanced configurations. Once these have been resolved and all bugs have been ironed out, we will move this to a stable release.
 
 - author: Spotify [spotify](https://github.com/spotify)
-- links: [Pypi](https://pypi.org/project/mkdocs-monorepo-plugin/) \| [Github](https://github.com/spotify/mkdocs-monorepo-plugin) \| [Docs](https://spotify.github.io/mkdocs-monorepo-plugin/) \| [Demo](https://spotify.github.io/mkdocs-monorepo-plugin/monorepo-example/) \| [Blog Post](https://labs.spotify.com/2019/10/01/solving-documentation-for-monoliths-and-monorepos/)
+- links: [PyPI](https://pypi.org/project/mkdocs-monorepo-plugin/) \| [Github](https://github.com/spotify/mkdocs-monorepo-plugin) \| [Docs](https://spotify.github.io/mkdocs-monorepo-plugin/) \| [Demo](https://spotify.github.io/mkdocs-monorepo-plugin/monorepo-example/) \| [Blog Post](https://labs.spotify.com/2019/10/01/solving-documentation-for-monoliths-and-monorepos/)
 - installation: `pip install mkdocs-monorepo-plugin`
 
 ### [subsite](https://github.com/inuits/mkdocs-subsite)
@@ -33,7 +33,7 @@ This plugin enables you to build multiple sets of documentation in a single Mkdo
 Lets you integrate standalone MkDocs git submodules into a main repo.
 
 - author: Jakub Zárybnický [inuits](https://github.com/inuits)
-- links: [Github](https://github.com/inuits/mkdocs-subsite) \| [Docs](https://github.com/inuits/mkdocs-subsite/blob/master/README.md)
+- links: [GitHub](https://github.com/inuits/mkdocs-subsite) \| [Docs](https://github.com/inuits/mkdocs-subsite/blob/master/README.md)
 - installation: `pip install git+https://github.com/inuits/mkdocs-subsite`
 
 ### [multiple](https://github.com/experimaestro/mkdocs-multiple)
@@ -41,7 +41,7 @@ Lets you integrate standalone MkDocs git submodules into a main repo.
 Allows to merge mkdocs documentations dynamically
 
 - author: [experimaestro](https://github.com/experimaestro)
-- links: [Github](https://github.com/experimaestro/mkdocs-multiple) \| [Docs](https://github.com/experimaestro/mkdocs-multiple/blob/master/README.md)
+- links: [GitHub](https://github.com/experimaestro/mkdocs-multiple) \| [Docs](https://github.com/experimaestro/mkdocs-multiple/blob/master/README.md)
 - installation: `pip install git+https://github.com/experimaestro/mkdocs-multiple`
 
 ### [mkdocs-versioning](https://github.com/zayd62/mkdocs-versioning)
@@ -49,7 +49,7 @@ Allows to merge mkdocs documentations dynamically
 Lets you build different versions of documentation. For example, a newer versions of some software may work differently from an older version and it is important that users of an older version of the software reads the appropriate version of the documentation in order to ensure that the user has the correct information and uses the software appropriately.
 
 - author: Zayd Patel [zayd62](https://github.com/zayd62)
-- links: [Pypi](https://pypi.org/project/mkdocs-versioning/) \| [Github](https://github.com/zayd62/mkdocs-versioning) \| [Docs](https://zayd62.github.io/mkdocs-versioning/)
+- links: [PyPI](https://pypi.org/project/mkdocs-versioning/) \| [Github](https://github.com/zayd62/mkdocs-versioning) \| [Docs](https://zayd62.github.io/mkdocs-versioning/)
 - installation: `pip install mkdocs-versioning`
 
 ### [mkversion](https://pypi.org/project/mkversion/)
@@ -57,7 +57,7 @@ Lets you build different versions of documentation. For example, a newer version
 mkversion is a plugin for MkDocs which helps version your docs.
 
 - author: Jonathan Gray [greenape](https://github.com/greenape)
-- links: [Pypi](https://pypi.org/project/mkversion/)
+- links: [PyPI](https://pypi.org/project/mkversion/)
 - installation: `pip install mkversion`
 
 ### [mkdocs-new-features-notifier](https://pypi.org/project/mkdocs-new-features-notifier/)
@@ -65,7 +65,7 @@ mkversion is a plugin for MkDocs which helps version your docs.
 Lets you notify users of new features in your product. It does this by identifying new documentation files, and having these listed under a blinking navigation entry.
 
 - author: Kevin Obuya [Obuya](https://github.com/obuya)
-- links: [Pypi](https://pypi.org/project/mkdocs-new-features-notifier/) | [Github](https://github.com/obuya/mkdocs-new-features-notifier) | [Docs](https://github.com/obuya/mkdocs-new-features-notifier/blob/master/README.md)
+- links: [PyPI](https://pypi.org/project/mkdocs-new-features-notifier/) | [Github](https://github.com/obuya/mkdocs-new-features-notifier) | [Docs](https://github.com/obuya/mkdocs-new-features-notifier/blob/master/README.md)
 - installation: `pip install mkdocs-new-features-notifier`
 
 ## Internationalization & localization
@@ -75,7 +75,7 @@ Lets you notify users of new features in your product. It does this by identifyi
 Serving locale-dependent pages. _No documentation at this point_.
 
 - author: Avente LLC
-- links: [Pypi](https://pypi.org/project/mkdocs-multilang/)
+- links: [PyPI](https://pypi.org/project/mkdocs-multilang/)
 - installation: `pip install mkdocs-multilang`
 
 ### [image-localization](https://pypi.org/project/mkdocs-image-localization/)
@@ -83,7 +83,7 @@ Serving locale-dependent pages. _No documentation at this point_.
 Serving locale-dependent images. _No documentation at this point_.
 
 - author: Avente LLC
-- links: [Pypi](https://pypi.org/project/mkdocs-image-localization/)
+- links: [PyPI](https://pypi.org/project/mkdocs-image-localization/)
 - installation: `pip install mkdocs-image-localization/`
 
 ## Navigation & page building
@@ -93,7 +93,7 @@ Serving locale-dependent images. _No documentation at this point_.
 Lets you exclude arbitrary file paths and patterns from the input. Normally, mkdocs will include every file in the docs directory in the output, which is not always what you want.
 
 - author: [apenwarr](https://github.com/apenwarr)
-- links: [Github](https://github.com/apenwarr/mkdocs-exclude) \| [Docs](https://github.com/apenwarr/mkdocs-exclude/blob/master/README.md)
+- links: [GitHub](https://github.com/apenwarr/mkdocs-exclude) \| [Docs](https://github.com/apenwarr/mkdocs-exclude/blob/master/README.md)
 - installation: `pip install git+https://github.com/apenwarr/mkdocs-exclude`
 
 ### [select-files](https://github.com/supcik/mkdocs-select-files)
@@ -101,7 +101,7 @@ Lets you exclude arbitrary file paths and patterns from the input. Normally, mkd
 Filters out files (pages) using a parametrized regular expression.
 
 - author: Jacques Supcik [supcik](https://github.com/supcik)
-- links: [Pypi](https://pypi.org/project/mkdocs-select-files/) \| [Github](https://github.com/supcik/mkdocs-select-files) \| [Docs](https://github.com/supcik/mkdocs-select-files/blob/master/README.md)
+- links: [PyPI](https://pypi.org/project/mkdocs-select-files/) \| [Github](https://github.com/supcik/mkdocs-select-files) \| [Docs](https://github.com/supcik/mkdocs-select-files/blob/master/README.md)
 - installation: `pip install mkdocs-select-files`
 
 ### [awesome-pages](https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin)
@@ -111,15 +111,14 @@ Simplifies configuring page titles and their order. Allows you to customize how 
 > **Note:** This plugin works best without a `nav` or `pages` entry in your `mkdocs.yml`. Having a `nav` entry is supported, but you might not get the results you expect, especially if your `nav` structure doesn’t match the file structure.
 
 - author: Lukas Geiter [lukasgeiter](https://github.com/lukasgeiter)
-- links: [Pypi](https://pypi.org/project/mkdocs-awesome-pages-plugin/) \| [Github](https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin) \| [Docs](https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin/blob/master/README.md)
-- installation: `pip install git+`
+- links: [PyPI](https://pypi.org/project/mkdocs-awesome-pages-plugin/) \| [Github](https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin) \| [Docs](https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin/blob/master/README.md)
 
 ### [mkdocs-nav-enhancements](https://pypi.org/project/mkdocs-nav-enhancements/)
 
 Enhances the nav. Supports more types of Markdown titles, including level 1–6 atx-style headers and Setext-style headers. Collapses folders with only one file in, to help keep the nav clean.
 
 - author: Ryan Conway [rylon](https://github.com/rylon/)
-- links: [Pypi](https://pypi.org/project/mkdocs-nav-enhancements/)
+- links: [PyPI](https://pypi.org/project/mkdocs-nav-enhancements/)
 - installation: `pip install mkdocs-nav-enhancements`
 
 ### [navtitles](https://github.com/andyoakley/mkdocs-navtitles)
@@ -127,7 +126,7 @@ Enhances the nav. Supports more types of Markdown titles, including level 1–6 
 Ensures that all entries in the site navigation are shown with their best title. By default, if titles are not specified in the configuration yaml, the file name is used in their place which may not always be aesthetically pleasing. The plugin will add some build overhead as it effectively loads all pages twice.
 
 - author: Andy Oakley [andyoakley](https://github.com/andyoakley)
-- links: [Github](https://github.com/andyoakley/mkdocs-navtitles) \| [Docs](https://github.com/andyoakley/mkdocs-navtitles/blob/master/README.md)
+- links: [GitHub](https://github.com/andyoakley/mkdocs-navtitles) \| [Docs](https://github.com/andyoakley/mkdocs-navtitles/blob/master/README.md)
 - installation: `pip install git+https://github.com/andyoakley/mkdocs-navtitles`
 
 ### [encryptcontent](https://github.com/CoinK0in/mkdocs-encryptcontent-plugin)
@@ -135,7 +134,7 @@ Ensures that all entries in the site navigation are shown with their best title.
 Allows you to have password protected articles and pages in MkDocs. The content is encrypted with AES-256 in Python using PyCrypto, and decrypted in the browser with Crypto-JS. It has been tested in Python 2.7 and Python 3.5.
 
 - author: [CoinK0in](https://github.com/CoinK0in)
-- links: [Github](https://github.com/CoinK0in/mkdocs-encryptcontent-plugin) \| [Docs](https://github.com/CoinK0in/mkdocs-encryptcontent-plugin/blob/master/README.md)
+- links: [GitHub](https://github.com/CoinK0in/mkdocs-encryptcontent-plugin) \| [Docs](https://github.com/CoinK0in/mkdocs-encryptcontent-plugin/blob/master/README.md)
 - installation: `pip install git+https://github.com/CoinK0in/mkdocs-encryptcontent-plugin`
 
 ### [awesome-list](https://github.com/carlosperate/mkdocs-awesome-list-plugin)
@@ -151,7 +150,7 @@ Injects social media cards for each entry in an awesome-list.
 Allows users to add additional content to the ToC sidebar using the Material theme.
 
 - author: Zach Hannum [midnightprioriem](https://github.com/midnightprioriem)
-- links: [Pypi](https://pypi.org/project/mkdocs-toc-sidebar-plugin/) | [Github](https://github.com/midnightprioriem/mkdocs-toc-sidebar-plugin) | [Docs](https://github.com/midnightprioriem/mkdocs-toc-sidebar-plugin/blob/master/README.md)
+- links: [PyPI](https://pypi.org/project/mkdocs-toc-sidebar-plugin/) | [GitHub](https://github.com/midnightprioriem/mkdocs-toc-sidebar-plugin) | [Docs](https://github.com/midnightprioriem/mkdocs-toc-sidebar-plugin/blob/master/README.md)
 - installation: `pip install mkdocs-toc-sidebar-plugin`
 
 ## Search & tables of content
@@ -165,7 +164,7 @@ Built-in MkDocs search plugin.
 Fork of the built-in search plugin that excludes code blocks and tables, which becomes necessary when hosting notebooks and other large content.
 
 - author: Andy Oakley [andyoakley](https://github.com/andyoakley)
-- links: [Github](https://github.com/andyoakley/mkdocs-fastsearch) \| [Docs](https://github.com/andyoakley/mkdocs-fastsearch/blob/master/README.md)
+- links: [GitHub](https://github.com/andyoakley/mkdocs-fastsearch) \| [Docs](https://github.com/andyoakley/mkdocs-fastsearch/blob/master/README.md)
 - installation: `pip install git+https://github.com/andyoakley/mkdocs-fastsearch`
 
 ### [localsearch](https://github.com/wilhelmer/mkdocs-localsearch)
@@ -173,7 +172,7 @@ Fork of the built-in search plugin that excludes code blocks and tables, which b
 A MkDocs plugin to replace the native “search” plugin with a search plugin that also works locally (file:// protocol). This plugin currently only works with the Material for MkDocs theme.
 
 - author: [wilhelmer](https://github.com/wilhelmer)
-- links: [Pypi](https://pypi.org/project/mkdocs-localsearch/) \| [Github](https://github.com/wilhelmer/mkdocs-localsearch) \| [Docs](https://github.com/wilhelmer/mkdocs-localsearch/blob/master/README.md)
+- links: [PyPI](https://pypi.org/project/mkdocs-localsearch/) \| [GitHub](https://github.com/wilhelmer/mkdocs-localsearch) \| [Docs](https://github.com/wilhelmer/mkdocs-localsearch/blob/master/README.md)
 - installation `pip install mkdocs-localsearch`
 
 ### [tags](https://github.com/jldiaz/mkdocs-plugin-tags)
