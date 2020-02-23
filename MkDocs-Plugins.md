@@ -804,7 +804,7 @@ Replaces custom tags with web players that launch the WebMSX game emulator.
 Looks in each MkDocs article for the presence of a tag like this `{{ pico-8: 12345 }}`. Then, it will replace it with a web player that will allow the reader of a page to enjoy pico-8 games through the page.
 
 - author: Francesco Maida [fmaida](https://github.com/fmaida)
-- links: [Pypi](https://pypi.org/project/pico8-mkdocs-plugin/) \| [Github](https://github.com/fmaida/pico8-mkdocs-plugin) \| [Docs](https://github.com/fmaida/pico8-mkdocs-plugin/blob/master/README.md)
+- links: [PyPI](https://pypi.org/project/pico8-mkdocs-plugin/) \| [Github](https://github.com/fmaida/pico8-mkdocs-plugin) \| [Docs](https://github.com/fmaida/pico8-mkdocs-plugin/blob/master/README.md)
 - installation: `pip install pico8-mkdocs-plugin`
 
 ### [file-selector](https://pypi.org/project/mkdocs-file-selector/)
@@ -812,7 +812,7 @@ Looks in each MkDocs article for the presence of a tag like this `{{ pico-8: 123
 _No description at this point._
 
 - author: Avente LLC
-- links: [Pypi](https://pypi.org/project/mkdocs-file-selector/)
+- links: [PyPI](https://pypi.org/project/mkdocs-file-selector/)
 - installation: `pip install mkdocs-file-selector`
 
 ## Example & custom plugins
@@ -824,14 +824,14 @@ These plugins don’t offer obvious out-of-the-box functionality but may contain
 This is a template for a MkDocs plugin.
 
 - author: Byrne Reese [byrnereese](https://github.com/byrnereese)
-- links: [Github](https://github.com/byrnereese/mkdocs-plugin-template)
+- links: [GitHub](https://github.com/byrnereese/mkdocs-plugin-template)
 
 ### [hello-dolly](https://github.com/fmaida/hello-dolly-mkdocs-plugin)
 
 A very basic MkDocs plugin which substitutes every occurrence of `{{dolly}}` in your documents with random lyrics from the song “Hello Dolly!”.
 
 - author: Francesco Maida [fmaida](https://github.com/fmaida)
-- links: [Github](https://github.com/fmaida/hello-dolly-mkdocs-plugin) \| [Docs](https://github.com/fmaida/hello-dolly-mkdocs-plugin/blob/master/README.md)
+- links: [GitHub](https://github.com/fmaida/hello-dolly-mkdocs-plugin) \| [Docs](https://github.com/fmaida/hello-dolly-mkdocs-plugin/blob/master/README.md)
 - installation: `pip install git+https://github.com/fmaida/hello-dolly-mkdocs-plugin`
 
 ### [tiexport](https://github.com/t-vnznt/tdev/tree/master/mkdocs-tiexport-rename)
@@ -839,7 +839,7 @@ A very basic MkDocs plugin which substitutes every occurrence of `{{dolly}}` in 
 Example renaming plugin.
 
 - author: Tim VanZant [t-vnznt](https://github.com/t-vnznt)
-- links: [Github](https://github.com/t-vnznt/tdev/tree/master/mkdocs-tiexport-rename)
+- links: [GitHub](https://github.com/t-vnznt/tdev/tree/master/mkdocs-tiexport-rename)
 
 ### [mkrename](https://github.com/t-vnznt/tdev/tree/master/mkdocs-mkrename-plugin)
 
@@ -874,7 +874,7 @@ just start the sentence with the verb, such as “Adds more headings”
 or “Lets you merge” etc.
 
 - author: name-of-author [handle-of-author](url-to-author)
-- links: [Pypi](https://pypi.org/project/link-to-plugin-on-pypi/) | [Github](https://github.com/plugin-url) | [Docs](link-to-docs-page-or-readme)
+- links: [PyPI](https://pypi.org/project/link-to-plugin-on-pypi/) | [Github](https://github.com/plugin-url) | [Docs](link-to-docs-page-or-readme)
 - installation: `pip install plugin-location`
 ```
 
@@ -890,4 +890,4 @@ entry_points={
 
 If the plugin is on Pypi, add a `[Pypi](https://pypi.org/project/link-to-plugin-on-pypi/)` link in the `links` line. Follow with additional links, separating them with `|`. Use a short link descriptor such as `Github`, `Gitlab`, `Site`, `Docs`, `Demo` etc.
 
-If the plugin is on Pypi, the `plugin-location` in the `installation` line should be the Pypi package name. If it’s only available as a publicly hosted git repo, the `plugin-location` should be `git+https://url-to-the-public-repo`.
+If the plugin is on PyPI, the `plugin-location` in the `installation` line should be the Pypi package name. If it’s only available as a publicly hosted git repo, the `plugin-location` should be `git+https://url-to-the-public-repo`.
