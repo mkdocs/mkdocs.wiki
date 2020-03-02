@@ -346,7 +346,16 @@ Auto Python code execution and insertion to the original Markdown source. Any Py
 
 ### [macros](https://github.com/fralau/mkdocs_macros_plugin)
 
-Brings the power of [jinja2](http://jinja.pocoo.org/docs/2.10/) to the markdown pages of a MkDocs website.
+A "Swiss Army knife" of plugins: brings the power of [jinja2](http://jinja.pocoo.org/docs/2.10/) to the markdown pages of a MkDocs website. 
+
+#### Use Cases
+
+If you need:
+
+- To create your own snippets or insert some additional elements in a page, without changing the markdown syntax. You can define your own macros, as in wiki engines.  
+- To insert any system information in the page. Whatever can be expressed in a Python function, can be turned into a macro. Comes with "batteries included", with a number of standard elements (OS type and version, git version of the website if any, etc.).
+
+#### Features
 
 - Use the jinja2 directives to produce a configurable website. Jinja2 variable declarations and constructs can be used within a page.
 - Define the configuration variables in `mkdocs.yml->extra` and use them in the markdown pages as e.g. `{{ name }}`, `{{ client.website }}`, `{{ price(item, quantity) }}`, or as variables for conditions, loops, etc.
