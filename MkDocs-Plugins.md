@@ -742,7 +742,7 @@ Citation management using bibtex.
 - links: [Github](https://github.com/materialsproject/mkdocs-bibtex) \| [Docs](https://github.com/materialsproject/mkdocs-bibtex/blob/master/README.md)
 - installation: `pip install git+https://github.com/materialsproject/mkdocs-bibtex`
 
-## Images, charts & graphs
+## Images, Tables, Charts & Graphs
 
 ### [img2fig](https://github.com/stuebersystems/mkdocs-img2fig-plugin)
 
@@ -764,6 +764,14 @@ into
 - author: Stüber Systems [stuebersystems](https://github.com/stuebersystems)
 - links: [Github](https://github.com/stuebersystems/mkdocs-img2fig-plugin) \| [Docs](https://github.com/stuebersystems/mkdocs-img2fig-plugin/blob/develop/README.md)
 - installation: `pip install git+https://github.com/stuebersystems/mkdocs-img2fig-plugin`
+
+### [table-reader](https://github.com/timvink/mkdocs-table-reader-plugin)
+
+Adds a `{{ read_csv(path) }}` markdown tag to directly insert CSV files in a page.
+
+- author: Tim Vink [timvink](https://github.com/timvink)
+- links: [PyPi](https://pypi.org/project/mkdocs-table-reader-plugin/) \| [Github](https://github.com/timvink/mkdocs-table-reader-plugin) \| [Docs](https://github.com/timvink/mkdocs-table-reader-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-table-reader-plugin`
 
 ### [drawio-exporter](https://github.com/LukeCarrier/mkdocs-drawio-exporter)
 
