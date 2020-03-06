@@ -767,7 +767,7 @@ into
 
 ### [table-reader](https://github.com/timvink/mkdocs-table-reader-plugin)
 
-Adds a `{{ read_csv(path) }}` markdown tag to directly insert CSV files in a page.
+Adds a `{{ read_csv('table.csv') }}` markdown tag to directly insert CSV files in a page.
 
 - author: Tim Vink [timvink](https://github.com/timvink)
 - links: [PyPi](https://pypi.org/project/mkdocs-table-reader-plugin/) \| [Github](https://github.com/timvink/mkdocs-table-reader-plugin) \| [Docs](https://github.com/timvink/mkdocs-table-reader-plugin/blob/master/README.md)
