@@ -52,14 +52,6 @@ Lets you build different versions of documentation. For example, a newer version
 - links: [PyPI](https://pypi.org/project/mkdocs-versioning/) \| [Github](https://github.com/zayd62/mkdocs-versioning) \| [Docs](https://zayd62.github.io/mkdocs-versioning/)
 - installation: `pip install mkdocs-versioning`
 
-### [mkversion](https://pypi.org/project/mkversion/)
-
-mkversion is a plugin for MkDocs which helps version your docs.
-
-- author: Jonathan Gray [greenape](https://github.com/greenape)
-- links: [PyPI](https://pypi.org/project/mkversion/)
-- installation: `pip install mkversion`
-
 ### [mkdocs-new-features-notifier](https://pypi.org/project/mkdocs-new-features-notifier/)
 
 Lets you notify users of new features in your product. It does this by identifying new documentation files, and having these listed under a blinking navigation entry.
