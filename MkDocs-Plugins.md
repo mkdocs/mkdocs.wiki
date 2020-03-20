@@ -358,7 +358,7 @@ If you need:
 This plugin is under active development, but it is tested. Expands on the excellent idea of `markdownextradata` plugin by @github/rosscdh
 
 - author: Laurent Franceschetti [fralau](https://github.com/fralau)
-- links: [Pypi](https://pypi.org/project/mkdocs-macros-plugin/) \| [Github](https://github.com/fralau/mkdocs_macros_plugin) \| [Docs](https://github.com/fralau/mkdocs_macros_plugin/blob/master/README.md)
+- links: [Pypi](https://pypi.org/project/mkdocs-macros-plugin/) \| [Github](https://github.com/fralau/mkdocs_macros_plugin) \| [Docs](https://mkdocs-macros-plugin.readthedocs.io/)
 - installation: `pip install mkdocs-macros-plugin`
 
 ### [markdownextradata](https://github.com/rosscdh/mkdocs-markdownextradata-plugin)
