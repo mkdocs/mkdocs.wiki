@@ -556,9 +556,7 @@ Automatically generates API docs from your Python 3 project.
 
 ### [mkdocstrings](https://github.com/pawamoy/mkdocstrings)
 
-Automatic documentation from docstrings, for mkdocs.
-
-This plugin is still in alpha status.
+Automatic documentation from sources, for mkdocs.
 
 - author: Timothée Mazzucotelli [pawamoy](https://github.com/pawamoy)
 - links: [Pypi](https://pypi.org/project/mkdocstrings/) \| [Github](https://github.com/pawamoy/mkdocstrings) \| [Docs](https://github.com/pawamoy/mkdocstrings/blob/master/README.md)
