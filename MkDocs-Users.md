@@ -36,6 +36,7 @@ A collection of projects using MkDocs. Please add more!
 - [Preuni1 - Capítulo 2](https://prolopes-net.gitlab.io/preuni1complexos/) - About Complex Numbers - Standard and Polar Forms (Números Complexos - Forma Algébrica e Forma Polar) - Em Português do Brasil
 - [250s(01)](https://prolopes-net.gitlab.io/250s01/) Documento sequencial, dedicado a elencar duzentas e cincoenta questões matemáticas, todas resolvidas e comentadas.
 - [250s(02)](https://prolopes-net.gitlab.io/250s02/) Documento sequencial, dedicado a elencar duzentas e cincoenta questões matemáticas, todas resolvidas e comentadas.
+- [PurrBot](https://github.com/Andre601/PurrBot) Discord Bot made in Java to provide fun and entertainment. [[Website](https://purrbot.site), [Docs](https://docs.purrbot.site)]
 
 ## Examples and Demos
 
