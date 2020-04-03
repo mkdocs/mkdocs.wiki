@@ -565,7 +565,7 @@ Automatic documentation from sources, for MkDocs.
   - **Inline injection in Markdown:** instead of generating Markdown files, `mkdocstrings` allows you to inject documentation anywhere in your Markdown contents. The syntax is simple: `::: identifier` followed by a 4-spaces indented YAML configuration block.
   - **...and more!**
 - author: Timothée Mazzucotelli [pawamoy](https://github.com/pawamoy)
-- links: [Pypi](https://pypi.org/project/mkdocstrings/) \| [Github](https://github.com/pawamoy/mkdocstrings) \| [Docs](https://github.com/pawamoy/mkdocstrings/blob/master/README.md)
+- links: [Pypi](https://pypi.org/project/mkdocstrings/) \| [Github](https://github.com/pawamoy/mkdocstrings) \| [Docs](https://pawamoy.github.io/mkdocstrings)
 - installation: `pip install mkdocstrings`
 
 ### [MkAutoDoc](https://github.com/tomchristie/mkautodoc)
