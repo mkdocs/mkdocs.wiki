@@ -556,8 +556,14 @@ Automatically generates API docs from your Python 3 project.
 
 ### [mkdocstrings](https://github.com/pawamoy/mkdocstrings)
 
-Automatic documentation from sources, for mkdocs.
+Automatic documentation from sources, for MkDocs.
 
+- Features
+  - **Language agnostic:** `mkdocstrings` is written in Python but is language-agnostic. It means you can use it for any language, as long as you implement a [`handler`](https://pawamoy.github.io/mkdocstrings/reference/handlers/__init__/) for it. Currently, we only have a [Python handler](https://pawamoy.github.io/mkdocstrings/reference/handlers/python/).
+  - **Multiple themes support:** each handler can offer multiple themes. Currently, we only offer the [Material theme](https://squidfunk.github.io/mkdocs-material/) for the Python handler.
+  - **Cross-references to other objects:** `mkdocstrings` makes it possible to reference other headings from your Markdown files with the classic Markdown syntax: `[identifier][]` or `[title][identifier]`.
+  - **Inline injection in Markdown:** instead of generating Markdown files, `mkdocstrings` allows you to inject documentation anywhere in your Markdown contents. The syntax is simple: `::: identifier` followed by a 4-spaces indented YAML configuration block.
+  - **...and more!**
 - author: Timothée Mazzucotelli [pawamoy](https://github.com/pawamoy)
 - links: [Pypi](https://pypi.org/project/mkdocstrings/) \| [Github](https://github.com/pawamoy/mkdocstrings) \| [Docs](https://github.com/pawamoy/mkdocstrings/blob/master/README.md)
 - installation: `pip install mkdocstrings`
