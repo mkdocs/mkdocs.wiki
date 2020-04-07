@@ -24,10 +24,10 @@ No screenshot available
 [docskimmer-image]: https://raw.githubusercontent.com/hfagerlund/mkdocs-docskimmer/master/screenshots/mkdocs-docskimmer.png
 [docskimmer-link]: https://github.com/hfagerlund/mkdocs-docskimmer
 
-## [Material][material-link]
+## [Material for MkDocs][material-link]
 [![MkDocs Material][material-image]][material-link]
 
-[material-image]: https://squidfunk.github.io/mkdocs-material/assets/images/material.png
+[material-image]: https://raw.githubusercontent.com/squidfunk/mkdocs-material/master/.github/assets/screenshot.png
 [material-link]: https://github.com/squidfunk/mkdocs-material
 
 ## [ReadTheDocs-Dropdown][ReadTheDocs-Dropdown-Link]
