@@ -774,7 +774,7 @@ Adds a `{{ read_csv('table.csv') }}` markdown tag to directly insert CSV files i
 Exports your Draw.io diagrams at build time for easier embedding into your documentation. Just embed them like any other image.
 
 - author: Luke Carrier [LukeCarrier](https://github.com/LukeCarrier)
-- links: [Github](https://github.com/LukeCarrier/mkdocs-drawio-exporter) \| [Docs](https://github.com/LukeCarrier/mkdocs-drawio-exporter/blob/master/README.md)
+- links: [Pypi](https://pypi.org/project/mkdocs-drawio-exporter/) \| [Github](https://github.com/LukeCarrier/mkdocs-drawio-exporter) \| [Docs](https://github.com/LukeCarrier/mkdocs-drawio-exporter/blob/master/README.md)
 - installation: `pip install mkdocs-drawio-exporter`
 
 ### [markdownmermaid](https://github.com/pugong/mkdocs-mermaid-plugin)
