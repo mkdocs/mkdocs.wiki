@@ -790,7 +790,7 @@ This is a mkdocs plugin that could enable the mermaid graph in the markdown file
 An expanded mkdocs plugin (based on the excellent [markdownmermaid](https://github.com/pugong/mkdocs-mermaid-plugin)) for rendering mermaid graphs. It features improved documentation and it is now possible to define arguments that will be passed to the `mermaid.initialize(...)` sequence.
 
 - author: Laurent Franceschetti [fralau](https://github.com/fralau)
-- links: [Pypi](https://pypi.org/project/mkdocs-mermaid2-plugin/) \|  [Github](github.com/fralau/mkdocs-mermaid2-plugin) \| [Docs](https://github.com/fralau/mkdocs-mermaid2-plugin/blob/master/README.md)
+- links: [Pypi](https://pypi.org/project/mkdocs-mermaid2-plugin/) \|  [Github](https://github.com/fralau/mkdocs-mermaid2-plugin) \| [Docs](https://github.com/fralau/mkdocs-mermaid2-plugin/blob/master/README.md)
 - installation: `pip install mkdocs-mermaid2-plugin`
 
 ### [markdownwavedrom](https://github.com/kuri65536/mkdocs-wavedrom-plugin)
