@@ -728,6 +728,14 @@ Generates overviews from YAML descriptions, intended for micro-services and thei
 - links: [Github](https://github.com/inuits/mkdocs-factsheet) \| [Docs](https://github.com/inuits/mkdocs-factsheet/blob/master/mkdocs_factsheet/factsheet.py)
 - installation: `pip install git+https://github.com/inuits/mkdocs-factsheet`
 
+### [ko-fi-button](https://pypi.org/project/mkdocs-ko-fi-button-plugin/)
+
+Let's you add a Ko-fi button with configurable text and color.
+
+- author: Tony Bergh [berghton](https://gitlab.com/berghton/)
+- links: [PyPI](https://pypi.org/project/mkdocs-ko-fi-button-plugin/) | [GitLab](https://gitlab.com/berghton/mkdocs-ko-fi-button-plugin/) | [Docs](https://gitlab.com/berghton/mkdocs-ko-fi-button-plugin/-/blob/master/README.md)
+- installation: `pip install mkdocs-ko-fi-button-plugin`
+
 ## Citations & bibliography
 
 ### [bibtex](https://github.com/materialsproject/mkdocs-bibtex)
