@@ -552,6 +552,31 @@ Displays the latest version based on git tags. Replaces `{{ git_latest_version }
 - links: [Pypi](https://pypi.org/project/mkdocs-latest-release-plugin/) \| [Github](https://github.com/agarthetiger/mkdocs_latest_release_plugin) \| [Docs](https://github.com/agarthetiger/mkdocs_latest_release_plugin/blob/master/docs/docs/index.md)
 - installation: `pip install mkdocs-latest-release-plugin`
 
+### [macros](https://github.com/fralau/mkdocs_macros_plugin)
+
+A "Swiss Army knife" of plugins, as it brings the power of
+[jinja2](http://jinja.pocoo.org/docs/2.10/) to the markdown pages of a MkDocs website.
+
+Providing of the site is under a git repository, this plugin also makes available
+a wealth of git data accessible in pages, through the `git` object.
+
+To have the info on the last commit
+(corresponding to git log -1 on the command line):
+
+    {{ git.raw }}
+
+To have, e.g. the short hash of the last commit, the date and the author:
+
+    {{ git.short_commit}} ({{ git.date}}) by {{ git.author}}
+
+To explore all properties available in the `git` object:
+
+    {{ context(git)| pretty }}
+
+- author: Laurent Franceschetti [fralau](https://github.com/fralau)
+- links: [Pypi](https://pypi.org/project/mkdocs-macros-plugin/) \| [Github](https://github.com/fralau/mkdocs_macros_plugin) \| [Docs](https://mkdocs-macros-plugin.readthedocs.io/)
+- installation: `pip install mkdocs-macros-plugin`
+
 ## API documentation building
 
 ### [automacdoc](https://github.com/AlexandreKempf/automacdoc/)
