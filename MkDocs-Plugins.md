@@ -153,6 +153,14 @@ Allows users to add additional content to the ToC sidebar using the Material the
 - links: [PyPI](https://pypi.org/project/mkdocs-toc-sidebar-plugin/) | [GitHub](https://github.com/midnightprioriem/mkdocs-toc-sidebar-plugin) | [Docs](https://github.com/midnightprioriem/mkdocs-toc-sidebar-plugin/blob/master/README.md)
 - installation: `pip install mkdocs-toc-sidebar-plugin`
 
+### [mkdocs-simple-hooks](https://pypi.org/project/mkdocs-simple-hooks/)
+
+Define your own hooks for mkdocs, without having to create a new package.
+
+- author: Andrzej Klajnert [aklajnert](https://github.com/aklajnert)
+- links: [PyPI](https://pypi.org/project/mkdocs-simple-hooks/) | [GitHub](https://github.com/aklajnert/mkdocs-simple-hooks)
+- installation: `pip install mkdocs-simple-hooks`
+
 ## Search & tables of content
 
 ### [search](https://www.mkdocs.org/user-guide/configuration/#plugins)
