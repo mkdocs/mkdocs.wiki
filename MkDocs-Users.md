@@ -34,6 +34,7 @@ intuitive gameplay to produce an immersive gaming experience.
 - [Pinax](https://github.com/pinax/pinax) - a Django-based platform for rapidly developing websites
 - [Pokédex API](https://pokedevs.bastionbot.org/) - A updated & full-featured Pokédex API, based on the Pokémon series, to feed all your Pokémon needs.
 - [PRoot Development Blog](https://proot-me.github.io/blog) - A blog for tracking the development of PRoot/CARE.
+- [PyOpenD6](https://hexgear.gitlab.io/pyopendsix) - Restful Python API based on OpenD6.
 - [pyspider](https://github.com/binux/pyspider) - A Powerful Spider(Web Crawler) System in Python
 - [Roxbot](https://github.com/Roxxers/roxbot) - A multipurpose modular Discord bot for Python.
 - [Ruby Cheatsheet](https://noraj.gitlab.io/ruby-cheatsheet/) - nice Ruby cheat sheet
