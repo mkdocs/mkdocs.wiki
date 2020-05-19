@@ -28,6 +28,7 @@ A collection of projects using MkDocs. Please add more!
 - [netmq](https://github.com/zeromq/netmq) - C# implementation of ZeroMQ for .NET
 - [OpenFLUID community](https://community.openfluid-project.org/) - Community docs for the [OpenFLUID modelling platform](https://www.openfluid-project.org/) for landscapes and environment systems
 - [osquery](https://github.com/facebook/osquery) - SQL based operating system instrumentation by Facebook
+- [Penetration Testing Guide](https://oxr463.github.io/pentesting-guide) - OWASP-based Web Application Security Testing Guide.
 - [Pinax](https://github.com/pinax/pinax) - a Django-based platform for rapidly developing websites
 - [Pokédex API](https://pokedevs.bastionbot.org/) - A updated & full-featured Pokédex API, based on the Pokémon series, to feed all your Pokémon needs.
 - [PRoot Development Blog](https://proot-me.github.io/blog) - A blog for tracking the development of PRoot/CARE.
