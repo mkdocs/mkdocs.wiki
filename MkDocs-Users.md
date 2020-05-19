@@ -18,6 +18,8 @@ A collection of projects using MkDocs. Please add more!
 - [Drush](https://github.com/drush-ops/drush) - a command-line shell and scripting interface for Drupal
 - [echo](https://github.com/labstack/echo/blob/master/website/mkdocs.yml) - A ￼micro web framework for Golang
 - [GlusterFS](https://github.com/gluster/glusterdocs) - scalable network filesystem
+- [HexGear Studio](https://hexgear.gitlab.io) - HexGear Studio develops involved storylines and
+intuitive gameplay to produce an immersive gaming experience.
 - [Hifumi](https://github.com/hifumibot/hifumibot) - A multifuncional and useful bot for Discord written in Python ([docs](http://docs.hifumibot.xyz/))
 - [Hyperledger Besu](https://besu.hyperledger.org) - Hyperledger Besu is an open-source Ethereum client developed under the Apache 2.0 license and written in Java.
 - [Jellly Load Testing](https://doc.jellly.io/)
