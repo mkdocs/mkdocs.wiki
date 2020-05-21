@@ -660,6 +660,14 @@ Generate markdown API documentation from Numpydoc docstrings.
 - links: [Pypi](https://pypi.org/project/mktheapidocs/) \| [Github](https://github.com/greenape/mktheapidocs) \| [Docs](https://github.com/greenape/mktheapidocs/blob/master/README.md)
 - installation: `pip install mktheapidocs`
 
+### [MkApi](https://github.com/daizutabi/mkapi/)
+
+Generate markdown API documentation from Google docstrings.
+
+- author: Daizu [daizutabi](https://github.com/daizutabi)
+- links: [PyPI](https://pypi.org/project/mkapi/) \| [Github](https://github.com/daizutabi/mkapi/) \| [Docs](https://github.com/daizutabi/mkapi/blob/master/README.md)
+- installation: `pip install mkapi`
+
 ## Authoring
 
 ### [edit_url](https://gitlab.com/paulrbr/mkdocs-edit-url/) (paulrbr)
