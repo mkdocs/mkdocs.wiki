@@ -665,7 +665,7 @@ Generate markdown API documentation from Numpydoc docstrings.
 Generate markdown API documentation from Google style docstrings.
 
 - author: Daizu [daizutabi](https://github.com/daizutabi)
-- links: [PyPI](https://pypi.org/project/mkapi/) \| [Github](https://github.com/daizutabi/mkapi/) \| [Docs](https://github.com/daizutabi/mkapi/blob/master/README.md)
+- links: [PyPI](https://pypi.org/project/mkapi/) \| [Github](https://github.com/daizutabi/mkapi/) \| [Docs](https://mkapi.daizutabi.net/)
 - installation: `pip install mkapi`
 
 ## Authoring
