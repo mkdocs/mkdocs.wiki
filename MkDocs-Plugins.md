@@ -680,6 +680,11 @@ Generate markdown API documentation from Numpydoc docstrings.
 
 Generate markdown API documentation from Google style docstrings.
 
+- Features
+  * Supported sections: `Args`, `Arguments`, `Attributes`, `Example(s)`, `Note(s)`, `Raises`, `Returns`, `References`, `Todo`, `Warning(s)`, `Warns`, `Yields`.
+  * Type annotation. If you write your function such as `def func(x: int) -> str:`, you don't need write type(s) in `Args`, `Returns`, or `Yields` section. You can overwrite them in your docstring.
+  * Automatic type detection. MkApi can create `CLASS`, `DATACLASS`, `FUNCTION`, `GENERATOR`, `METHOD`, or `PROPERTY` prefix for each object.
+
 - author: Daizu [daizutabi](https://github.com/daizutabi)
 - links: [PyPI](https://pypi.org/project/mkapi/) \| [Github](https://github.com/daizutabi/mkapi/) \| [Docs](https://mkapi.daizutabi.net/)
 - installation: `pip install mkapi`
