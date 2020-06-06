@@ -383,11 +383,11 @@ If you need:
 
 - Use the jinja2 directives to produce a configurable website. Jinja2 variable declarations and constructs can be used within a page.
 - Define the configuration variables in `mkdocs.yml->extra` and use them in the markdown pages as e.g. `{{ name }}`, `{{ client.website }}`, `{{ price(item, quantity) }}`, or as variables for conditions, loops, etc.
-- Include external files (markdown, html) with the `{% include ... % }` directive.
-- Write your own macros as python functions in a `main.py` file and a simple decorator (`@env.macro`). Macros can be used to define your own extensions to markdown, e.g. `{{ button('Download', 'your_url') }}`.
+- Include external files (markdown, html) in your markdown page, with the `{% include ... % }` directive.
+- Write your own macros as python functions in a `main.py` file and a simple decorator (`@env.macro`). Macros can be used to define your own extensions to standard markdown, e.g. `{{ button('Download', 'your_url') }}`.
 - Easily write your own custom jinja2 filters
 
-This plugin is under active development, but it is tested. Expands on the excellent idea of `markdownextradata` plugin by @github/rosscdh
+This plugin is now in production, also on fairly large projects. Expands on the excellent idea of `markdownextradata` plugin by @github/rosscdh
 
 - author: Laurent Franceschetti [fralau](https://github.com/fralau)
 - links: [Pypi](https://pypi.org/project/mkdocs-macros-plugin/) \| [Github](https://github.com/fralau/mkdocs_macros_plugin) \| [Docs](https://mkdocs-macros-plugin.readthedocs.io/)
