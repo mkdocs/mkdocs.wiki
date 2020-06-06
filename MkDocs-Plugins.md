@@ -370,7 +370,7 @@ Auto Python code execution and insertion to the original Markdown source. Any Py
 
 ### [macros](https://github.com/fralau/mkdocs_macros_plugin)
 
-A "Swiss Army knife" of plugins: brings the power of [jinja2](http://jinja.pocoo.org/docs/2.10/) to the markdown pages of a MkDocs website. 
+A **mini-framework** ("Swiss Army knife" of plugins): brings the power of [jinja2](http://jinja.pocoo.org/docs/2.10/) to the markdown pages of a MkDocs website. 
 
 #### Use Cases
 
@@ -581,7 +581,7 @@ Displays the latest version based on git tags. Replaces `{{ git_latest_version }
 A "Swiss Army knife" of plugins, which brings the power of
 [jinja2](http://jinja.pocoo.org/docs/2.10/) to the markdown pages of a MkDocs website.
 
-Providing of the site is under a git repository, this plugin also provides
+If the site is under a git repository, this plugin also provides
 a wealth of git data in pages, through the `git` object.
 
 To have the info on the last commit
