@@ -682,11 +682,11 @@ Generate markdown API documentation from docstrings. MkApi (partially) supports 
 
 - Features of MkApi are:
 
-  - Section syntax. Supported sections are `Args`, `Arguments`, `Attributes`, `Example[s]`, `Note[s]`, `Parameters`, `Raises`, `Returns`, `References`, `Todo`, `Warning[s]`, `Warns`, and `Yields`.
-  - Type annotation. If you write your function such as `def func(x: int) -> str:`, you don't need write type(s) in `Args`, `Parameters`, `Returns`, or `Yields` section again. You can overwrite the type annotation in the corresponding docstring.
-  - Object type inspection. MkApi plugin creates `CLASS`, `DATACLASS`, `FUNCTION`, `GENERATOR`, `METHOD`, or `PROPERTY` prefix for each object.
-  - Comprehensive API generation for a package and automatic link generation among objects in both docstring and Markdown source.
- 
+  - **Section syntax**: Supported sections are `Args`, `Arguments`, `Attributes`, `Example[s]`, `Note[s]`, `Parameters`, `Raises`, `Returns`, `References`, `Todo`, `Warning[s]`, `Warns`, and `Yields`.
+  - **Type annotation**: If you write your function such as `def func(x: int) -> str:`, you don't need write type(s) in `Args`, `Parameters`, `Returns`, or `Yields` section again. You can overwrite the type annotation in the corresponding docstring.
+  -  **Object type inspection**: MkApi plugin creates `CLASS`, `DATACLASS`, `FUNCTION`, `GENERATOR`, `METHOD`, or `PROPERTY` prefix for each object.
+  - **Docstring inheritance**: Docstring of a subclass can inherit parameters and attributes description from its superclasses.
+  - **Page mode**: Comprehensive API documentation for your project, in which objects are linked to each other by type annotation.
 
 - author: Daizu [daizutabi](https://github.com/daizutabi)
 - links: [PyPI](https://pypi.org/project/mkapi/) \| [Github](https://github.com/daizutabi/mkapi/) \| [Docs](https://mkapi.daizutabi.net/)
