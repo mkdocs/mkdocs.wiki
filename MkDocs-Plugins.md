@@ -678,7 +678,7 @@ Generate markdown API documentation from Numpydoc docstrings.
 
 ### [MkApi](https://github.com/daizutabi/mkapi/)
 
-Generate markdown API documentation from docstrings. MkApi (partially) supports two styles of docstrings: [Google](http://google.github.io/styleguide/pyguide.html#38-comments-and-docstrings) and [NumPy](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standard). 
+Generate API documentation from Markdown docstrings. MkApi supports two styles of docstrings: [Google](http://google.github.io/styleguide/pyguide.html#38-comments-and-docstrings) and [NumPy](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standard). 
 
 - Features of MkApi are:
 
