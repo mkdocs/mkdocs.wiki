@@ -19,7 +19,7 @@ A collection of projects using MkDocs. Please add more!
 - [Drush](https://github.com/drush-ops/drush) - a command-line shell and scripting interface for Drupal
 - [echo](https://github.com/labstack/echo/blob/master/website/mkdocs.yml) - A ￼micro web framework for Golang
 - [failprint](https://pawamoy.github.io/failprint) - Run a command, print its output only if it fails.
-- [FastAPI](https://github.com/tiangolo/fastapi) - FastAPI framework, high performance, easy to learn, fast to code, ready for production.
+- [FastAPI](https://fastapi.tiangolo.com/) - FastAPI framework, high performance, easy to learn, fast to code, ready for production.
 - [git-changelog](https://pawamoy.github.io/git-changelog) - Automatic Changelog generator using Jinja2 templates.
 - [GlusterFS](https://github.com/gluster/glusterdocs) - scalable network filesystem
 - [HexGear Studio](https://hexgear.gitlab.io) - HexGear Studio develops involved storylines and
@@ -37,10 +37,10 @@ intuitive gameplay to produce an immersive gaming experience.
 - [osquery](https://github.com/facebook/osquery) - SQL based operating system instrumentation by Facebook
 - [Penetration Testing Guide](https://oxr463.github.io/pentesting-guide) - OWASP-based Web Application Security Testing Guide.
 - [Pinax](https://github.com/pinax/pinax) - a Django-based platform for rapidly developing websites
-- [Poetry](https://github.com/python-poetry/poetry) - Python dependency management and packaging made easy.
+- [Poetry](https://python-poetry.org/) - Python dependency management and packaging made easy.
 - [Pokédex API](https://pokedevs.bastionbot.org/) - A updated & full-featured Pokédex API, based on the Pokémon series, to feed all your Pokémon needs.
 - [PRoot Development Blog](https://proot-me.github.io/blog) - A blog for tracking the development of PRoot/CARE.
-- [pydantic](https://github.com/samuelcolvin/pydantic) - Data parsing and validation using Python type hints.
+- [pydantic](https://pydantic-docs.helpmanual.io/) - Data parsing and validation using Python type hints.
 - [PyOpenD6](https://hexgear.gitlab.io/pyopendsix) - Restful Python API based on OpenD6.
 - [pyspider](https://github.com/binux/pyspider) - A Powerful Spider(Web Crawler) System in Python
 - [pytkdocs](https://pawamoy.github.io/pytkdocs) - Load Python objects documentation.
