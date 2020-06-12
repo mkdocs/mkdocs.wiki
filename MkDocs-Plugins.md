@@ -772,7 +772,7 @@ Turns docs website into [Helm](https://helm.sh/) repository
 
 ### [blog](https://github.com/andyoakley/mkdocs-blog)
 
-Allows mkdocs to be used as a simple blog. Assumes paths are of the format `///title/`. Uses file modification time to provide chronological ordering within months.
+Allows mkdocs to be used as a simple blog. Assumes blog content is laid out in a standardized format with numeric years and months as follows: `docs/<year>/<month>/page.md`. Within a month, file modification time is used to provide chronological ordering. Enables jinja2 templating. Generates a simple RSS feed for recent content.
 
 - author: Andy Oakley [andyoakley](https://github.com/andyoakley)
 - links: [Github](https://github.com/andyoakley/mkdocs-blog) \| [Docs](https://github.com/andyoakley/mkdocs-blog/blob/master/README.md)
