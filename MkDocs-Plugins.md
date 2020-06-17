@@ -748,6 +748,14 @@ The plugin will export all markdown pages in your MkDocs repository as PDF files
 - links: [Pypi](https://pypi.org/project/mkdocs-mk2pdf-plugin/) \| [Github](https://github.com/HaoLiuHust/mkdocs-mk2pdf-plugin) \| [Docs](https://github.com/HaoLiuHust/mkdocs-mk2pdf-plugin/blob/master/README.md)
 - installation: `pip install mkdocs-mk2pdf-plugin`
 
+### [pdf-with-js](https://github.com/smaxtec/mkdocs-pdf-with-js-plugin)
+
+Lets you export your documentation as PDF with rendered JavaScript content. This is very useful if you want to have your mermaid diagrams in your pdf documents as well. A download link will be added to the top of your documentation.
+
+- author: Stefan Brandstaetter [smaXtecStefan](https://github.com/smaXtecStefan)
+- links: [PyPI](https://pypi.org/project/mkdocs-pdf-with-js-plugin/) | [Github](https://github.com/smaxtec/mkdocs-pdf-with-js-plugin) | [Docs](https://github.com/smaxtec/mkdocs-pdf-with-js-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-pdf-with-js-plugin`
+
 ### [cordova](https://gitlab.com/lramage/mkdocs-cordova-plugin)
 
 Deploys documentation to any mobile device via [Apache Cordova](https://cordova.apache.org/).
