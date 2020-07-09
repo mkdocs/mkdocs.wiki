@@ -794,6 +794,16 @@ This plugin for MkDocs allows you to keep a really simple blog section inside yo
 - links: [Github](https://github.com/fmaida/mkdocs-blog-plugin) \| [Docs](https://github.com/fmaida/mkdocs-blog-plugin/blob/master/README.rst)
 - installation: `pip install git+https://github.com/fmaida/mkdocs-blog-plugin`
 
+### [RSS feeds](https://pypi.org/project/mkdocs-rss-plugin/)
+
+Generates RSS 2.0 feeds (latest created and updated pages) using Git log.
+
+- author: [Guts](https://github.com/guts)
+- links: [Pypi](https://pypi.org/project/mkdocs-rss-plugin/) | [Github](https://github.com/Guts/mkdocs-rss-plugin/) | [Documentation](https://guts.github.io/mkdocs-rss-plugin/)
+- installation: `pip install mkdocs-rss-plugin`
+
+----
+
 ## Web services
 
 ### [swagger](https://github.com/allevo/mkdocs-swagger-plugin)
