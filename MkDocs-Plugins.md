@@ -10,6 +10,8 @@ This page contains a list of some 3rd-party MkDocs plugins, organized in the fol
 
 ### [monorepo](https://github.com/spotify/mkdocs-monorepo-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-monorepo-plugin">
+
 Build multiple documentation in a single Mkdocs. Designed for large codebases.
 
 This plugin enables you to build multiple sets of documentation in a single Mkdocs. It is designed to address writing documentation in Spotify’s largest and most business-critical codebases (typically monoliths or monorepos).
@@ -38,13 +40,17 @@ Lets you integrate standalone MkDocs git submodules into a main repo.
 
 ### [multiple](https://github.com/experimaestro/mkdocs-multiple)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-multiple">
+
 Allows to merge mkdocs documentations dynamically
 
 - author: [experimaestro](https://github.com/experimaestro)
 - links: [GitHub](https://github.com/experimaestro/mkdocs-multiple) \| [Docs](https://github.com/experimaestro/mkdocs-multiple/blob/master/README.md)
-- installation: `pip install git+https://github.com/experimaestro/mkdocs-multiple`
+- installation: `pip install mkdocs-multiple`
 
 ### [simple](https://github.com/athackst/mkdocs-simple-plugin) (mkdocs-simple-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-simple-plugin">
 
 Lets you build a doc site from markdown files interspersed within your code.  With this plugin, documentation files no longer need to be relegated to a dedicated `docs` folder.  They can live alongside your code.
 
@@ -62,6 +68,8 @@ Lets you build a doc site from markdown files interspersed within your code.  Wi
 
 ### [mkdocs-versioning](https://github.com/zayd62/mkdocs-versioning)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-versioning">
+
 Lets you build different versions of documentation. For example, a newer versions of some software may work differently from an older version and it is important that users of an older version of the software reads the appropriate version of the documentation in order to ensure that the user has the correct information and uses the software appropriately.
 
 - author: Zayd Patel [zayd62](https://github.com/zayd62)
@@ -70,6 +78,8 @@ Lets you build different versions of documentation. For example, a newer version
 
 ### [mkdocs-new-features-notifier](https://pypi.org/project/mkdocs-new-features-notifier/)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-new-features-notifier">
+
 Lets you notify users of new features in your product. It does this by identifying new documentation files, and having these listed under a blinking navigation entry.
 
 - author: Kevin Obuya [Obuya](https://github.com/obuya)
@@ -77,6 +87,8 @@ Lets you notify users of new features in your product. It does this by identifyi
 - installation: `pip install mkdocs-new-features-notifier`
 
 ### [progress](https://github.com/rdilweb/mkdocs-plugin-progress)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-plugin-progress">
 
 Outputs real-time updates from the build to the console.
 
@@ -88,6 +100,8 @@ Outputs real-time updates from the build to the console.
 
 ### [multilang](https://pypi.org/project/mkdocs-multilang/)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-multilang">
+
 Serving locale-dependent pages. _No documentation at this point_.
 
 - author: Avente LLC
@@ -96,23 +110,29 @@ Serving locale-dependent pages. _No documentation at this point_.
 
 ### [image-localization](https://pypi.org/project/mkdocs-image-localization/)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-image-localization">
+
 Serving locale-dependent images. _No documentation at this point_.
 
 - author: Avente LLC
 - links: [PyPI](https://pypi.org/project/mkdocs-image-localization/)
-- installation: `pip install mkdocs-image-localization/`
+- installation: `pip install mkdocs-image-localization`
 
 ## Navigation & page building
 
 ### [exclude](https://github.com/apenwarr/mkdocs-exclude)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-exclude">
+
 Lets you exclude arbitrary file paths and patterns from the input. Normally, mkdocs will include every file in the docs directory in the output, which is not always what you want.
 
 - author: [apenwarr](https://github.com/apenwarr)
 - links: [GitHub](https://github.com/apenwarr/mkdocs-exclude) \| [Docs](https://github.com/apenwarr/mkdocs-exclude/blob/master/README.md)
-- installation: `pip install git+https://github.com/apenwarr/mkdocs-exclude`
+- installation: `pip install mkdocs-exclude`
 
 ### [select-files](https://github.com/supcik/mkdocs-select-files)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-select-files">
 
 Filters out files (pages) using a parametrized regular expression.
 
@@ -122,14 +142,19 @@ Filters out files (pages) using a parametrized regular expression.
 
 ### [awesome-pages](https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-awesome-pages-plugin">
+
 Simplifies configuring page titles and their order. Allows you to customize how your pages show up the navigation of your MkDocs without having to configure the full structure in your `mkdocs.yml`. It gives you detailed control using a small configuration file directly placed in the relevant directory of your documentation.
 
 > **Note:** This plugin works best without a `nav` or `pages` entry in your `mkdocs.yml`. Having a `nav` entry is supported, but you might not get the results you expect, especially if your `nav` structure doesn’t match the file structure.
 
 - author: Lukas Geiter [lukasgeiter](https://github.com/lukasgeiter)
 - links: [PyPI](https://pypi.org/project/mkdocs-awesome-pages-plugin/) \| [Github](https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin) \| [Docs](https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-awesome-pages-plugin`
 
 ### [mkdocs-nav-enhancements](https://pypi.org/project/mkdocs-nav-enhancements/)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-nav-enhancements">
 
 Enhances the nav. Supports more types of Markdown titles, including level 1–6 atx-style headers and Setext-style headers. Collapses folders with only one file in, to help keep the nav clean.
 
@@ -147,11 +172,13 @@ Ensures that all entries in the site navigation are shown with their best title.
 
 ### [encryptcontent](https://github.com/CoinK0in/mkdocs-encryptcontent-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-encryptcontent-plugin">
+
 Allows you to have password protected articles and pages in MkDocs. The content is encrypted with AES-256 in Python using PyCrypto, and decrypted in the browser with Crypto-JS. It has been tested in Python 2.7 and Python 3.5.
 
 - author: [CoinK0in](https://github.com/CoinK0in)
 - links: [GitHub](https://github.com/CoinK0in/mkdocs-encryptcontent-plugin) \| [Docs](https://github.com/CoinK0in/mkdocs-encryptcontent-plugin/blob/master/README.md)
-- installation: `pip install git+https://github.com/CoinK0in/mkdocs-encryptcontent-plugin`
+- installation: `pip install mkdocs-encryptcontent-plugin`
 
 ### [awesome-list](https://github.com/carlosperate/mkdocs-awesome-list-plugin)
 
@@ -163,6 +190,8 @@ Injects social media cards for each entry in an awesome-list.
 
 ### [toc-sidebar](https://pypi.org/project/mkdocs-toc-sidebar-plugin/)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-toc-sidebar-plugin">
+
 Allows users to add additional content to the ToC sidebar using the Material theme.
 
 - author: Zach Hannum [midnightprioriem](https://github.com/midnightprioriem)
@@ -170,6 +199,8 @@ Allows users to add additional content to the ToC sidebar using the Material the
 - installation: `pip install mkdocs-toc-sidebar-plugin`
 
 ### [mkdocs-simple-hooks](https://pypi.org/project/mkdocs-simple-hooks/)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-simple-hooks">
 
 Define your own hooks for mkdocs, without having to create a new package.
 
@@ -192,6 +223,8 @@ Fork of the built-in search plugin that excludes code blocks and tables, which b
 - installation: `pip install git+https://github.com/andyoakley/mkdocs-fastsearch`
 
 ### [localsearch](https://github.com/wilhelmer/mkdocs-localsearch)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-localsearch">
 
 A MkDocs plugin to replace the native “search” plugin with a search plugin that also works locally (file:// protocol). This plugin currently only works with the Material for MkDocs theme.
 
@@ -238,19 +271,23 @@ Automatically links heading references in the form `[My heading]`, similar to Pa
 
 ### [autolinks](https://github.com/midnightprioriem/mkdocs-autolinks-plugin/)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-autolinks-plugin">
+
 Simplifies relative linking between documents. Allows you to link to pages and images within your MkDocs site without providing the entire relative path to the file in your document structure.
 
 - author: Zach Hannum [midnightprioriem](https://github.com/midnightprioriem)
 - links: [Github](https://github.com/midnightprioriem/mkdocs-autolinks-plugin) | [Docs](https://github.com/midnightprioriem/mkdocs-autolinks-plugin/blob/master/README.md)
-- installation: `pip install git+https://github.com/midnightprioriem/mkdocs-autolinks-plugin`
+- installation: `pip install mkdocs-autolinks-plugin`
 
 ### [abs-to-rel](https://github.com/sander76/mkdocs-abs-rel-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-abs-rel-plugin">
 
 Mkdocs absolute to relative link converter. Mkdocs officially only supports relative links. While this makes sense there are situation where it is useful to make use of absolute links. For example when creating a document with absolute links to an image folder. If that file is to be moved later on, links are kept intact.
 
 - author: Sander [sander76](https://github.com/sander76)
 - links: [Github](https://github.com/sander76/mkdocs-abs-rel-plugin) \| [Docs](https://github.com/sander76/mkdocs-abs-rel-plugin/blob/master/readme.md)
-- installation: `pip install git+https://github.com/sander76/mkdocs-abs-rel-plugin`
+- installation: `pip install mkdocs-abs-rel-plugin`
 
 ### [emailprotect](https://github.com/rkoe/mkdocs-emailprotect)
 
@@ -270,6 +307,8 @@ Extends the Markdown syntax by providing an alternative `:` header prefix, and p
 
 ### [redirects](https://pypi.org/project/mkdocs-redirects/)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-redirects">
+
 Makes it easy to create dynamic page redirects, so you can move docs around and prevent broken links. Instead of using the meta “redirect:” support (which requires you to have extraneous Markdown files cluttering up your docs folder), this plugin dynamically generates the meta redirect HTML pages in the site_dir based on configuration in mkdocs.yml mapping old paths to new page locations.
 
 - author: [datarobot](https://github.com/datarobot)
@@ -278,6 +317,8 @@ Makes it easy to create dynamic page redirects, so you can move docs around and 
 
 ### [htmlproofer](https://github.com/manuzhang/mkdocs-htmlproofer-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-htmlproofer-plugin">
+
 Validates URLs in rendered HTML files.
 
 - author: Manu Zhang [manuzhang](https://github.com/manuzhang)
@@ -285,6 +326,8 @@ Validates URLs in rendered HTML files.
 - installation: `pip install mkdocs-htmlproofer-plugin`
 
 ### [tooltipster-links](https://pypi.org/project/mkdocs-tooltipster-links-plugin/)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-tooltipster-links-plugin">
 
 Adds tooltips to preview the content of page links using tooltipster.
 
@@ -312,13 +355,17 @@ Adds persistent, preferred and/or alternate stylesheet links to custom MkDocs th
 
 ### [mkdocs-add-teaser](https://github.com/wilhelmer/mkdocs-add-teaser)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-add-teaser">
+
 Adds a custom CSS class to the first paragraph after the first heading 1 in all pages of your project. This is useful if the first paragraph of your pages always contains information that should stand out from the rest of the text, e.g., that should be printed in bold.
 
 - author: Lars Wilhelmer [wilhelmer](https://github.com/wilhelmer)
 - links: [Github](https://github.com/wilhelmer/mkdocs-add-teaser)
-- installation: `pip install git+https://github.com/wilhelmer/mkdocs-add-teaser`
+- installation: `pip install mkdocs-add-teaser`
 
 ### [mkdocs_safe_text](https://github.com/raimon49/mkdocs-safe-text-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-safe-text-plugin">
 
 Filter HTML tags from Markdown sources. Only allows raw HTML tags specified in the plugin’s whitelist.
 
@@ -328,6 +375,8 @@ Filter HTML tags from Markdown sources. Only allows raw HTML tags specified in t
 
 ### [minify](https://github.com/byrnereese/mkdocs-minify-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-minify-plugin">
+
 Minifies the HTML of the page just prior to being written to disk.
 
 - author: Byrne Reese [byrnereese](https://github.com/byrnereese)
@@ -336,13 +385,17 @@ Minifies the HTML of the page just prior to being written to disk.
 
 ### [bootstrap-tables](https://github.com/byrnereese/mkdocs-bootstrap-tables-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-bootstrap-tables-plugin">
+
 Adds Bootstrap classes to plain/naked tables generated by Markdown. This improves styling of tables if you are using the Bootstrap CSS framework. It should have no effect for all other tables.
 
 - author: Byrne Reese [byrnereese](https://github.com/byrnereese)
 - links: [Github](https://github.com/byrnereese/mkdocs-bootstrap-tables-plugin) \| [Docs](https://github.com/byrnereese/mkdocs-bootstrap-tables-plugin/blob/master/README.md)
-- installation: `pip install git+https://github.com/byrnereese/mkdocs-bootstrap-tables-plugin`
+- installation: `pip install mkdocs-bootstrap-tables-plugin`
 
 ### [add-number](https://github.com/ignorantshr/mkdocs-add-number-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-add-number-plugin">
 
 Automatically numbers the title (h1~h6) of each page you have. This only affects your HTML rendering results and does not affect the Markdown files.
 
@@ -351,6 +404,8 @@ Automatically numbers the title (h1~h6) of each page you have. This only affects
 - installation: `pip install git+https://github.com/ignorantshr/mkdocs-add-number-plugin`
 
 ### [enumerate-headings](https://github.com/timvink/mkdocs-enumerate-headings-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-enumerate-headings-plugin">
 
 MkDocs Plugin to enumerate the headings (h1-h6) across site pages
 
@@ -362,6 +417,8 @@ MkDocs Plugin to enumerate the headings (h1-h6) across site pages
 
 ### [pheasant](https://pypi.org/project/pheasant/)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/pheasant">
+
 Auto Python code execution and insertion to the original Markdown source. Any Python codes in a fenced code block of original Markdown source are executed. This process is performed by a Jupyter client. In addition to this code execution, Pheasant can automatically number headers, figures, tables, etc. See the Pheasant official site at [Pheasant Home](https://pheasant.daizutabi.net/)
 
 - author: [daizutabi](https://github.com/daizutabi)
@@ -369,6 +426,8 @@ Auto Python code execution and insertion to the original Markdown source. Any Py
 - installation: `pip install pheasant`
 
 ### [macros](https://github.com/fralau/mkdocs_macros_plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-macros-plugin">
 
 A **mini-framework** ("Swiss Army knife" of plugins): brings the power of [jinja2](http://jinja.pocoo.org/docs/2.10/) to the markdown pages of a MkDocs website. 
 
@@ -394,6 +453,8 @@ This plugin is now in production, also on fairly large projects. Expands on the 
 - installation: `pip install mkdocs-macros-plugin`
 
 ### [markdownextradata](https://github.com/rosscdh/mkdocs-markdownextradata-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-markdownextradata-plugin">
 
 Injects `mkdocs.yml->extra: *` variables into your markdown documents. Very powerful for things like `{{ client.name }}` or `<a href="{{ client.website }}"><img alt="{{ client.logo.alt }}" src="{{ client.logo.src }}" /></a>` in your markdown and not in the theme template.html files.
 
@@ -447,6 +508,8 @@ This mkdocs plugin uses `nbconvert` to convert Jupyter notebooks into Markdown a
 
 ### [mknotebooks](https://pypi.org/project/mknotebooks/)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mknotebooks">
+
 Includes Jupyter notebooks in your project documentation.
 
 - author: Jonathan Gray [greenape](https://github.com/greenape)
@@ -455,6 +518,8 @@ Includes Jupyter notebooks in your project documentation.
 
 ### [codeyaml](https://github.com/textileio/mkdocs-codeyaml-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-codeyaml-plugin">
+
 Injects the mkdocs.yml extra variables PLUS extra YML files into the markdown template.
 
 - author: textile.io [textileio](https://github.com/textileio)
@@ -462,6 +527,8 @@ Injects the mkdocs.yml extra variables PLUS extra YML files into the markdown te
 - installation: `pip install git+https://github.com/textileio/mkdocs-codeyaml-plugin`
 
 ### [markdown-filter](https://github.com/byrnereese/mkdocs-markdown-filter)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-markdown-filter">
 
 Adds a markdown filter to the Jinja templating engine in mkdocs.
 
@@ -486,6 +553,8 @@ Renders [mathy](https://mathy.ai/)-specific elements in a mkdocs page by templat
 
 ### [user-defined-values](https://pypi.org/project/mkdocs-user-defined-values/)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-user-defined-values">
+
 Allows pages to have user-defined input values.
 
 - author: Rahul Trikha [rahult](https://github.com/rahult)
@@ -495,6 +564,8 @@ Allows pages to have user-defined input values.
 ## Reusing content, snippets & includes
 
 ### [codeinclude](https://github.com/rnorth/mkdocs-codeinclude-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-codeinclude-plugin">
 
 Allows some advanced 'includes’ functionality to be used for embedded code blocks. This is effectively an extended Markdown format, but is intended to degrade gracefully when rendered with a different renderer.
 
@@ -511,6 +582,8 @@ The `markdown-include` plugin provides a way to “embed” the contents of one 
 - installation: `pip install git+https://github.com/SivagiriVisakan/mkdocs-replace-plugin`
 
 ### [snippet](https://github.com/mprivat/mkdocs-snippet-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-snippet-plugin">
 
 Injects snippets from a file in a git repository.
 
@@ -530,6 +603,8 @@ Update or override configuration entries based on the current Git branch. Compat
 
 ### [git-revision-date-localized](https://github.com/timvink/mkdocs-git-revision-date-localized-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-git-revision-date-localized-plugin">
+
 Uses git to fetch the last revision date per markdown file and display it in a localized way (f.e. “9 December 2019” or '5 days ago’)
 
 - author: Tim Vink [timvink](https://github.com/timvink)
@@ -537,6 +612,8 @@ Uses git to fetch the last revision date per markdown file and display it in a l
 - installation: `pip install mkdocs-git-revision-date-localized-plugin`
 
 ### [git-revision-date](https://github.com/zhaoterryy/mkdocs-git-revision-date-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-git-revision-date-plugin">
 
 Uses git to fetch the last revision date per markdown file.
 
@@ -546,6 +623,8 @@ Uses git to fetch the last revision date per markdown file.
 
 ### [git-authors](https://github.com/timvink/mkdocs-git-authors-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-git-authors-plugin">
+
 Displays the git authors of a file, for example: 'written by: [Jane Doe](mailto:#), [John Doe](mailto:#)'
 
 - author: Tim Vink [timvink](https://github.com/timvink)
@@ -553,6 +632,8 @@ Displays the git authors of a file, for example: 'written by: [Jane Doe](mailto:
 - installation: `pip install mkdocs-git-authors-plugin`
 
 ### [git-committers](https://pypi.org/project/mkdocs-git-committers-plugin-2/) (ojacques)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-git-committers-plugin-2">
 
 Displays a list of committers associated with a file, as well as the last time the file was edited. This is a plugin which is a fork from the original mkdocs-git-committers-plugin by @byrnereese.
 
@@ -562,6 +643,8 @@ Displays a list of committers associated with a file, as well as the last time t
 
 ### [git-committers](https://github.com/byrnereese/mkdocs-git-committers-plugin) (byrnereese)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-git-committers-plugin">
+
 Displays a list of committers associated with a file, as well as the last time the file was edited.
 
 - author: Byrne Reese [byrnereese](https://github.com/byrnereese)
@@ -570,6 +653,8 @@ Displays a list of committers associated with a file, as well as the last time t
 
 ### [git-latest-tag](https://github.com/agarthetiger/mkdocs_latest_release_plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-latest-release-plugin">
+
 Displays the latest version based on git tags. Replaces `{{ git_latest_version }}` and `{{ git_revision_date }}` with Git-based latest version and revision date info.
 
 - author: Andrew Garner [agarthetiger](https://github.com/agarthetiger)
@@ -577,6 +662,8 @@ Displays the latest version based on git tags. Replaces `{{ git_latest_version }
 - installation: `pip install mkdocs-latest-release-plugin`
 
 ### [macros](https://github.com/fralau/mkdocs_macros_plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs_macros_plugin">
 
 A "Swiss Army knife" of plugins, which brings the power of
 [jinja2](http://jinja.pocoo.org/docs/2.10/) to the markdown pages of a MkDocs website.
@@ -613,6 +700,8 @@ Automatically generates API docs from your Python 3 project.
 
 ### [mkdocstrings](https://github.com/pawamoy/mkdocstrings)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocstrings">
+
 Automatic documentation from sources, for MkDocs.
 
 - Features
@@ -627,6 +716,8 @@ Automatic documentation from sources, for MkDocs.
 
 ### [MkAutoDoc](https://github.com/tomchristie/mkautodoc)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkautodoc">
+
 A Markdown extension which adds autodoc style support, for use with MkDocs.
 
 - author: Tom Christie [tomchristie](https://github.com/tomchristie)
@@ -634,6 +725,8 @@ A Markdown extension which adds autodoc style support, for use with MkDocs.
 - installation: `pip install mkautodoc`
 
 ### [doxygen](https://github.com/pieterdavid/mkdocs-doxygen-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-doxygen-plugin">
 
 Allows to generate Doxygen documentation as part of the build process.
 Doxygen is run (post-build) for each entry in the `packages` configuration entry
@@ -654,6 +747,8 @@ An low-effort attempt to create autodocumentation of class and function definiti
 
 ### [inari](https://github.com/tkamenoko/inari)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/inari">
+
 Write docstrings in Markdown.
 
 - author: T.Kameyama [tkamenoko](https://github.com/tkamenoko/)
@@ -661,6 +756,8 @@ Write docstrings in Markdown.
 - installation: `pip install inari`
 
 ### [pydoc](https://pypi.org/project/mkdocs-pydoc/)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-pydoc">
 
 Python documentation for MkDocs
 
@@ -670,6 +767,8 @@ Python documentation for MkDocs
 
 ### [mktheapidocs](https://pypi.org/project/mktheapidocs/)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mktheapidocs">
+
 Generate markdown API documentation from Numpydoc docstrings.
 
 - author: Jonathan Gray [greenape](https://github.com/greenape)
@@ -677,6 +776,8 @@ Generate markdown API documentation from Numpydoc docstrings.
 - installation: `pip install mktheapidocs`
 
 ### [MkApi](https://github.com/daizutabi/mkapi/)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkapi">
 
 Generate API documentation from Markdown docstrings. MkApi supports two styles of docstrings: [Google](http://google.github.io/styleguide/pyguide.html#38-comments-and-docstrings) and [NumPy](https://numpydoc.readthedocs.io/en/latest/format.html#docstring-standard). 
 
@@ -688,8 +789,6 @@ Generate API documentation from Markdown docstrings. MkApi supports two styles o
   * **Attribute inspection**: If you write attributes with description as comment in `__init__()`, Attributes section is automatically created.
   * **Docstring inheritance**: Docstring of a subclass can inherit parameters and attributes description from its superclasses.
   * **Page mode**: Comprehensive API documentation for your project, in which objects are linked to each other by type annotation.
-
-
 
 - author: Daizu [daizutabi](https://github.com/daizutabi)
 - links: [PyPI](https://pypi.org/project/mkapi/) \| [Github](https://github.com/daizutabi/mkapi/) \| [Docs](https://mkapi.daizutabi.net/)
@@ -715,6 +814,8 @@ Read a page’s metadata to search for a field called `edit_url` and forces to u
 
 ### [vim-md-tags](https://pypi.org/project/mkdocs-vim-md-tags-plugin/)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-vim-md-tags-plugin">
+
 Creates a vim tag file of all markdown files for autocompleting and navigating through markdown pages in `vim`.
 
 - author: Zach Hannum [midnightprioriem](https://github.com/midnightprioriem)
@@ -726,6 +827,8 @@ Creates a vim tag file of all markdown files for autocompleting and navigating t
 
 ### [mkpdfs](https://github.com/comwes/mkpdfs-mkdocs-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkpdfs">
+
 Generate nice documentation PDFs. What makes this plugin different to other MkDocs pdf generator plugins, is that it’s not dependent to a given plugin and may work with absolutely any MkDocs theme. depends on WeasyPrint which depends on cairo, Pango and GDK-PixBuf. They need to be installed separately.
 
 - author: Gerry Ntabuhashe [comwes](https://github.com/comwes)
@@ -733,6 +836,8 @@ Generate nice documentation PDFs. What makes this plugin different to other MkDo
 - installation: `pip install mkpdfs-mkdocs`
 
 ### [pdf-export](https://github.com/zhaoterryy/mkdocs-pdf-export-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-pdf-export-plugin">
 
 Exports content pages as PDF files. The pdf-export plugin will export all markdown pages in your MkDocs repository as PDF files using [WeasyPrint](http://weasyprint.org/). The exported documents support many advanced features missing in most other PDF exports, such as a PDF Index and support for [CSS paged media module](https://drafts.csswg.org/css-page-3/).
 
@@ -742,6 +847,8 @@ Exports content pages as PDF files. The pdf-export plugin will export all markdo
 
 ### [mk2pdf-export](https://github.com/HaoLiuHust/mkdocs-mk2pdf-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-mk2pdf-plugin">
+
 The plugin will export all markdown pages in your MkDocs repository as PDF files using pandoc. The exported documents support many advanced features missing in most other PDF exports, such as PDF navigation, PDF pagenum.
 
 - author: Liu, Hao [HaoLiuHust](https://github.com/HaoLiuHust)
@@ -750,6 +857,8 @@ The plugin will export all markdown pages in your MkDocs repository as PDF files
 
 ### [pdf-with-js](https://github.com/smaxtec/mkdocs-pdf-with-js-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-pdf-with-js-plugin">
+
 Lets you export your documentation as PDF with rendered JavaScript content. This is very useful if you want to have your mermaid diagrams in your pdf documents as well. A download link will be added to the top of your documentation.
 
 - author: Stefan Brandstaetter [smaXtecStefan](https://github.com/smaXtecStefan)
@@ -757,6 +866,8 @@ Lets you export your documentation as PDF with rendered JavaScript content. This
 - installation: `pip install mkdocs-pdf-with-js-plugin`
 
 ### [cordova](https://gitlab.com/lramage/mkdocs-cordova-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-cordova-plugin">
 
 Deploys documentation to any mobile device via [Apache Cordova](https://cordova.apache.org/).
 
@@ -769,6 +880,8 @@ This plugin is under development, but it is tested and it should probably work f
 - installation: `pip install git+https://gitlab.com/lramage/mkdocs-cordova-plugin`
 
 ### [helm-repo](https://pypi.org/project/mkdocs-helm/)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-helm">
 
 Turns docs website into [Helm](https://helm.sh/) repository
 
@@ -796,6 +909,8 @@ This plugin for MkDocs allows you to keep a really simple blog section inside yo
 
 ### [RSS feeds](https://pypi.org/project/mkdocs-rss-plugin/)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-rss-plugin">
+
 Generates RSS 2.0 feeds (latest created and updated pages) using Git log.
 
 - author: [Guts](https://github.com/guts)
@@ -807,6 +922,8 @@ Generates RSS 2.0 feeds (latest created and updated pages) using Git log.
 ## Web services
 
 ### [swagger](https://github.com/allevo/mkdocs-swagger-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-swagger-plugin">
 
 Lets you create a form to invoke APIs from [swagger](https://swagger.io/) definition easily.
 
@@ -824,6 +941,8 @@ Generates overviews from YAML descriptions, intended for micro-services and thei
 
 ### [ko-fi-button](https://pypi.org/project/mkdocs-ko-fi-button-plugin/)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-ko-fi-button-plugin">
+
 Let's you add a Ko-fi button with configurable text and color.
 
 - author: Tony Bergh [berghton](https://gitlab.com/berghton/)
@@ -834,15 +953,19 @@ Let's you add a Ko-fi button with configurable text and color.
 
 ### [bibtex](https://github.com/materialsproject/mkdocs-bibtex)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-bibtex">
+
 Citation management using bibtex.
 
 - author: Materials Project [materialsproject](https://github.com/materialsproject)
 - links: [Github](https://github.com/materialsproject/mkdocs-bibtex) \| [Docs](https://github.com/materialsproject/mkdocs-bibtex/blob/master/README.md)
-- installation: `pip install git+https://github.com/materialsproject/mkdocs-bibtex`
+- installation: `pip install mkdocs-bibtex`
 
 ## Images, Tables, Charts & Graphs
 
 ### [img2fig](https://github.com/stuebersystems/mkdocs-img2fig-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-img2fig-plugin">
 
 Converts markdown encoded images like
 
@@ -865,6 +988,8 @@ into
 
 ### [table-reader](https://github.com/timvink/mkdocs-table-reader-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-table-reader-plugin">
+
 Adds a `{{ read_csv('table.csv') }}` markdown tag to directly insert CSV files in a page.
 
 - author: Tim Vink [timvink](https://github.com/timvink)
@@ -872,6 +997,8 @@ Adds a `{{ read_csv('table.csv') }}` markdown tag to directly insert CSV files i
 - installation: `pip install mkdocs-table-reader-plugin`
 
 ### [drawio-exporter](https://github.com/LukeCarrier/mkdocs-drawio-exporter)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-drawio-exporter">
 
 Exports your Draw.io diagrams at build time for easier embedding into your documentation. Just embed them like any other image.
 
@@ -881,6 +1008,8 @@ Exports your Draw.io diagrams at build time for easier embedding into your docum
 
 ### [markdownmermaid](https://github.com/pugong/mkdocs-mermaid-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-mermaid-plugin">
+
 This is a mkdocs plugin that could enable the mermaid graph in the markdown file.
 
 - author: PuGong [pugong](https://github.com/pugong)
@@ -888,6 +1017,8 @@ This is a mkdocs plugin that could enable the mermaid graph in the markdown file
 - installation: `pip install mkdocs-mermaid-plugin`
 
 ### [mermaid2](https://github.com/fralau/mkdocs-mermaid2-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-mermaid2-plugin">
 
 An expanded mkdocs plugin (based on the excellent [markdownmermaid](https://github.com/pugong/mkdocs-mermaid-plugin)) for rendering mermaid graphs. It features improved documentation and it is now possible to define arguments that will be passed to the `mermaid.initialize(...)` sequence.
 
@@ -897,6 +1028,8 @@ An expanded mkdocs plugin (based on the excellent [markdownmermaid](https://gith
 
 ### [markdownwavedrom](https://github.com/kuri65536/mkdocs-wavedrom-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-wavedrom-plugin">
+
 Renders waveform charts in the wavedrom style.
 
 - author: Shimoda dragon [kuri65536](https://github.com/kuri65536)
@@ -904,6 +1037,8 @@ Renders waveform charts in the wavedrom style.
 - installation: `pip install mkdocs-wavedrom-plugin`
 
 ### [build_plantuml](https://pypi.org/project/mkdocs-build-plantuml-plugin/)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-build-plantuml-plugin">
 
 Helps building plantuml images.
 
@@ -931,6 +1066,8 @@ Replaces custom tags with web players that launch the WebMSX game emulator.
 
 ### [pico-8](https://github.com/fmaida/pico8-mkdocs-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/pico8-mkdocs-plugin">
+
 Looks in each MkDocs article for the presence of a tag like this `{{ pico-8: 12345 }}`. Then, it will replace it with a web player that will allow the reader of a page to enjoy pico-8 games through the page.
 
 - author: Francesco Maida [fmaida](https://github.com/fmaida)
@@ -938,6 +1075,8 @@ Looks in each MkDocs article for the presence of a tag like this `{{ pico-8: 123
 - installation: `pip install pico8-mkdocs-plugin`
 
 ### [file-selector](https://pypi.org/project/mkdocs-file-selector/)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-file-selector">
 
 _No description at this point._
 
@@ -997,6 +1136,8 @@ If you add info about a new plugin, you may use the following template. The plug
 
 ```markdown
 ### [name-of-plugin](source-to-obtain-plugin) (optional-variant)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/<NAME OF YOUR PACKAGE>">
 
 Does this or that. Concise description of what the plugin does,
 one paragraph or a few. No need to write “An MkDocs plugin that...”,
