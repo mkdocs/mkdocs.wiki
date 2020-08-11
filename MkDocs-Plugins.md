@@ -516,6 +516,16 @@ Includes Jupyter notebooks in your project documentation.
 - links: [Pypi](https://pypi.org/project/mknotebooks/) \| [Github](https://github.com/greenape/mknotebooks) \| [Docs](https://github.com/greenape/mknotebooks/blob/master/README.md)
 - installation: `pip install mknotebooks`
 
+### [mkdocs-jupyter](https://pypi.org/project/mkdocs-jupyter/)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-jupyter">
+
+Add Jupyter Notebooks directly to the mkdocs navigation.
+
+- author: Daniel Rodriguez [danielfrg](https://github.com/danielfrg)
+- links: [Pypi](https://pypi.org/project/mkdocs-jupyter/) \| [Github](https://github.com/danielfrg/mkdocs-jupyter) \| [Docs](https://github.com/danielfrg/mkdocs-jupyter)
+- installation: `pip install mkdocs-jupyter`
+
 ### [codeyaml](https://github.com/textileio/mkdocs-codeyaml-plugin)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-codeyaml-plugin">
