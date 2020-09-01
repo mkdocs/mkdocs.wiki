@@ -30,6 +30,22 @@ This plugin enables you to build multiple sets of documentation in a single Mkdo
 - links: [PyPI](https://pypi.org/project/mkdocs-monorepo-plugin/) \| [Github](https://github.com/spotify/mkdocs-monorepo-plugin) \| [Docs](https://spotify.github.io/mkdocs-monorepo-plugin/) \| [Demo](https://spotify.github.io/mkdocs-monorepo-plugin/monorepo-example/) \| [Blog Post](https://labs.spotify.com/2019/10/01/solving-documentation-for-monoliths-and-monorepos/)
 - installation: `pip install mkdocs-monorepo-plugin`
 
+### [multirepo](https://github.com/wilhelmer/mkdocs-multirepo)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-multirepo">
+
+A bit like [monorepo](https://github.com/mkdocs/mkdocs/wiki/MkDocs-Plugins#monorepo), but keeps MkDocs projects separate.
+
+This CLI tool allows you to build multiple MkDocs documentation projects and generate a landing page for them.
+
+Unlike monorepo, multirepo doesn't merge projects into one.
+
+Instead, multirepo adds the MkDocs projects as Git submodules, builds them individually, and generates an HTML landing page based on a template file.
+
+- author: [wilhelmer](https://github.com/wilhelmer)
+- links: [PyPI](https://pypi.org/project/mkdocs-multirepo/) \| [GitHub](https://github.com/wilhelmer/mkdocs-multirepo) \| [Docs](https://github.com/wilhelmer/mkdocs-multirepo/blob/master/README.md) \| [Demo](https://github.com/wilhelmer/mkdocs-multirepo/tree/master/mkdocs_multirepo/demo)
+- installation: `pip install mkdocs-multirepo`
+
 ### [subsite](https://github.com/inuits/mkdocs-subsite)
 
 Lets you integrate standalone MkDocs git submodules into a main repo.
