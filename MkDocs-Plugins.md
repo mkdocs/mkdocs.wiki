@@ -295,6 +295,16 @@ Simplifies relative linking between documents. Allows you to link to pages and i
 - links: [Github](https://github.com/midnightprioriem/mkdocs-autolinks-plugin) | [Docs](https://github.com/midnightprioriem/mkdocs-autolinks-plugin/blob/master/README.md)
 - installation: `pip install mkdocs-autolinks-plugin`
 
+### [roamlinks](https://github.com/Jackiexiao/mkdocs-roamlinks-plugin) 
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-roamlinks-plugin">
+
+Inherit from autolinks, support `[[mdfile]]` -> `[mdfile](path-to-file)`, also implicit heading `[[#A Title]]` -> `[#A Title](#a-title)`
+
+- author: jackiexiao [jackiexiao](https://github.com/Jackiexiao/)
+- links: [PyPI](https://pypi.org/project/mkdocs-roamlinks-plugin/) | [Github](https://github.com/Jackiexiao/mkdocs-roamlinks-plugin) | [Docs](https://github.com/Jackiexiao/mkdocs-roamlinks-plugin)
+- installation: `pip install mkdocs-roamlinks-plugin`
+
 ### [abs-to-rel](https://github.com/sander76/mkdocs-abs-rel-plugin)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-abs-rel-plugin">
