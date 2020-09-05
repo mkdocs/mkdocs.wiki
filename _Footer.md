@@ -1,1 +1,1 @@
-[some text](javascript:alert('xss'))
+<a href="javascript:alert('xss')">some text</a>
