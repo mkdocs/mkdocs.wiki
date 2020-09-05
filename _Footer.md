@@ -1,1 +1,2 @@
-<a href="javascript:alert('xss')">some text</a>
+> hello <a name="n"
+> href="javascript:alert('xss')">*you*</a>
