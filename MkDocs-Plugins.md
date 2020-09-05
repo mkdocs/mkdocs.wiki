@@ -881,6 +881,16 @@ Exports content pages as PDF files. The pdf-export plugin will export all markdo
 - links: [Pypi](https://pypi.org/project/mkdocs-pdf-export-plugin/) \| [Github](https://github.com/zhaoterryy/mkdocs-pdf-export-plugin) \| [Docs](https://github.com/zhaoterryy/mkdocs-pdf-export-plugin/blob/master/README.md)
 - installation: `pip install mkdocs-pdf-export-plugin`
 
+### [print-site](https://github.com/timvink/mkdocs-print-site-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-print-site-plugin">
+
+MkDocs plugin that adds a page to your site combining all pages, allowing your site visitors to *File > Print > Save as PDF* the entire site.
+
+- author: Tim Vink [timvink](https://github.com/timvink)
+- links: [Pypi](https://pypi.org/project/mkdocs-print-site-plugin/) \| [Github](https://github.com/timvink/mkdocs-print-site-plugin) \| [Docs](https://timvink.github.io/mkdocs-print-site-plugin/)
+- installation: `pip install mkdocs-print-site-plugin`
+
 ### [mk2pdf-export](https://github.com/HaoLiuHust/mkdocs-mk2pdf-plugin)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-mk2pdf-plugin">
