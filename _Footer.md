@@ -1,1 +1,2 @@
-- Why this content is writable ???
+- Q: Why this content is writable ???
+- A: It's a wiki.
