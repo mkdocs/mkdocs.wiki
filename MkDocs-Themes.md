@@ -1,12 +1,5 @@
 This page contains a list of some external MkDocs themes.  All these and more can be installed via pip. You can find additional themes on [Wheelodex](https://www.wheelodex.org/entry-points/mkdocs.themes/)
 
-## [Alabaster][alabaster-link]
-
-[![MkDocs Alabaster][alabaster-image]][alabaster-link]
-
-[alabaster-image]: https://raw.githubusercontent.com/wiki/mkdocs/mkdocs/screenshots/mkdocs-alabaster.png
-[alabaster-link]: https://github.com/iamale/mkdocs-alabaster
-
 ## [Cinder][cinder-link]
 [![MkDocs Cinder][cinder-image]][cinder-link]
 
