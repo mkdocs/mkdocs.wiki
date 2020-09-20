@@ -457,23 +457,6 @@ Auto Python code execution and insertion to the original Markdown source. Any Py
 
 A **mini-framework** ("Swiss Army knife" of plugins): brings the power of [jinja2](http://jinja.pocoo.org/docs/2.10/) to the markdown pages of a MkDocs website. 
 
-#### Use Cases
-
-If you need:
-
-- To create your own snippets or insert some additional elements in a page, without changing the markdown syntax. You can define your own macros, as in wiki engines.  
-- To insert any system information in the page. Whatever can be expressed in a Python function, can be turned into a macro. Comes with "batteries included", with a number of standard elements (OS type and version, git version of the website if any, etc.).
-
-#### Features
-
-- Use the jinja2 directives to produce a configurable website. Jinja2 variable declarations and constructs can be used within a page.
-- Define the configuration variables in `mkdocs.yml->extra` and use them in the markdown pages as e.g. `{{ name }}`, `{{ client.website }}`, `{{ price(item, quantity) }}`, or as variables for conditions, loops, etc.
-- Include external files (markdown, html) in your markdown page, with the `{% include ... % }` directive.
-- Write your own macros as python functions in a `main.py` file and a simple decorator (`@env.macro`). Macros can be used to define your own extensions to standard markdown, e.g. `{{ button('Download', 'your_url') }}`.
-- Easily write your own custom jinja2 filters
-
-This plugin is now in production, also on fairly large projects. Expands on the excellent idea of `markdownextradata` plugin by @github/rosscdh
-
 - author: Laurent Franceschetti [fralau](https://github.com/fralau)
 - links: [Pypi](https://pypi.org/project/mkdocs-macros-plugin/) \| [Github](https://github.com/fralau/mkdocs_macros_plugin) \| [Docs](https://mkdocs-macros-plugin.readthedocs.io/)
 - installation: `pip install mkdocs-macros-plugin`
@@ -706,19 +689,6 @@ A "Swiss Army knife" of plugins, which brings the power of
 
 If the site is under a git repository, this plugin also provides
 a wealth of git data in pages, through the `git` object.
-
-To have the info on the last commit
-(corresponding to git log -1 on the command line):
-
-    {{ git.raw }}
-
-To have, e.g. the short hash of the last commit, the date and the author:
-
-    {{ git.short_commit}} ({{ git.date}}) by {{ git.author}}
-
-To explore all properties available in the `git` object:
-
-    {{ context(git)| pretty }}
 
 - author: Laurent Franceschetti [fralau](https://github.com/fralau)
 - links: [Pypi](https://pypi.org/project/mkdocs-macros-plugin/) \| [Github](https://github.com/fralau/mkdocs_macros_plugin) \| [Docs](https://mkdocs-macros-plugin.readthedocs.io/)
