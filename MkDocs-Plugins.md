@@ -682,7 +682,7 @@ Displays the latest version based on git tags. Replaces `{{ git_latest_version }
 
 ### [macros](https://github.com/fralau/mkdocs_macros_plugin)
 
-<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs_macros_plugin">
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-macros-plugin">
 
 A "Swiss Army knife" of plugins, which brings the power of
 [jinja2](http://jinja.pocoo.org/docs/2.10/) to the markdown pages of a MkDocs website.
