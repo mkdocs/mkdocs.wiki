@@ -277,6 +277,26 @@ This plugin just make a json file that contains meta data “tags”. To display
 
 ## Links & references
 
+### [Autolink References](https://github.com/theskumar/autolink-references-mkdocs-plugin/)
+
+Looks for the presence of a reference to tickets from issues trackers like Jira, Linear, etc and automatically 
+convert them to links that point to respective platforms.
+
+- author: Saurabh Kumar [theskumar](https://github.com/theskumar)
+- links: [Github](https://github.com/theskumar/autolink-references-mkdocs-plugin/) | [PyPI](https://pypi.org/project/autolink-references-mkdocs-plugin/)
+- installation: `pip install autolink-references-mkdocs-plugin`
+
+```yaml
+plugins:
+   - autolink_references:
+        autolinks:
+            - reference_prefix: AF-
+              target_url: https://linear.com/AF-<num>
+            - reference_prefix: PROJ-
+              target_url: https://jiracloud.com/PROJ-<num>
+```
+
+
 ### [autoreflinks](https://github.com/pauloue/mkdocs-autoreflinks-plugin)
 
 Automatically links heading references in the form `[My heading]`, similar to Pandoc’s `implicit_header_references` [extension](https://pandoc.org/MANUAL.html#extension-implicit_header_references).
