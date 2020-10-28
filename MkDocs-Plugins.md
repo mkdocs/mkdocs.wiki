@@ -248,6 +248,17 @@ A MkDocs plugin to replace the native “search” plugin with a search plugin t
 - links: [PyPI](https://pypi.org/project/mkdocs-localsearch/) \| [GitHub](https://github.com/wilhelmer/mkdocs-localsearch) \| [Docs](https://github.com/wilhelmer/mkdocs-localsearch/blob/master/README.md)
 - installation `pip install mkdocs-localsearch`
 
+
+### [exclude-search](https://github.com/chrieke/mkdocs-exclude-search)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-exclude-search">
+
+Lets you exclude selected files or sections from the search index, results will not show up in the search.
+
+- author: [chrieke](https://github.com/apenwarr)
+- links: [GitHub](https://github.com/chrieke/mkdocs-exclude-search) \| [PyPI](https://pypi.org/project/mkdocs-exclude-search/)
+- installation: `pip install mkdocs-exclude-search`
+
 ### [tags](https://github.com/jldiaz/mkdocs-plugin-tags)
 
 Support for tags in the yaml-metadata in the header of markdown files. Extracts this metadata and creates a “Tags” page which lists all tags and all pages for each tag. The metadata has to be enclosed in `---` lines, and must include a `title:` property (otherwise the page will appear as “untitled” in the tags page).
