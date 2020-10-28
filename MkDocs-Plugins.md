@@ -255,7 +255,7 @@ A MkDocs plugin to replace the native “search” plugin with a search plugin t
 
 Lets you exclude selected files or sections from the search index, results will not show up in the search.
 
-- author: [chrieke](https://github.com/apenwarr)
+- author: [chrieke](https://github.com/chrieke)
 - links: [GitHub](https://github.com/chrieke/mkdocs-exclude-search) \| [PyPI](https://pypi.org/project/mkdocs-exclude-search/)
 - installation: `pip install mkdocs-exclude-search`
 
