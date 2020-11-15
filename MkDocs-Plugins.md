@@ -641,6 +641,16 @@ Injects snippets from a file in a git repository.
 - links: [Pypi](https://pypi.org/project/mkdocs-snippet-plugin/) \| [Github](https://github.com/mprivat/mkdocs-snippet-plugin) \| [Docs](https://github.com/mprivat/mkdocs-snippet-plugin/blob/master/README.md)
 - installation: `pip install mkdocs-snippet-plugin`
 
+### [git snippet](https://github.com/SamazoOo/mkdocs-gitsnippet-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-gitsnippet-plugin">
+
+Inject snippet or all markdown content from a given remote git repository
+
+- author: Samuel Comino [SamazoOo](https://github.com/SamazoOo)
+- links: [Pypi](https://pypi.org/project/mkdocs-gitsnippet-plugin/) \| [Github](https://github.com/SamazoOo/mkdocs-gitsnippet-plugin) \| [Docs](https://github.com/SamazoOo/mkdocs-gitsnippet-plugin/blob/master/README.md)
+- installation: `pip install mkdocs-gitsnippet-plugin`
+
 ## Git repos & info
 
 ### [branchcustomization](https://github.com/effigies/mkdocs-branchcustomization-plugin)
