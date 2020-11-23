@@ -57,8 +57,8 @@ No screenshot available
 ## [Bootstrap386][bootstrap386-link] ![](http://img.shields.io/pypi/dm/mkdocs-bootstrap386)
 [![MkDocs Bootstrap386][bootstrap386-image]][bootstrap386-link]
 
-[bootstrap386-image]: https://gitlab.com/lramage94/mkdocs-bootstrap386/raw/master/img/screenshot.png
-[bootstrap386-link]: https://gitlab.com/lramage94/mkdocs-bootstrap386
+[bootstrap386-image]: https://gitlab.com/lramage/mkdocs-bootstrap386/raw/master/img/screenshot.png
+[bootstrap386-link]: https://gitlab.com/lramage/mkdocs-bootstrap386
 
 ## [PSinder][psinder-link] ![](http://img.shields.io/pypi/dm/mkdocs-psinder)
 
