@@ -186,6 +186,40 @@ Ensures that all entries in the site navigation are shown with their best title.
 - links: [GitHub](https://github.com/andyoakley/mkdocs-navtitles) \| [Docs](https://github.com/andyoakley/mkdocs-navtitles/blob/master/README.md)
 - installation: `pip install git+https://github.com/andyoakley/mkdocs-navtitles`
 
+### [section-index](https://github.com/oprypin/mkdocs-section-index)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-section-index">
+
+Makes nav section headings clickable, leading to a section index page.
+
+<table><tr><th><code>nav:</code> (<i>mkdocs.yml</i>)</th><th>Nav before</th><th>Nav after</th></tr><tr><td>
+
+```yaml
+- Borgs:
+  - borgs/index.md
+  - Foo: borgs/foo.md
+  - Bar: borgs/bar.md
+```
+
+</td><td>
+
+* Borgs
+  * [Index](#)
+  * [Foo](#)
+  * [Bar](#)
+
+</td><td>
+
+* [Borgs](#)
+  * [Foo](#)
+  * [Bar](#)
+
+</td></tr></table>
+
+- author: Oleh Prypin [oprypin](https://github.com/oprypin)
+- links: [PyPI](https://pypi.org/project/mkdocs-section-index/) | [GitHub](https://github.com/oprypin/mkdocs-section-index) | [Docs](https://github.com/oprypin/mkdocs-section-index#readme) | [Demo](https://oprypin.github.io/crystal-book/syntax_and_semantics/literals/)
+- installation: `pip install mkdocs-section-index`
+
 ### [encryptcontent](https://github.com/CoinK0in/mkdocs-encryptcontent-plugin)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-encryptcontent-plugin">
