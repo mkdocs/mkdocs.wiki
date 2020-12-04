@@ -685,6 +685,16 @@ Inject snippet or all markdown content from a given remote git repository
 - links: [Pypi](https://pypi.org/project/mkdocs-gitsnippet-plugin/) \| [Github](https://github.com/SamazoOo/mkdocs-gitsnippet-plugin) \| [Docs](https://github.com/SamazoOo/mkdocs-gitsnippet-plugin/blob/master/README.md)
 - installation: `pip install mkdocs-gitsnippet-plugin`
 
+### [include-markdown](https://github.com/mondeja/mkdocs-include-markdown-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-include-markdown-plugin">
+
+Include Markdown content from files
+
+- author: Joe Rickerby [joerick](https://github.com/joerick)
+- links: [Pypi](https://pypi.org/project/mkdocs-include-markdown-plugin/) \| [Github](https://github.com/mondeja/mkdocs-include-markdown-plugin) \| [Docs](https://github.com/mondeja/mkdocs-include-markdown-plugin/blob/master/README.md#documentation)
+- installation: `pip install mkdocs-include-markdown-plugin`
+
 ## Git repos & info
 
 ### [branchcustomization](https://github.com/effigies/mkdocs-branchcustomization-plugin)
