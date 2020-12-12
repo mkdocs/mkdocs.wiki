@@ -1119,7 +1119,7 @@ This is a mkdocs plugin that could enable the mermaid graph in the markdown file
 
 ### [mermaid2](https://github.com/fralau/mkdocs-mermaid2-plugin)
 
-<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-mermaid2-plugin">
+![PyPI - Downloads](https://img.shields.io/pypi/dm/mkdocs-mermaid2-plugin)
 
 An expanded mkdocs plugin (based on the excellent [markdownmermaid](https://github.com/pugong/mkdocs-mermaid-plugin)) for rendering mermaid graphs. It features improved documentation and it is now possible to define arguments that will be passed to the `mermaid.initialize(...)` sequence.
 
