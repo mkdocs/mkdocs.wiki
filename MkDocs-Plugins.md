@@ -438,7 +438,7 @@ Adds tooltips to preview the content of page links using tooltipster.
 
 ### [alternate-link](https://github.com/cmitu/mkdocs-altlink-plugin)
 
-Simplifies internal links. Very simple mkdocs plugin to enable an alternate syntax for internal links, removing the need to add the .md suffix for the target page.
+Simplifies internal links. Very simple mkdocs plugin using [John Gruber's relative path link](https://daringfireball.net/projects/markdown/syntax#link) as an alternate syntax for internal links, removing the need to add the .md suffix for the target page.
 
 - author: Cristi Mitrana [cmitu](https://github.com/cmitu)
 - links: [Github](https://github.com/cmitu/mkdocs-altlink-plugin) | [Docs](https://github.com/cmitu/mkdocs-altlink-plugin/blob/master/README.md)
