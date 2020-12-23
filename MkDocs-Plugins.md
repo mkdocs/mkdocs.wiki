@@ -92,6 +92,16 @@ Lets you build different versions of documentation. For example, a newer version
 - links: [PyPI](https://pypi.org/project/mkdocs-versioning/) \| [Github](https://github.com/zayd62/mkdocs-versioning) \| [Docs](https://zayd62.github.io/mkdocs-versioning/)
 - installation: `pip install mkdocs-versioning`
 
+### [mike](https://github.com/jimporter/mike)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mike">
+
+Although not _technically_ a mkdocs plugin, it should be listed here. `mike` is a Python utility to easily deploy multiple versions of your MkDocs-powered docs to a Git branch, suitable for deploying to Github via `gh-pages`. Supported by `mkdocs-material` (see [versioning](https://squidfunk.github.io/mkdocs-material/setup/setting-up-versioning/#versioning)).
+
+- author: Jim Porter [jimporter](https://github.com/jimporter)
+- links: [PyPI](https://pypi.org/project/mike/) \| [Github](https://github.com/jimporter/mike)
+- installation: `pip install mike`
+
 ### [mkdocs-new-features-notifier](https://pypi.org/project/mkdocs-new-features-notifier/)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-new-features-notifier">
