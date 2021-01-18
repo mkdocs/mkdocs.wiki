@@ -278,7 +278,7 @@ Define your own hooks for mkdocs, without having to create a new package.
 - links: [PyPI](https://pypi.org/project/mkdocs-simple-hooks/) | [GitHub](https://github.com/aklajnert/mkdocs-simple-hooks)
 - installation: `pip install mkdocs-simple-hooks`
 
-### [mkdocs-schema-reader](https://pypi.org/project/mkdocs-schema-reader/)
+### [schema-reader](https://pypi.org/project/mkdocs-schema-reader/)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-schema-reader">
 
