@@ -1085,7 +1085,7 @@ Generates overviews from YAML descriptions, intended for micro-services and thei
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-ko-fi-button-plugin">
 
-Let's you add a Ko-fi button with configurable text and color.
+Lets you add a Ko-fi button with configurable text and color.
 
 - author: Tony Bergh [berghton](https://gitlab.com/berghton/)
 - links: [PyPI](https://pypi.org/project/mkdocs-ko-fi-button-plugin/) | [GitLab](https://gitlab.com/berghton/mkdocs-ko-fi-button-plugin/) | [Docs](https://gitlab.com/berghton/mkdocs-ko-fi-button-plugin/-/blob/master/README.md)
