@@ -238,17 +238,18 @@ Makes nav section headings clickable, leading to a section index page.
 </td></tr></table>
 
 - author: Oleh Prypin [oprypin](https://github.com/oprypin)
-- links: [PyPI](https://pypi.org/project/mkdocs-section-index/) | [GitHub](https://github.com/oprypin/mkdocs-section-index) | [Docs](https://github.com/oprypin/mkdocs-section-index#readme) | [Demo](https://oprypin.github.io/crystal-book/syntax_and_semantics/literals/)
+- links: [PyPI](https://pypi.org/project/mkdocs-section-index/) | [GitHub](https://github.com/oprypin/mkdocs-section-index) | [Docs](https://oprypin.github.io/mkdocs-section-index/) | [Demo](https://oprypin.github.io/crystal-book/syntax_and_semantics/literals/)
 - installation: `pip install mkdocs-section-index`
 
 ### [literate-nav](https://github.com/oprypin/mkdocs-literate-nav)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-literate-nav">
 
-Replaces the `nav:` section of the `mkdocs.yml` configuration with a simple Markdown file, or can infer (portions of) it from the documentation's directory structure.
+Replaces the `nav:` section of the `mkdocs.yml` configuration with a simple Markdown file, or can infer (portions of) it from the documentation's directory structure.  
+An alternative to [awesome-pages](#awesome-pages). Assists with migration from [GitBook](https://github.com/GitbookIO/gitbook).
  
 - author: Oleh Prypin [oprypin](https://github.com/oprypin)
-- links: [PyPI](https://pypi.org/project/mkdocs-literate-nav/) | [Github](https://github.com/oprypin/mkdocs-literate-nav) 
+- links: [PyPI](https://pypi.org/project/mkdocs-literate-nav/) | [GitHub](https://github.com/oprypin/mkdocs-literate-nav) | [Docs](https://oprypin.github.io/mkdocs-literate-nav/)
 - installation: `pip install mkdocs-literate-nav`
 
 ### [encryptcontent](https://github.com/CoinK0in/mkdocs-encryptcontent-plugin)
