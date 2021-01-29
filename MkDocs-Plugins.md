@@ -606,6 +606,16 @@ Example:
 - links: [Github](https://github.com/andyoakley/mkdocs-jinja2) \| [Docs](https://github.com/andyoakley/mkdocs-jinja2/blob/master/README.md)
 - installation: `pip install git+https://github.com/andyoakley/mkdocs-jinja2`
 
+### [gen-files](https://github.com/oprypin/mkdocs-gen-files)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-gen-files">
+
+Generate documentation pages virtually during the build, using a Python scripting API. No more hacky Bash scripts that you forget to re-run!
+ 
+- author: Oleh Prypin [oprypin](https://github.com/oprypin)
+- links: [PyPI](https://pypi.org/project/mkdocs-gen-files/) | [GitHub](https://github.com/oprypin/mkdocs-gen-files) | [Docs](https://oprypin.github.io/mkdocs-gen-files/)
+- installation: `pip install mkdocs-gen-files`
+
 ### [nbconvert](https://pypi.org/project/mkdocs-nbconvert/) (tanbro)
 
 Source parser for `*.ipynb` [Jupyter](https://jupyter.org/) Notebook files
