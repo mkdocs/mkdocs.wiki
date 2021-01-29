@@ -1237,6 +1237,16 @@ _No description at this point._
 - links: [PyPI](https://pypi.org/project/mkdocs-file-selector/)
 - installation: `pip install mkdocs-file-selector`
 
+### [same-dir](https://github.com/oprypin/mkdocs-same-dir)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-same-dir">
+
+Allows placing **mkdocs.yml** into the same directory as documentation sources (**docs/**).
+ 
+- author: Oleh Prypin [oprypin](https://github.com/oprypin)
+- links: [PyPI](https://pypi.org/project/mkdocs-same-dir/) | [GitHub](https://github.com/oprypin/mkdocs-same-dir) | [Docs](https://oprypin.github.io/mkdocs-same-dir/) | [Example](https://github.com/oprypin/mkdocs-same-dir/tree/master/example)
+- installation: `pip install mkdocs-same-dir`
+
 ## Example & custom plugins
 
 These plugins don’t offer obvious out-of-the-box functionality but may contain useful code that can be adapted for your purposes.
