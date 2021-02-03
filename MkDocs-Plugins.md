@@ -1209,6 +1209,14 @@ Renders [js-sequence-diagrams](https://bramp.github.io/js-sequence-diagrams/) bl
 
 ## Other
 
+### [mkdocs-coverage](https://github.com/pawamoy/mkdocs-coverage)
+
+Integrate your coverage HTML report into your MkDocs site.
+
+- author: Timothée Mazzucotelli [@pawamoy](https://github.com/pawamoy)
+- links: [Pypi](https://pypi.org/project/mkdocs-coverage/) \| [Github](https://github.com/pawamoy/mkdocs-coverage) \| [Docs](https://pawamoy.github.io/mkdocs-coverage)
+- installation: `pip install mkdocstrings`
+
 ### [webmsx](https://github.com/fmaida/webmsx-mkdocs-plugin)
 
 Replaces custom tags with web players that launch the WebMSX game emulator.
