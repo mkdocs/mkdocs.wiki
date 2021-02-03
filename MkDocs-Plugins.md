@@ -1215,7 +1215,7 @@ Integrate your coverage HTML report into your MkDocs site.
 
 - author: Timothée Mazzucotelli [@pawamoy](https://github.com/pawamoy)
 - links: [Pypi](https://pypi.org/project/mkdocs-coverage/) \| [Github](https://github.com/pawamoy/mkdocs-coverage) \| [Docs](https://pawamoy.github.io/mkdocs-coverage)
-- installation: `pip install mkdocstrings`
+- installation: `pip install mkdocs-coverage`
 
 ### [webmsx](https://github.com/fmaida/webmsx-mkdocs-plugin)
 
