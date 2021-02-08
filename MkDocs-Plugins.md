@@ -155,6 +155,24 @@ It also hides links of navigation menus of pages writed in other languages, if t
 
 - installation: `pip install mkdocs-i18n`
 
+### [static-i18n](https://pypi.org/project/mkdocs-static-i18n)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-static-i18n">
+
+*An MkDocs plugin that helps you support multiple language versions of your site / documentation.*
+
+
+This plugin is made to be as simple as possible and will generate a default version of your website + one per configured language on the `<language>/` path.
+
+- the `default` version will use any `.md` documentation file first and fallback to any `.<default_language>.md` file found
+- the `/<language>` language versions will use any `.<language>.md` documentation file first and fallback to any `.<default_language>.md` file before fallbacking to any default `.md` file found
+
+Since demonstrations are better than words, check the demo link below!
+
+- author: [ultrabug](https://github.com/ultrabug)
+- links: [PyPI](https://pypi.org/project/mkdocs-static-i18n/) | [Github](https://github.com/ultrabug/mkdocs-static-i18n) | [Demo](https://ultrabug.github.io/mkdocs-static-i18n/)
+- installation: `pip install mkdocs-static-i18n`
+
 ## Navigation & page building
 
 ### [exclude](https://github.com/apenwarr/mkdocs-exclude)
