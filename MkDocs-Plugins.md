@@ -68,7 +68,7 @@ Allows to merge mkdocs documentations dynamically
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-simple-plugin">
 
-Lets you build a doc site from markdown files interspersed within your code.  With this plugin, documentation files no longer need to be relegated to a dedicated `docs` folder.  They can live alongside your code.
+Lets you build a doc site from markdown files and comments interspersed within your code.  With this plugin, documentation files no longer need to be relegated to a dedicated `docs` folder.  They can live alongside -- or within -- your source code.
 
 **Support for navigation** You can specify the navigation paths and titles for the documentation within your code, the same way you normally would with mkdocs.  Simply consider the location of the mkdocs.yml file as the root of your site.
 
@@ -81,6 +81,16 @@ Lets you build a doc site from markdown files interspersed within your code.  Wi
 - author: Allison Thackston [athackst](https://github.com/athackst)
 - links: [PyPI](https://pypi.org/project/mkdocs-simple-plugin/) | [Github](https://github.com/athackst/mkdocs-simple-plugin) | [Docs](https://athackst.github.io/mkdocs-simple-plugin) | [Docker](https://hub.docker.com/repository/docker/athackst/mkdocs-simple-plugin)
 - installation: `pip install mkdocs-simple-plugin`
+
+### [semiliterate](https://code.studioinfinity.org/glen/mkdocs-semiliterate) (mkdocs-semiliterate)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-semiliterate">
+
+Extends Allison Thackston's [simple](https://athackst.github.io/mkdocs-simple-plugin) with easy content inclusion from one file into another. With this addition and a couple of other tweaks, aims to provide a comfortable and reasonably complete environment for a "semiliterate" programming and documentation style. 
+
+- author: [Glen Whitney](http://studioinfinity.org)
+- links: [PyPI](https://pypi.org/project/mkdocs-semiliterate/) | [Source](https://code.studioinfinity.org/glen/mkdocs-semiliterate) | [Docs](http://studioinfinity.org/semiliterate)
+- installation: `pip install mkdocs-semiliterate`
 
 ### [mkdocs-versioning](https://github.com/zayd62/mkdocs-versioning)
 
