@@ -159,7 +159,6 @@ Serving locale-dependent images. _No documentation at this point_.
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-i18n">
 
 It adds links to translated pages for each page. It also hides other languages page links of navigation menu if there is a translation for current page language.
-It also hides links of navigation menus of pages writed in other languages, if there is a page writed in the language of current page.
 
 - links: [PyPI](https://pypi.org/project/mkdocs-i18n/) | [GitLab](https://gitlab.com/mkdocs-i18n/mkdocs-i18n) | [Demo](https://mkdocs-i18n.gitlab.io/mkdocs-i18n/)
 
