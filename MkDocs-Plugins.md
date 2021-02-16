@@ -410,6 +410,23 @@ plugins:
               target_url: https://jiracloud.com/PROJ-<num>
 ```
 
+### [ezlinks](https://github.com/orbikm/mkdocs-ezlinks-plugin)
+
+Plugin for mkdocs which enables easier linking between pages.
+
+This plugin was written in order to provide an up-to-date and
+feature complete plugin for easily referencing documents
+with a variety of features:
+
+```
+- File name linking (e.g. `[Text](file)`)
+- Absolute paths (e.g. `[Text](/link/to/file.md)`)
+- WikiLinks support (e.g. `[[Link]]`)
+```
+
+- author: Mick Orbik [orbikm](https://github.com/orbikm)
+- links: [Github](https://github.com/orbikm/mkdocs-ezlinks-plugin)
+- installation: `pip install mkdocs-ezlinks-plugin`
 
 ### [autoreflinks](https://github.com/pauloue/mkdocs-autoreflinks-plugin)
 
