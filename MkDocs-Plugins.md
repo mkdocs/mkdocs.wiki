@@ -412,6 +412,8 @@ plugins:
 
 ### [ezlinks](https://github.com/orbikm/mkdocs-ezlinks-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-ezlinks-plugin" />
+
 Plugin for mkdocs which enables easier linking between pages.
 
 This plugin was written in order to provide an up-to-date and
