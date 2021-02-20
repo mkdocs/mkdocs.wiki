@@ -1265,6 +1265,14 @@ Renders [js-sequence-diagrams](https://bramp.github.io/js-sequence-diagrams/) bl
 
 ## Other
 
+### [mkdocs-tooltips](https://roipoussiere.frama.io/mkdocs-tooltips/)
+
+Add and customize tooltips in MkDocs.
+
+- author: Nathanaël Jourdane [@roipoussiere](https://framagit.org/roipoussiere)
+- links: [Documentation](https://roipoussiere.frama.io/mkdocs-tooltips/) \| [GitLab](https://framagit.org/roipoussiere/mkdocs-tooltips)
+- installation: `pip install mkdocs-tooltips`
+
 ### [mkdocs-coverage](https://github.com/pawamoy/mkdocs-coverage)
 
 Integrate your coverage HTML report into your MkDocs site.
