@@ -954,16 +954,6 @@ Write docstrings in Markdown.
 - links: [Pypi](https://pypi.org/project/inari/) \| [Github](https://github.com/tkamenoko/inari) \| [Docs](https://tkamenoko.github.io/inari/)
 - installation: `pip install inari`
 
-### [pydoc](https://pypi.org/project/mkdocs-pydoc/)
-
-<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-pydoc">
-
-Python documentation for MkDocs
-
-- author: Axel Haustant
-- links: [Pypi](https://pypi.org/project/mkdocs-pydoc/)
-- installation: `pip install mkdocs-pydoc`
-
 ### [mktheapidocs](https://pypi.org/project/mktheapidocs/)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mktheapidocs">
