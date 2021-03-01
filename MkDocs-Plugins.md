@@ -327,6 +327,15 @@ Converts JSON Schema files into readable documentation.
 - links: [PyPI](https://pypi.org/project/mkdocs-schema-reader/) | [Github](https://github.com/magicaljellybeans/mkdocs_schema_reader)
 - installation: `pip install mkdocs-schema-reader`
 
+### [pagenav-generator](https://github.com/Andre601/mkdocs-pagenav-generator)
+
+Plugin to quickly create a ToC like list of all pages within a directory, based on the directory's `.pages` file.  
+This requires [awesome-pages](#awesome-pages) to work properly.
+
+Just add a `{nav}` where you want the list to show up.
+
+Plugin's code was made by the awesome-pages dev and hosted by a happy user of it.
+
 ## Search & tables of content
 
 ### [search](https://www.mkdocs.org/user-guide/configuration/#plugins)
