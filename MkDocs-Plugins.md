@@ -334,7 +334,9 @@ This requires [awesome-pages](#awesome-pages) to work properly.
 
 Just add a `{nav}` where you want the list to show up.
 
-Plugin's code was made by the awesome-pages dev and hosted by a happy user of it.
+- author: Lukas Geiter [lukasgeiter](https://github.com/lukasgeiter) (Distributed by Andre_601 [Andre601](https://github.com/Andre601)
+- links: [GitHub](https://github.com/Andre601/mkdocs-pagenav-generator)
+- installation: `pip install git+https://github.com/Andre601/mkdocs-pagenav-generator`
 
 ## Search & tables of content
 
