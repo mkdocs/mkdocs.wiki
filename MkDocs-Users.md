@@ -31,6 +31,7 @@ intuitive gameplay to produce an immersive gaming experience.
 - [Lorian](https://github.com/lorian-bot/docs) - A Discord bot for Python
 - [Mechanická matematika](http://user.mendelu.cz/marik/mechmat/index-en/) - Documentation about mechanical calculators.
 - [mkdocstrings](https://pawamoy.github.io/mkdocstrings) - Automatic documentation from sources, for MkDocs.
+- [Nbt Crafting](https://mcwiki.siphalor.de/nbt-crafting/v2/) - A Minecraft mod extending the definition files for the crafting system
 - [Nebula Container Orchestrator](http://nebula.readthedocs.io/en/latest/) - A Docker orchestration tool designed to manage massive scale distributed clusters
 - [netmq](https://github.com/zeromq/netmq) - C# implementation of ZeroMQ for .NET
 - [OpenFLUID community](https://community.openfluid-project.org/) - Community docs for the [OpenFLUID modelling platform](https://www.openfluid-project.org/) for landscapes and environment systems
