@@ -42,6 +42,13 @@ No screenshot available
 [windmill-dark-image]:https://i.imgur.com/unuowsz.png
 [windmill-dark-link]: https://github.com/noraj/mkdocs-windmill-dark
 
+## [CustomMill][custommill-link] ![](http://img.shields.io/pypi/dm/mkdocs-custommill)
+
+[![MkDocs CustomMill][custommill-image]][custommill-link]
+
+[custommill-image]:https://github.com/Siphalor/mkdocs-custommill/raw/master/screenshot.png
+[custommill-link]: https://github.com/Siphalor/mkdocs-custommill
+
 ## [Bootstrap][bootstrap-link] ![](http://img.shields.io/pypi/dm/mkdocs-bootstrap)
 [![MkDocs Bootstrap][bootstrap-image]][bootstrap-link]
 
