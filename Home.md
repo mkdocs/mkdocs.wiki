@@ -6,6 +6,9 @@ A collection of gorgeous third party themes built for MkDocs. Try them out, add 
 ## [MkDocs Plugins](https://github.com/mkdocs/mkdocs/wiki/MkDocs-Plugins)
 A collection of third party plugins built for MkDocs. Try them out, add your own!
 
+## [Mkdocs Deployments](https://github.com/mkdocs/mkdocs/wiki/Mkdocs-Deployments)
+MkDocs can be deployed with many web services. Add other services you know!
+
 ## [MkDocs Recipes](https://github.com/mkdocs/mkdocs/wiki/MkDocs-Recipes)
 A collection of user submitted snippets to customize your MkDocs site in various ways. Please add you own.
 
