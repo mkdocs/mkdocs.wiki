@@ -26,7 +26,7 @@ https://github.com/fu-sen/CloudflarePages-MkDocs
 
 ## Docker-based web service (Google Cloud Run, Fly.io, etc.)
 
-- Google Clopud Run: https://cloud.google.com/run
+- Google Cloud Run: https://cloud.google.com/run
 - Fly (fly.io): https://fly.io/
 
 [Caddy](https://caddyserver.com/) is adopted as the Web server on the assumption that the Web will be open to the public.\
