@@ -1,6 +1,8 @@
 ## Cloudflare Pages
 
-Cliudflare Pages includes `Mkdocs` in their **Build configuration**:\
+https://pages.cloudflare.com/
+
+Cloudflare Pages includes `Mkdocs` in their **Build configuration**:\
 https://developers.cloudflare.com/pages/platform/build-configuration
 
 Add the following files to your MkDocs:
@@ -23,6 +25,10 @@ You can also refer to this:\
 https://github.com/fu-sen/CloudflarePages-MkDocs
 
 ## Docker-based web service (Google Cloud Run, Fly.io, etc.)
+
+- Google Clopud Run: https://cloud.google.com/run
+- Fly (fly.io): https://fly.io/
+
 [Caddy](https://caddyserver.com/) is adopted as the Web server on the assumption that the Web will be open to the public.\
 **You should not use `mkdocs serve` for public release!**
 
@@ -55,6 +61,8 @@ mkdocs
 ```
 
 ## Google App Engine
+
+https://cloud.google.com/appengine
 
 You will need this `app.yaml`:
 ```
@@ -91,6 +99,10 @@ You will need this `app.yaml`:
 
 ## Render (render.com)
 
+https://render.com/
+
+Render can also use `Dockerfile`, but you can use MkDocs on **Static Sites**. The cost is free!
+
 Add the following files to your MkDocs:
 
 **requirements.txt**:\
@@ -111,6 +123,11 @@ You can also refer to this:\
 https://github.com/fu-sen/Render-MkDocs
 
 ## Vercel
+
+[▲Vercel](https://vercel.com/)
+
+In the past it was the name `ZEIT Now`(old domain: `now.sh`, Currently unavailable).
+You may have known.
 
 Add the following files to your MkDocs:
 
@@ -142,3 +159,8 @@ Now `vercel dev`, `vercel` and `vercel --prod` will work.
 
 You can also refer to this:\
 https://github.com/fu-sen/Vercel-MkDocs
+
+## Servers that can publish Static Sites
+
+In addition to the ones listed here, you can also upload (deploy) the inside of `site/` built with `mkdocs build` to publish the site:
+The choices are huge!
