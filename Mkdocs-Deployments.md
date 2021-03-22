@@ -111,6 +111,12 @@ Older runtimes may need to go into a little more detail:
       upload: site/(.*)
 ```
 
+It does not include build behavior. Just deploy static files. Therefore:
+```
+mkdocs build
+gcloud app deploy
+```
+
 ## Render (render.com)
 
 https://render.com/
