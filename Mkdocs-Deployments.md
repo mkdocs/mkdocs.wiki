@@ -5,7 +5,7 @@ https://developers.cloudflare.com/pages/platform/build-configuration
 
 Add the following files to your MkDocs:
 
-**requirements.txt**:
+**requirements.txt**:\
 Please include the required pip package
 ```
 mkdocs
