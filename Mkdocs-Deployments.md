@@ -66,6 +66,20 @@ https://cloud.google.com/appengine
 
 You will need this `app.yaml`:
 ```
+runtime: python39
+
+handlers:
+- url: /
+  static_files: site/index.html
+  upload: site/index.html
+
+- url: /(.*)
+  static_files: site/\1
+  upload: site/(.*)
+```
+
+Older runtimes may need to go into a little more detail:
+```
     runtime: python27
     api_version: 1
     threadsafe: true
