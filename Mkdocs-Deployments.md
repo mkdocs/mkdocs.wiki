@@ -1,7 +1,63 @@
-# Google App Engine Deployment
+## Cloudflare Pages
+
+Cliudflare Pages includes `Mkdocs` in their **Build configuration**:\
+https://developers.cloudflare.com/pages/platform/build-configuration
+
+Add the following files to your MkDocs:
+
+**requirements.txt**:
+Please include the required pip package
+```
+mkdocs
+#Add pip package if needed
+#mkdocs-bootswatch
+#mkdocs-minify-plugin
+```
+
+**runtime.txt**:
+```
+3.7
+```
+
+You can also refer to this:\
+https://github.com/fu-sen/CloudflarePages-MkDocs
+
+## Docker-based web service (Google Cloud Run, Fly.io, etc.)
+[Caddy](https://caddyserver.com/) is adopted as the Web server on the assumption that the Web will be open to the public.\
+**You should not use `mkdocs serve` for public release!**
+
+**Dockerfile**:
+```
+FROM python:3-slim as mkdocs
+COPY . .
+RUN pip install --no-cache-dir -r requirements.txt
+RUN mkdocs build
+FROM caddy:alpine
+COPY --from=mkdocs ./site/ /usr/share/caddy/
+#COPY ./Caddyfile /etc/caddy/Caddyfile
+```
+If you want to include a `Caddyfile`, lotus the `#` on the last line.
+
+**requirements.txt**:\
+Please include the required pip package
+```
+mkdocs
+#Add pip package if needed
+#mkdocs-bootswatch
+#mkdocs-minify-plugin
+```
+
+**This port uses 80**. For example, when using fly.io, `fly.toml`:
+```
+[[services]]
+  internal_port = 80
+  protocol = "tcp"
+```
+
+## Google App Engine
 
 You will need this `app.yaml`:
-
+```
     runtime: python27
     api_version: 1
     threadsafe: true
@@ -31,3 +87,58 @@ You will need this `app.yaml`:
     - url: /(.*)/
       static_files: site/\1/index.html
       upload: site/(.*)
+```
+
+## Render (render.com)
+
+Add the following files to your MkDocs:
+
+**requirements.txt**:\
+Please include the required pip package
+```
+mkdocs
+#Add pip package if needed
+#mkdocs-bootswatch
+#mkdocs-minify-plugin
+```
+
+Select **Add ＋ - Static Site** and add the following settings:
+
+- Build Command: `mkdocs build`
+- Publish directory: `site`
+
+You can also refer to this:\
+https://github.com/fu-sen/Render-MkDocs
+
+## Vercel
+
+Add the following files to your MkDocs:
+
+**package.json**:
+```
+{
+  "name": "mkdocs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "mkdocs serve",
+    "build": "mkdocs build -d public"
+  }
+}
+```
+`dev` runs on `vercel dev`. Please change if necessary.
+
+**requirements.txt**:\
+Please include the required pip package
+```
+mkdocs
+#Add pip package if needed
+#mkdocs-bootswatch
+#mkdocs-minify-plugin
+```
+
+You do not have to change the build settings from the initial state. Vercel will refer to **package.json** instead.\
+Now `vercel dev`, `vercel` and `vercel --prod` will work.
+
+You can also refer to this:\
+https://github.com/fu-sen/Vercel-MkDocs
