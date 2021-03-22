@@ -42,7 +42,7 @@ FROM caddy:alpine
 COPY --from=mkdocs ./site/ /usr/share/caddy/
 #COPY ./Caddyfile /etc/caddy/Caddyfile
 ```
-If you want to include a `Caddyfile`, lotus the `#` on the last line.
+If you want to include a `Caddyfile`, remove `#` on the last line.
 
 **requirements.txt**:\
 Please include the required pip package
