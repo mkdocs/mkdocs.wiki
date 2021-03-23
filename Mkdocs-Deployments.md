@@ -1,3 +1,11 @@
+# Mkdocs Deployments
+
+There are web services that you can quickly build and deploy with MkDocs.\
+This is a collection of tips for you to use MkDocs with web services.
+
+<!-- Headings H2 are in alphabetical order, Below is a link to that web service -->
+<!-- Include deploy command-only services in "Servers that can publish Static Sites" -->
+
 ## Cloudflare Pages
 
 https://pages.cloudflare.com/
@@ -23,6 +31,24 @@ mkdocs
 
 You can also refer to this:\
 https://github.com/fu-sen/CloudflarePages-MkDocs
+
+### Cloudflare Workers (Workers Site)
+
+https://developers.cloudflare.com/workers/platform/sites
+
+Edit `wrangler.toml`:
+
+```
+[site]
+bucket = "./site" 
+```
+
+After that:
+
+```
+mkdocs build
+wrangler publish
+```
 
 ## Docker-based web service (Google Cloud Run, Fly.io, etc.)
 
@@ -78,6 +104,26 @@ Firebase Hosting only publishes static files. Therefore:
 mkdocs build
 firebase deploy
 ```
+
+## GitHub Pages
+
+https://pages.github.com/
+
+https://www.mkdocs.org/user-guide/deploying-your-docs/
+
+mkdocs has great commands for publishing on GitHub Pages:
+
+```
+mkdocs gh-deploy
+```
+
+## GitLab Pages
+
+https://docs.gitlab.com/ee/user/project/pages/
+
+There is a minimal project for that:
+
+https://gitlab.com/pages/mkdocs
 
 ## Google App Engine
 
@@ -201,5 +247,30 @@ https://github.com/fu-sen/Vercel-MkDocs
 
 ## Servers that can publish Static Sites
 
-In addition to the ones listed here, you can also upload (deploy) the inside of `site/` built with `mkdocs build` to publish the site:
+In addition to the ones listed here, you can also upload (deploy) the inside of `site/` built with `mkdocs build` to publish the site,\
 The choices are huge!
+
+### Neocities
+
+https://neocities.org/
+
+There is an Neocities official CLI:
+
+https://neocities.org/cli
+
+Therefore:
+
+```
+mkdocs build
+neocities push site
+```
+
+### Surge (surge.sh)
+
+https://surge.sh/
+
+```
+mkdocs build
+surge site
+```
+
