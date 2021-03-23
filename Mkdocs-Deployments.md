@@ -60,6 +60,25 @@ mkdocs
   protocol = "tcp"
 ```
 
+## Firebase Hosting
+
+https://firebase.google.com/docs/hosting
+
+Set to `firebase.json`:
+
+```
+"hosting": {
+  "public": "site"
+}
+```
+
+Firebase Hosting only publishes static files. Therefore:
+
+```
+mkdocs build
+firebase deploy
+```
+
 ## Google App Engine
 
 https://cloud.google.com/appengine
