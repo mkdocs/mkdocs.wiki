@@ -16,7 +16,8 @@ This page contains a list of some 3rd-party MkDocs plugins, organized in the fol
 [🌐 Web services](#web-services) \|
 [📚 Citations & bibliography](#citations--bibliography) \|
 [🖼️ Images, Tables, Charts & Graphs](#images-tables-charts--graphs) \|
-[✔️ Other](#other) \| [Example & custom plugins](#example--custom-plugins)
+[➕ Other](#other) \|
+[✔️ Example & custom plugins](#example--custom-plugins)
 
 - Read about [using plugins](https://www.mkdocs.org/user-guide/configuration/#plugins)
 - If you find a plugin that is not listed here, [contribute to this page](#contributing-to-this-page)
