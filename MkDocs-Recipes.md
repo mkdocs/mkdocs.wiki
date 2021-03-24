@@ -164,7 +164,7 @@ That's it. The new `content` block will replace the [`content` block][cb] define
 
 __Note:__ You can use `mkdocs` and `mkdocs-bootswatch`, but some themes may not.
 
-[Overwrite the theme](Overwrite the theme in the same way as above.) in the same way as above.
+[Overwrite the theme](https://www.mkdocs.org/user-guide/styling-your-docs/#overriding-template-blocks) in the same way as above.
 
 `mkdocs.yml`:
 ```yml
@@ -208,7 +208,7 @@ The default image is (docs/) `ogp.png`. It can be changed page by page using the
 
 __Note:__ You can use `mkdocs` and `mkdocs-bootswatch`, but some themes may not.
 
-[Overwrite the theme](Overwrite the theme in the same way as above.) in the same way as above.
+[Overwrite the theme](https://www.mkdocs.org/user-guide/styling-your-docs/#overriding-template-blocks) in the same way as above.
 
 `mkdocs.yml`:
 ```yml
