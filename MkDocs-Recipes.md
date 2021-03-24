@@ -226,7 +226,8 @@ theme:
 {% endblock %}
 ```
 
-Place it in (docs)`/img/apple-touch-icon.png`. This size is `256x256` pixels. Please change if necessary.
+Place it in (docs)`/img/apple-touch-icon.png`. (It's the same place as `favicon.ico`. Does not consider the project page!)
+This size is `256x256` pixels. Please change if necessary.
 
 ## Lightbox Add-on using `theme_dir`
 
