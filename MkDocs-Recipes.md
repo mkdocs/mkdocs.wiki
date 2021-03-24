@@ -6,9 +6,11 @@ A collection of user submitted snippets to customize your MkDocs site in various
 * [Add Support for Checkbox Lists](#add-support-for-checkbox-lists)
 * [Associate github page with current mkdoc page](#associate-github-page-with-current-mkdoc-page)
 * [Remove the "Table of Contents" sidebar from the `mkdocs` theme](#remove-the-table-of-contents-sidebar-from-the-mkdocs-theme)
+* [Add Open graph and Twitter Card](#add-open-graph-and-twitter-card)
+* [Add `apple-touch-icon.png`](#add-apple-touch-iconpng)
 * [Lightbox Add-on using `theme_dir`](#lightbox-add-on-using-theme_dir)
 
-# Bold H2 titles in the menu
+## Bold H2 titles in the menu
 
 Submitted by [@yPhil](https://github.com/yassinphilip).
 
@@ -27,7 +29,7 @@ li.toctree-l2 > a:visited {
 
 Then, all the H2/level two "`## Chapter title`" entries will be more clearly identified as actual chapters of your text.
 
-# Dark Theme Syntax Higlighting
+## Dark Theme Syntax Higlighting
 
 Submitted by @grbd in [#821](https://github.com/mkdocs/mkdocs/issues/821).
 
@@ -57,11 +59,11 @@ Submitted by @grbd in [#821](https://github.com/mkdocs/mkdocs/issues/821).
 >         - css/highlight-fix.css
 >         - css/highlight-custom.css
 
-# Replace JavaScript code highlighting with Pygments
+## Replace JavaScript code highlighting with Pygments
 
 See [#1019](https://github.com/mkdocs/mkdocs/issues/1019). **TODO:** Flesh this out...
 
-# Add Support for Checkbox Lists
+## Add Support for Checkbox Lists
 
 As suggest in [#748](https://github.com/mkdocs/mkdocs/issues/748)
 
@@ -98,7 +100,7 @@ extra_css:
     - css/custom.css
 ```
 
-# Associate github page with current mkdoc page
+## Associate github page with current mkdoc page
 
 Add an extra js to enable: when click the "git" button, go to the github page corresponding with current page.
 It is like a wiki page -- when you want to modify something, go to do it.
@@ -124,7 +126,7 @@ modify `mkdocs.yml` to enable:
 extra_javascript: [extra.js]
 ```
 
-# Remove the "Table of Contents" sidebar from the `mkdocs` theme.
+## Remove the "Table of Contents" sidebar from the `mkdocs` theme.
 
 __Note:__ This only works on version 0.16 or later.
 
@@ -142,9 +144,6 @@ theme:
     custom_dir: custom_theme
 ```
 
-
-
-
 Note that we need to explicitly name the parent theme (via `theme: mkdocs`) or MkDocs will assume a complete theme is contained in the `theme_dir`. Instead we will only be overriding a small part of the parent theme.
 
 Finally, create a new file `custom_theme/main.html` and add the following to it:
@@ -161,7 +160,75 @@ That's it. The new `content` block will replace the [`content` block][cb] define
 
 [cb]: https://github.com/mkdocs/mkdocs/blob/432b0cdeeed5050ca4745f23636682631b399eb5/mkdocs/themes/mkdocs/base.html#L63-L66
 
-# Lightbox Add-on using `theme_dir`
+## Add Open graph and Twitter Card
+
+__Note:__ You can use `mkdocs` and `mkdocs-bootswatch`, but some themes may not.
+
+[Overwrite the theme](Overwrite the theme in the same way as above.) in the same way as above.
+
+`mkdocs.yml`:
+```yml
+theme:
+    name: mkdocs
+    custom_dir: custom_theme
+```
+
+`custom_theme/main.html`:
+```django
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {% set title = config.site_name %}
+  {% if page and page.title and not page.is_homepage %}
+    {% set title = page.title ~ " - " ~ config.site_name | striptags %}
+  {% endif %}
+  {% set description = config.site_description %}
+  {% if page and page.meta.description %}
+    {% set description = page.meta.description %}
+  {% endif %}
+  {% set image = config.site_url ~ 'ogp.png' %}
+  {% if page and page.meta.image %}
+    {% set image = config.site_url ~ page.meta.image %}
+  {% endif %}
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ page.canonical_url }}">
+<meta property="og:image" content="{{ image }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ title }}">
+<meta name="twitter:description" content="{{ description }}">
+<meta name="twitter:image" content="{{ image }}">
+{% endblock %}
+```
+
+The default image is (docs/) `ogp.png`. It can be changed page by page using the `image` of [front matter](https://www.mkdocs.org/user-guide/writing-your-docs/#yaml-style-meta-data).
+
+## Add *apple-touch-icon.png`
+
+__Note:__ You can use `mkdocs` and `mkdocs-bootswatch`, but some themes may not.
+
+[Overwrite the theme](Overwrite the theme in the same way as above.) in the same way as above.
+
+`mkdocs.yml`:
+```yml
+theme:
+    name: mkdocs
+    custom_dir: custom_theme
+```
+
+`custom_theme/main.html`:
+```django
+{% extends "base.html" %}
+
+{% block extrahead %}
+ <link rel="apple-touch-icon" sizes="256x256" href="/img/apple-touch-icon.png">
+{% endblock %}
+```
+
+Place it in (docs)`/img/apple-touch-icon.png`. This size is `256x256` pixels. Please change if necessary.
+
+## Lightbox Add-on using `theme_dir`
 
 See the [example repo] for a complete working example. Details are provided in the [README].
 
