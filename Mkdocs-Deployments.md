@@ -20,8 +20,8 @@ Add the following files to your MkDocs:
 Please include the required pip package
 ```
 mkdocs
-#mkdocs-bootswatch
-#mkdocs-minify-plugin
+mkdocs-bootswatch
+mkdocs-minify-plugin
 ```
 
 **runtime.txt**:
@@ -77,8 +77,8 @@ Please include the required pip package
 
 ```
 mkdocs
-#mkdocs-bootswatch
-#mkdocs-minify-plugin
+mkdocs-bootswatch
+mkdocs-minify-plugin
 ```
 
 **This port uses 80**. For example, when using fly.io, `fly.toml`:
@@ -199,8 +199,8 @@ Please include the required pip package
 
 ```
 mkdocs
-#mkdocs-bootswatch
-#mkdocs-minify-plugin
+mkdocs-bootswatch
+mkdocs-minify-plugin
 ```
 
 Build settings:
@@ -222,8 +222,8 @@ Please include the required pip package
 
 ```
 mkdocs
-#mkdocs-bootswatch
-#mkdocs-minify-plugin
+mkdocs-bootswatch
+mkdocs-minify-plugin
 ```
 
 Select **Add ＋ - Static Site** and add the following settings:
@@ -261,8 +261,8 @@ Add the following files to your MkDocs:
 Please include the required pip package
 ```
 mkdocs
-#mkdocs-bootswatch
-#mkdocs-minify-plugin
+mkdocs-bootswatch
+mkdocs-minify-plugin
 ```
 
 You do not have to change the build settings from the initial state. Vercel will refer to **package.json** instead.\
