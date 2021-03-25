@@ -1,7 +1,8 @@
 There are web services that you can quickly build and deploy with MkDocs.\
 This is a collection of tips for you to use MkDocs with web services.
 
-Do you know of web services that have not been added here? Please add!
+<!-- Headings H2 are in alphabetical order, Below is a link to that web service -->
+<!-- Include deploy command-only services in "Servers that can publish Static Sites" -->
 
 - [Cloudflare Pages](#cloudflare-pages)
 - [Cloudflare Workers (Workers Site)](#cloudflare-workers-workers-site)
@@ -17,8 +18,7 @@ Do you know of web services that have not been added here? Please add!
   * [Neocities](#neocities)
   * [Surge (surge.sh)](#surge-surgesh)
 
-<!-- Headings H2 are in alphabetical order, Below is a link to that web service -->
-<!-- Include deploy command-only services in "Servers that can publish Static Sites" -->
+Do you know of web services that have not been added here? Please add!
 
 
 ## Cloudflare Pages
