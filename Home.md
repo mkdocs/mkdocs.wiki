@@ -1,4 +1,5 @@
 Welcome to the MkDocs wiki! This is a community resource and contains links and information that would be interesting to MkDocs users.
+Or you may get hints and useful information from the [Discussions](https://github.com/mkdocs/mkdocs/discussions).
 
 ## [MkDocs Themes](https://github.com/mkdocs/mkdocs/wiki/MkDocs-Themes)
 A collection of gorgeous third party themes built for MkDocs. Try them out, add your own!
