@@ -6,6 +6,7 @@ Do you know of web services that have not been added here? Please add!
 <!-- Headings H2 are in alphabetical order, Below is a link to that web service -->
 <!-- Include deploy command-only services in "Servers that can publish Static Sites" -->
 
+
 ## Cloudflare Pages
 
 https://pages.cloudflare.com/
@@ -19,7 +20,6 @@ Add the following files to your MkDocs:
 Please include the required pip package
 ```
 mkdocs
-#Add pip package if needed
 #mkdocs-bootswatch
 #mkdocs-minify-plugin
 ```
@@ -32,7 +32,8 @@ mkdocs
 You can also refer to this:\
 https://github.com/fu-sen/CloudflarePages-MkDocs
 
-### Cloudflare Workers (Workers Site)
+
+## Cloudflare Workers (Workers Site)
 
 https://developers.cloudflare.com/workers/platform/sites
 
@@ -49,6 +50,7 @@ After that:
 mkdocs build
 wrangler publish
 ```
+
 
 ## Docker-based web service (Google Cloud Run, Fly.io, etc.)
 
@@ -72,9 +74,9 @@ If you want to include a `Caddyfile`, remove `#` on the last line.
 
 **requirements.txt**:\
 Please include the required pip package
+
 ```
 mkdocs
-#Add pip package if needed
 #mkdocs-bootswatch
 #mkdocs-minify-plugin
 ```
@@ -124,6 +126,7 @@ https://docs.gitlab.com/ee/user/project/pages/
 There is a minimal project for that:
 
 https://gitlab.com/pages/mkdocs
+
 
 ## Google App Engine
 
@@ -177,10 +180,34 @@ Older runtimes may need to go into a little more detail:
 ```
 
 It does not include build behavior. Just deploy static files. Therefore:
+
 ```
 mkdocs build
 gcloud app deploy
 ```
+
+## Netlify
+
+https://www.netlify.com/
+
+Mentioned in the official documentation:
+
+https://docs.netlify.com/configure-builds/common-configurations/#mkdocs
+
+**requirements.txt**:\
+Please include the required pip package
+
+```
+mkdocs
+#mkdocs-bootswatch
+#mkdocs-minify-plugin
+```
+
+Build settings:
+
+- **Build command:** `mkdocs build`
+- **Publish directory:** `site`
+
 
 ## Render (render.com)
 
@@ -192,9 +219,9 @@ Add the following files to your MkDocs:
 
 **requirements.txt**:\
 Please include the required pip package
+
 ```
 mkdocs
-#Add pip package if needed
 #mkdocs-bootswatch
 #mkdocs-minify-plugin
 ```
@@ -234,7 +261,6 @@ Add the following files to your MkDocs:
 Please include the required pip package
 ```
 mkdocs
-#Add pip package if needed
 #mkdocs-bootswatch
 #mkdocs-minify-plugin
 ```
@@ -244,6 +270,7 @@ Now `vercel dev`, `vercel` and `vercel --prod` will work.
 
 You can also refer to this:\
 https://github.com/fu-sen/Vercel-MkDocs
+
 
 ## Servers that can publish Static Sites
 
