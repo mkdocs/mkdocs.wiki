@@ -16,7 +16,7 @@ A collection of user submitted snippets to customize your MkDocs site in various
 ## [MkDocs Users](https://github.com/mkdocs/mkdocs/wiki/MkDocs-Users)
 MkDocs has a large and diverse set of users. This is a small list of some of our users that want to be listed. Feel free to add yourself!
 
-## [Plugin Ideas](https://github.com/mkdocs/mkdocs/wiki/Plugin-Ideas)
+## [Plugins Ideas](https://github.com/mkdocs/mkdocs/wiki/Plugins-Ideas)
 Ideas for creating new plugins
 
 ## [Theme Ideas](https://github.com/mkdocs/mkdocs/wiki/Theme-Ideas)
