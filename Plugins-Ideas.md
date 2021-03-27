@@ -4,3 +4,4 @@ Some ideas for plugins that could be ported to MkDocs or inspire new plugins for
 - Automatically add `target="_blank" rel="noopener nofollower"` to links pointing to other sites
 - Adding YouTube videos as still images as shown at [Embed YouTube](http://embedyoutube.org).
 - FIle List [#2322](https://github.com/mkdocs/mkdocs/issues/2322), By displaying the title, you can also create a page list, which is useful for building a blog.
+- Image Logo (instead of the text to the left of the header) [#2282](https://github.com/mkdocs/mkdocs/issues/2282)
