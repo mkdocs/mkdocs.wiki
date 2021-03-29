@@ -7,6 +7,7 @@ This is a collection of tips for you to use MkDocs with web services.
 - [Cloudflare Pages](#cloudflare-pages)
 - [Cloudflare Workers (Workers Site)](#cloudflare-workers-workers-site)
 - [Docker-based web service (Google Cloud Run, Fly.io, etc.)](#docker-based-web-service-google-cloud-run-flyio-etc)
+- [DOM Cloud Hosting](#dom-cloud-hosting)
 - [Firebase Hosting](#firebase-hosting)
 - [GitHub Pages](#github-pages)
 - [GitLab Pages](#gitlab-pages)
@@ -65,7 +66,6 @@ mkdocs build
 wrangler publish
 ```
 
-
 ## Docker-based web service (Google Cloud Run, Fly.io, etc.)
 
 - Google Cloud Run: https://cloud.google.com/run
@@ -100,6 +100,28 @@ mkdocs-minify-plugin
 [[services]]
   internal_port = 80
   protocol = "tcp"
+```
+
+## DOM Cloud Hosting
+
+https://domcloud.id/en/
+
+As of March 2021, the server is DigitalOcean Singapore only.\
+This service has a template function, you can transfer files by extracting `git clone` or .zip files, and you can build MkDocs:
+
+https://github.com/domcloud/dom-templates
+
+```
+source: .zip file URL or git repository
+directory: extract directory
+root: public_html/site
+nginx:
+  ssl: enforce
+  error_pages:
+  - 404 /404.html
+commands:
+- pip install --user -r requirements.txt
+- mkdocs build
 ```
 
 ## Firebase Hosting
