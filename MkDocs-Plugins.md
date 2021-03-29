@@ -1144,6 +1144,22 @@ Generates RSS 2.0 feeds (latest created and updated pages) using Git log.
 - links: [Pypi](https://pypi.org/project/mkdocs-rss-plugin/) | [Github](https://github.com/Guts/mkdocs-rss-plugin/) | [Documentation](https://guts.github.io/mkdocs-rss-plugin/)
 - installation: `pip install mkdocs-rss-plugin`
 
+### [mkdocs-newsletter](https://lyz-code.github.io/mkdocs-newsletter/)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-newsletter">
+
+Creates daily, weekly, monthly and yearly rich newsletter articles with the
+changes of each period. Those pages, stored under the `Newsletters` section, are
+filled with the changes extracted from the commit messages of the git history.
+The changes are grouped by categories, subcategories and then by file using the
+order of the site's navigation structure. RSS feeds are also created for each
+newsletter type, so it's easy for people to keep updated with the evolution of
+the site.
+
+- author: [Lyz](https://github.com/lyz-code)
+- links: [PyPI](https://pypi.org/project/mkdocs-newsletter/) | [Github](https://github.com/lyz-code/mkdocs-newsletter/) | [Docs](https://lyz-code.github.io/mkdocs-newsletter/)
+- installation: `pip install mkdocs-newsletter`
+
 ----
 
 ## Web services
