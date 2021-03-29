@@ -126,7 +126,7 @@ commands:
 
 You can clone GitHub project and `mkdocs build` on server:
 
-https://github.com/fu-sen/mkdocs.dom.my.id
+https://github.com/fu-sen/DOMCloud-MkDocs
 
 ## Firebase Hosting
 
