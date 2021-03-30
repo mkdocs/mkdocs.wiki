@@ -271,9 +271,6 @@ Select **Add ＋ - Static Site** and add the following settings:
 - Build Command: `mkdocs build`
 - Publish directory: `site`
 
-You can also refer to this:\
-https://github.com/fu-sen/Render-MkDocs
-
 ## Vercel
 
 [▲Vercel](https://vercel.com/)
