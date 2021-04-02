@@ -106,7 +106,7 @@ mkdocs-minify-plugin
 
 https://domcloud.io/
 
-As of March 2021, the server is DigitalOcean Singapore only.\
+As of April 2021, the server is DigitalOcean, New York or Singapore.\
 This service has a template function, you can transfer files by extracting `git clone` or .zip files, and you can build MkDocs:
 
 https://github.com/domcloud/dom-templates
