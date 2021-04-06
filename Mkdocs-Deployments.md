@@ -115,6 +115,8 @@ https://github.com/domcloud/dom-templates
 source: .zip file URL or git repository
 directory: extract directory
 root: public_html/site
+features:
+- ssl
 nginx:
   ssl: enforce
   error_pages:
