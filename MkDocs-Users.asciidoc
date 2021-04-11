@@ -13,6 +13,7 @@ A collection of projects using MkDocs. Please add more!
 - [Bastion](https://github.com/TheBastionBot/Bastion) - A multipurpose Discord bot. *Add Bastion to Discord and give awesome perks to your server.* [[home](https://bastionbot.org), [docs](https://docs.bastionbot.org)]
 - [ButterflyNet](https://github.com/SunDwarf/ButterflyNet) - An asyncronous network framework for Python3.4+
 - [CiviCRM](https://docs.civicrm.org) - An open source CRM written in PHP aimed at the needs of non-profit and civic organisations. Uses a [custom Symfony application](https://lab.civicrm.org/documentation/docs-publisher) to build various MkDocs "books" including language variant support and a webhook system for automated publishing.
+- [Cookiecutter-pypackage](https://zillionare.github.io/cookiecutter-pypackage/) - Cookiecutter is a wizard tool to generate project skeleton. Projects created by template https://github.com/zillionare/cookiecutter-pypackage/ will have mkdocs documentation system.
 - [CortexPlatform](https://docs.cortex-ag.com/en/) - A database platform (CortexPlatform) with a multi-model database (CortexDB) and standard web application to develop applications, use for big data and small data and agile database management. Also available: a free version for trial and non-commercial usage [website](https://www.cortex-ag.com/en/)
 - [code.kx.com](http://code.kx.com) – kdb+ and q documentation for [Kx Systems, Inc.](https://kx.com) 
 - [Django REST Framework](http://www.django-rest-framework.org/) - powerful and flexible toolkit that makes it easy to build Web APIs.
