@@ -1,4 +1,4 @@
-#AMD This page contains a list of some 3rd-party MkDocs plugins, organized in the following categories:
+This page contains a list of some 3rd-party MkDocs plugins, organized in the following categories:
 
 [⚙️ Site management](#site-management) \|
 [💬 Internationalization & localization](#internationalization--localization) \|
