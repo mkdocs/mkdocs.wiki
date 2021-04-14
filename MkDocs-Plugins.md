@@ -496,6 +496,20 @@ Mkdocs absolute to relative link converter. Mkdocs officially only supports rela
 - links: [Github](https://github.com/sander76/mkdocs-abs-rel-plugin) \| [Docs](https://github.com/sander76/mkdocs-abs-rel-plugin/blob/master/readme.md)
 - installation: `pip install mkdocs-abs-rel-plugin`
 
+### [webcontext](https://github.com/Darrelk/mkdocs-webcontext-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-webcontext-plugin">
+
+Converting absolute image/link paths to webcontext aware paths. Use when you are not going to upload your MkDocs to the site root but rather a sub folder on an existing site. You will then be able to use the same absolute path (staring with "/") for development and after deploy.
+Examples of site urls before and after using the webcontext plugin:
+Site Url | Context  | Image before | Image after 
+---------|----------|--------------|------------ 
+http://example.com/foo     | /foo | /images/img1.jpg | /foo/images/img1.jpg
+
+- author: Darrel Kleynhans [Darrelk](https://github.com/Darrelk)
+- links: [PyPI](https://pypi.org/project/mkdocs-webcontext-plugin/) | [Github](https://github.com/Darrelk/mkdocs-webcontext-plugin) | [Docs](https://github.com/Darrelk/mkdocs-webcontext-plugin)
+- installation: `pip install mkdocs_webcontext_plugin`
+
 ### [emailprotect](https://github.com/rkoe/mkdocs-emailprotect)
 
 Obscures email addresses from address-harvesting spam bots.
