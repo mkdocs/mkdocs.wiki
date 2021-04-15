@@ -1311,6 +1311,17 @@ Renders [js-sequence-diagrams](https://bramp.github.io/js-sequence-diagrams/) bl
 - links: [Github](https://github.com/fcannizzaro/mkdocs-sequence-js-plugin) | [Docs](https://github.com/fcannizzaro/mkdocs-sequence-js-plugin/blob/master/README.md)
 - installation `pip install git+https://github.com/fcannizzaro/mkdocs-sequence-js-plugin`
 
+### [kroki](https://github.com/AVATEAM-IT-SYSTEMHAUS/mkdocs-kroki-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-kroki-plugin">
+
+Renders [Kroki-diagram](https://kroki.io/) blocks.  
+Kroki provides a unified API with support for BlockDiag (BlockDiag, SeqDiag, ActDiag, NwDiag, PacketDiag, RackDiag), BPMN, Bytefield, C4 (with PlantUML), Ditaa, Erd, Excalidraw, GraphViz, Mermaid, Nomnoml, Pikchr, PlantUML, SvgBob, UMLet, Vega, Vega-Lite, WaveDrom... and more to come!
+
+- author: Benjamin Bittner [b-bittner](https://github.com/b-bittner)
+- links: [Kroko](https://kroki.io) | [Pypi](https://pypi.org/project/mkdocs-kroki-plugin/) | [Github](https://github.com/AVATEAM-IT-SYSTEMHAUS/mkdocs-kroki-plugin) | [Docs](https://github.com/AVATEAM-IT-SYSTEMHAUS/mkdocs-kroki-plugin/blob/main/README.md)
+- installation `pip install mkdocs-kroki-plugin`
+
 ## Other
 
 ### [mkdocs-tooltips](https://roipoussiere.frama.io/mkdocs-tooltips/)
