@@ -11,6 +11,7 @@ This is a collection of tips for you to use MkDocs with web services.
 - [Firebase Hosting](#firebase-hosting)
 - [GitHub Pages](#github-pages)
 - [GitLab Pages](#gitlab-pages)
+- [Glitch]($glitch)
 - [Google App Engine](#google-app-engine)
 - [Netlify](#netlify)
 - [Render (render.com)](#render-rendercom)
@@ -169,6 +170,14 @@ There is a minimal project for that:
 
 https://gitlab.com/pages/mkdocs
 
+## Glitch
+
+http://glitch.com/
+
+Ideal for simple editing, Here are some projects:
+https://glitch.com/search?q=mkdocs
+
+Glitch projects usually go to sleep. (after 5 minutes)
 
 ## Google App Engine
 
