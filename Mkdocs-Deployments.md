@@ -11,7 +11,7 @@ This is a collection of tips for you to use MkDocs with web services.
 - [Firebase Hosting](#firebase-hosting)
 - [GitHub Pages](#github-pages)
 - [GitLab Pages](#gitlab-pages)
-- [Glitch]($glitch)
+- [Glitch](#glitch)
 - [Google App Engine](#google-app-engine)
 - [Netlify](#netlify)
 - [Render (render.com)](#render-rendercom)
