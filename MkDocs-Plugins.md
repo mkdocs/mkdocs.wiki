@@ -845,6 +845,16 @@ Include Markdown content from files
 - links: [Pypi](https://pypi.org/project/mkdocs-include-markdown-plugin/) \| [Github](https://github.com/mondeja/mkdocs-include-markdown-plugin) \| [Docs](https://github.com/mondeja/mkdocs-include-markdown-plugin/blob/master/README.md#documentation)
 - installation: `pip install mkdocs-include-markdown-plugin`
 
+### [meta-descriptions](https://github.com/prcr/mkdocs-meta-descriptions-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-meta-descriptions-plugin">
+
+Generate meta descriptions for your pages using the first paragraph of each page. This is useful if you start each page with a short introduction or summary that can be reused as the meta description.
+
+- author: [Paulo Ribeiro](https://github.com/prcr)
+- links: [PyPI](https://pypi.org/project/mkdocs-meta-descriptions-plugin/) | [GitHub](https://github.com/prcr/mkdocs-meta-descriptions-plugin) | [Docs](https://github.com/prcr/mkdocs-meta-descriptions-plugin#readme) | [Demo](https://github.com/codacy/docs)
+- installation: `pip install mkdocs-meta-descriptions-plugin`
+
 ## Git repos & info
 
 ### [branchcustomization](https://github.com/effigies/mkdocs-branchcustomization-plugin)
