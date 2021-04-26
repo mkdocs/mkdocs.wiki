@@ -1388,6 +1388,18 @@ Allows placing **mkdocs.yml** into the same directory as documentation sources (
 - links: [PyPI](https://pypi.org/project/mkdocs-same-dir/) | [GitHub](https://github.com/oprypin/mkdocs-same-dir) | [Docs](https://oprypin.github.io/mkdocs-same-dir/) | [Example](https://github.com/oprypin/mkdocs-same-dir/tree/master/example)
 - installation: `pip install mkdocs-same-dir`
 
+
+### [ThumbnailMaker](https://pypi.org/project/mkdocs-thumbnails/)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-thumbnails">
+
+Provides a mechanism to indicate, in Markdown, the desire for PDF files and YouTube links to have a thumbnail image, automatically generated/downloaded.
+
+- author: Norman Lorrain [normanlorrain](https://github.com/normanlorrain)
+- links: [PyPI](https://pypi.org/project/mkdocs-thumbnails/) | [Github](https://github.com/normanlorrain/mkdocs-thumbnails) | [Docs](https://github.com/normanlorrain/mkdocs-thumbnails#readme)
+- installation: `pip install mkdocs-thumbnails`
+
+
 ## Example & custom plugins
 
 These plugins don’t offer obvious out-of-the-box functionality but may contain useful code that can be adapted for your purposes.
