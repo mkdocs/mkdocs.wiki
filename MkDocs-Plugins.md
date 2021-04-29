@@ -458,6 +458,18 @@ with a variety of features:
 - links: [Github](https://github.com/orbikm/mkdocs-ezlinks-plugin)
 - installation: `pip install mkdocs-ezlinks-plugin`
 
+### [gitlab](https://gitlab.inria.fr/vidjil/mkdocs-gitlab-plugin/) 
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-gitlab-plugin">
+
+Transform handles such as `#1234`, `%56`, `!789`, `&12` or `$34` into links to a gitlab repository,
+given by the `gitlab_url` configuration option.
+
+- author: [Mathieu Giraud](http://cnrs.magiraud.org/)
+- links: [PyPI](https://pypi.org/project/mkdocs-gitlab-plugin) | [Gitlab](https://gitlab.inria.fr/vidjil/mkdocs-gitlab-plugin) 
+- installation: `pip install mkdocs-gitlab-plugin`
+
+
 ### [autoreflinks](https://github.com/pauloue/mkdocs-autoreflinks-plugin)
 
 Automatically links heading references in the form `[My heading]`, similar to Pandoc’s `implicit_header_references` [extension](https://pandoc.org/MANUAL.html#extension-implicit_header_references).
