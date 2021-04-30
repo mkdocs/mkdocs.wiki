@@ -174,10 +174,36 @@ https://gitlab.com/pages/mkdocs
 
 http://glitch.com/
 
-Ideal for simple editing, Here are some projects:
-https://glitch.com/search?q=mkdocs
+Sites built from April 2021 can be treated as static sites. This is also possible with MkDocs.
 
-Glitch projects usually go to sleep. (after 5 minutes)
+**package.json**:
+```
+{
+  "glitch": {
+    "projectType": "generated_static"
+  }
+}
+```
+
+When you add `requirements.txt`, Glitch will no longer handle `Static Sites`.  
+So include the `pip install` command in your `package.json`.  
+and you need to build using `mkdocs build` and refer to it using Python http server etc.  
+The `mkdocs serve` is very heavy and this is not for public use!  
+Note that Glitch is also involved in changing files.
+
+**package.json**:
+```
+{
+  "scripts": {
+    "start": "pip3 install --user mkdocs && mkdocs build && cd build && python3 -m http.server"
+  }
+}
+```
+
+A project that reflects these:
+https://glitch.com/edit/#!/mkdocs-p
+
+There are other MkDocs projects, but they don't reflect the latest specs.
 
 ## Google App Engine
 
