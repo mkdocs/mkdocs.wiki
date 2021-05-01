@@ -1,4 +1,4 @@
-# Mkdocs Users nirawat puechpian
+# Mkdocs Users
 
 A collection of projects using MkDocs. Please add more!
 
