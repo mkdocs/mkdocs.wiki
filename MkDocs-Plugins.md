@@ -447,7 +447,7 @@ Because none of the other implementations were meeting our requirements for *mkd
 *mkdocs-autorefs* is actually performant (no HTML re-parsing), compatible with other plugins, and provides an easy-to-use syntax.
 
 - authors: @oprypin and @pawamoy
-- links: [PyPI](https://pypi.org/project/mkdocs-autorefs) | [Github](https://github.com/mkdocstrings/autorefs) | [Docs](https://mkdocstrings.github.io/reference/autorefs/plugin/)
+- links: [PyPI](https://pypi.org/project/mkdocs-autorefs) | [GitHub](https://github.com/mkdocstrings/autorefs) | [Docs](https://mkdocstrings.github.io/usage/#cross-references-to-any-markdown-heading)
 - installation: `pip install mkdocs-autorefs`
 
 ### [ezlinks](https://github.com/orbikm/mkdocs-ezlinks-plugin)
