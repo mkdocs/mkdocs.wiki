@@ -438,6 +438,18 @@ plugins:
               target_url: https://jiracloud.com/PROJ-<num>
 ```
 
+### [autorefs](https://github.com/mkdocstrings/autorefs)
+
+Automatically link across pages in MkDocs.
+
+Why another "automatic cross linking" plugin?
+Because none of the other implementations were meeting our requirements for *mkdocstrings*.
+*mkdocs-autorefs* is actually performant (no HTML re-parsing), compatible with other plugins, and provides an easy-to-use syntax.
+
+- authors: @oprypin and @pawamoy
+- links: [PyPI](https://pypi.org/project/mkdocs-autorefs) | [Github](https://github.com/mkdocstrings/autorefs) | [Docs](https://mkdocstrings.github.io/reference/autorefs/plugin/)
+- installation: `pip install mkdocs-autorefs`
+
 ### [ezlinks](https://github.com/orbikm/mkdocs-ezlinks-plugin)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-ezlinks-plugin"></img>
