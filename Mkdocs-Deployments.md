@@ -195,7 +195,7 @@ Note that Glitch is also involved in changing files.
 ```
 {
   "scripts": {
-    "start": "pip3 install --user mkdocs && mkdocs build && cd build && python3 -m http.server"
+    "start": "pip3 install --user mkdocs && mkdocs build && cd site && python3 -m http.server"
   }
 }
 ```
