@@ -975,8 +975,6 @@ Automatically generates API docs from your Python 3 project.
 
 ### [mkdocstrings](https://github.com/pawamoy/mkdocstrings)
 
-![PyPI - Downloads](https://img.shields.io/pypi/dm/mkdocstrings)
-
 Automatic documentation from sources, for MkDocs.
 
 - Features
