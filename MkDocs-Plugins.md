@@ -975,14 +975,14 @@ Automatically generates API docs from your Python 3 project.
 
 ### [mkdocstrings](https://github.com/pawamoy/mkdocstrings)
 
-<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocstrings">
+![PyPI - Downloads](https://img.shields.io/pypi/dm/mkdocstrings)
 
 Automatic documentation from sources, for MkDocs.
 
 - Features
-  - **Language agnostic:** `mkdocstrings` is written in Python but is language-agnostic. It means you can use it for any language, as long as you implement a [`handler`](https://pawamoy.github.io/mkdocstrings/reference/handlers/__init__/) for it. Currently, we only have a [Python handler](https://pawamoy.github.io/mkdocstrings/reference/handlers/python/).
-  - **Multiple themes support:** each handler can offer multiple themes. Currently, we only offer the [Material theme](https://squidfunk.github.io/mkdocs-material/) for the Python handler.
-  - **Cross-references to other objects:** `mkdocstrings` makes it possible to reference other headings from your Markdown files with the classic Markdown syntax: `[identifier][]` or `[title][identifier]`.
+  - **Language agnostic:** `mkdocstrings` is written in Python but is language-agnostic. It means you can use it for any language, as long as you implement a [`handler`](https://mkdocstrings.github.io/handlers/overview/) for it. Currently, we have a [Python handler](https://mkdocstrings.github.io/handlers/python/) and a [Crystal handler](https://mkdocstrings.github.io/crystal/).
+  - **Multiple themes support:** each handler can offer multiple themes. Currently, we support the [Material theme](https://squidfunk.github.io/mkdocs-material/) and offer basic support for the `mkdocs` and `readthedocs` themes.
+  - **Cross-references to other objects:** `mkdocstrings` makes it possible to reference other headings from your Markdown files with the classic Markdown syntax: `[identifier][]` or `[title][identifier]`. See [autorefs](#autorefs).
   - **Inline injection in Markdown:** instead of generating Markdown files, `mkdocstrings` allows you to inject documentation anywhere in your Markdown contents. The syntax is simple: `::: identifier` followed by a 4-spaces indented YAML configuration block.
   - **...and more!**
 - author: Timothée Mazzucotelli [pawamoy](https://github.com/pawamoy)
