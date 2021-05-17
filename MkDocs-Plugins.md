@@ -1,23 +1,23 @@
 This page contains a list of some 3rd-party MkDocs plugins, organized in the following categories:
 
-[⚙️ Site management](#site-management) \|
-[💬 Internationalization & localization](#internationalization--localization) \|
-[🧭 Navigation & page building](#navigation--page-building) \|
-[🔍 Search & tables of content](#search--tables-of-content) \|
-[🔗 Links & references](#links--references) \|
-[🖌️ HTML processing & CSS styling](#html-processing--css-styling) \|
-[📝 Code execution, variables & templating](#code-execution-variables--templating) \|
-[📁 Reusing content, snippets & includes](#reusing-content-snippets--includes) \|
-[:octocat: Git repos & info](#git-repos--info) \|
-[💻 API documentation building](#api-documentation-building) \|
-[📜 Authoring](#authoring) \|
-[📄 PDF & site conversion](#pdf--site-conversion) \|
-[📖 Blogging](#blogging) \|
-[🌐 Web services](#web-services) \|
-[📚 Citations & bibliography](#citations--bibliography) \|
-[🖼️ Images, Tables, Charts & Graphs](#images-tables-charts--graphs) \|
-[➕ Other](#other) \|
-[✔️ Example & custom plugins](#example--custom-plugins)
+[⚙️ Site management](#site-management)  
+[💬 Internationalization & localization](#internationalization--localization)  
+[🧭 Navigation & page building](#navigation--page-building)  
+[🔍 Search & tables of content](#search--tables-of-content)  
+[🔗 Links & references](#links--references)  
+[🖌️ HTML processing & CSS styling](#html-processing--css-styling)  
+[📝 Code execution, variables & templating](#code-execution-variables--templating)  
+[📁 Reusing content, snippets & includes](#reusing-content-snippets--includes)  
+[:octocat: Git repos & info](#git-repos--info)  
+[💻 API documentation building](#api-documentation-building)  
+[📜 Authoring](#authoring)  
+[📄 PDF & site conversion](#pdf--site-conversion)  
+[📖 Blogging](#blogging)  
+[🌐 Web services](#web-services)  
+[📚 Citations & bibliography](#citations--bibliography)  
+[🖼️ Images, Tables, Charts & Graphs](#images-tables-charts--graphs)  
+[➕ Other](#other)  
+[✔️ Example & custom plugins](#example--custom-plugins)  
 
 - Read about [using plugins](https://www.mkdocs.org/user-guide/configuration/#plugins)
 - If you find a plugin that is not listed here, [contribute to this page](#contributing-to-this-page)
