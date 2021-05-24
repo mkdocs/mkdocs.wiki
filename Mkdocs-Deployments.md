@@ -410,12 +410,59 @@ mkdocs build
 neocities push site
 ```
 
+**.github/workflows/deploy.yaml** (use GitHub Actions):
+There are several other CLIs. Use [neocel](https://github.com/kognise/neocel) as an example
+Neocities official CLI is recommended for Windows.
+
+```
+name: Deploy Website
+on: [push]
+jobs:
+  deploy:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v2
+      - uses: actions/setup-python@v2
+        with:
+          python-version: 3.x
+      - run: pip install -r requirements.txt
+      - run: mkdocs build
+      - uses: actions/setup-node@v2-beta
+        with:
+          node-version: 14
+      - run: npm install -g neocel
+      - run: neocel -d site -t ${{ secrets.NEOCITIES_API_KEY }} -y
+```
+
 ### Surge (surge.sh)
 
 https://surge.sh/
+
+**Direct command**:
 
 ```
 mkdocs build
 surge site
 ```
 
+**.github/workflows/deploy.yaml** (use GitHub Actions):
+
+```
+name: Deploy Website
+on: [push]
+jobs:
+  deploy:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v2
+      - uses: actions/setup-python@v2
+        with:
+          python-version: 3.x
+      - run: pip install -r requirements.txt
+      - run: mkdocs build
+      - uses: actions/setup-node@v2-beta
+        with:
+          node-version: 14
+      - run: npm i -g surge
+      - run: surge site --token ${{ secrets.SURGE_TOKEN }}
+```
