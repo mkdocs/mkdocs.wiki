@@ -15,6 +15,7 @@ This is a collection of tips for you to use MkDocs with web services.
 - [Google App Engine](#google-app-engine)
 - [Netlify](#netlify)
 - [Render (render.com)](#render-rendercom)
+- [Replit (old name: Repl.it)](#replit)
 - [Vercel](#vercel)
 - [Servers that can publish Static Sites](#servers-that-can-publish-static-sites)
   * [Neocities](#neocities)
@@ -307,6 +308,49 @@ Select **Add ＋ - Static Site** and add the following settings:
 
 - Build Command: `mkdocs build`
 - Publish directory: `site`
+
+## Replit
+
+old name: Repl.it  
+https://replit.com/
+
+Supports many languages. Perhaps you would choose "Python".  
+You can also select **Bash** instead. This is useful for listing commands side by side.  
+At a minimum, you need a web server other than MkDocs. Here we use Python http server.
+
+**main.sh** (Bash):  
+This is done in **Run ▶**.
+
+```
+pip3 install --upgrade pip
+pip3 install -r requirements.txt
+mkdocs build
+cd site
+python3 -m http.server
+```
+
+Note the command name for `python3` and `pip3`.
+
+**.replit** (Python)
+
+This is an alternative to `main.sh`.
+```
+run = "mkdocs build && cd site && python3 -m http.server"
+```
+
+**requirements.txt** (Bash)  
+Please include the required pip package. This can be useful if you want to install many packages.
+
+```
+mkdocs
+mkdocs-bootswatch
+mkdocs-minify-plugin
+```
+
+If you select **Python** as the Repl language, you can install it from **Package** in the sidebar instead.
+
+You can also refer to this (Bash):  
+https://replit.com/@balloonvendor/mkdocs-e
 
 ## Vercel
 
