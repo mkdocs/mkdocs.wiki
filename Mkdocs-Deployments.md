@@ -392,7 +392,8 @@ https://github.com/fu-sen/Vercel-MkDocs
 
 ## Servers that can publish Static Sites
 
-In addition to the ones listed here, you can also upload (deploy) the inside of `site/` built with `mkdocs build` to publish the site,\
+In addition to the ones listed here,  
+you can also upload (deploy) the inside of `site/` built with `mkdocs build` to publish the site,  
 The choices are huge!
 
 ### Neocities
@@ -410,8 +411,8 @@ mkdocs build
 neocities push site
 ```
 
-**.github/workflows/deploy.yaml** (use GitHub Actions):
-There are several other CLIs. Use [neocel](https://github.com/kognise/neocel) as an example
+**.github/workflows/deploy.yaml** (use GitHub Actions):  
+There are several other CLIs. Use [neocel](https://github.com/kognise/neocel) as an example  
 Neocities official CLI is recommended for Windows.
 
 ```
