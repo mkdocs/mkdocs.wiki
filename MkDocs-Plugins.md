@@ -199,6 +199,18 @@ Since demonstrations are better than words, check the demo link below!
 - links: [PyPI](https://pypi.org/project/mkdocs-static-i18n/) | [Github](https://github.com/ultrabug/mkdocs-static-i18n) | [Demo](https://ultrabug.github.io/mkdocs-static-i18n/)
 - installation: `pip install mkdocs-static-i18n`
 
+### [mkdocs-mdpo-plugin](https://pypi.org/project/mkdocs-mdpo-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-mdpo-plugin">
+
+*An MkDocs plugin for translate your site to multiple language versions using PO files.*
+
+This plugin is build in top of [mdpo](https://mdpo.readthedocs.io/), allowing to parse a lot range of extensions texts updating PO files directly. Has compatibility with `mkdocs-material` and supports a lot of options to configure the process. You can even [translate codeblocks](https://mdpo.readthedocs.io/en/master/commands.html#code-blocks-extraction), check the demo link below!
+
+- author: [mondeja](https://github.com/mondeja)
+- links: [PyPI](https://pypi.org/project/mkdocs-mdpo-plugin/) | [Github](https://github.com/mondeja/mkdocs-mdpo-plugin) | [Demo](https://mondeja.github.io/mkdocs-mdpo-plugin/)
+- installation: `pip install mkdocs-mdpo-plugin`
+
 ## Navigation & page building
 
 ### [exclude](https://github.com/apenwarr/mkdocs-exclude)
