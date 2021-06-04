@@ -199,7 +199,7 @@ Since demonstrations are better than words, check the demo link below!
 - links: [PyPI](https://pypi.org/project/mkdocs-static-i18n/) | [Github](https://github.com/ultrabug/mkdocs-static-i18n) | [Demo](https://ultrabug.github.io/mkdocs-static-i18n/)
 - installation: `pip install mkdocs-static-i18n`
 
-### [mkdocs-mdpo-plugin](https://pypi.org/project/mkdocs-mdpo-plugin)
+### [mkdocs-mdpo](https://pypi.org/project/mkdocs-mdpo-plugin)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-mdpo-plugin">
 
