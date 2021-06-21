@@ -1100,6 +1100,16 @@ Creates a vim tag file of all markdown files for autocompleting and navigating t
 
 ## PDF & site conversion
 
+### [mkdocs-with-pdf](https://github.com/orzih/mkdocs-with-pdf)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-with-pdf.svg">
+
+This plugin will generate a single PDF file from your MkDocs repository.
+
+- author: [orzih](https://github.com/orzih)
+- links: [Pypi](https://pypi.org/project/mkdocs-with-pdf/) \| [Github](https://github.com/orzih/mkdocs-with-pdf)
+- installation: `pip install mkdocs-with-pdf`
+
 ### [mkpdfs](https://github.com/comwes/mkpdfs-mkdocs-plugin)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkpdfs">
