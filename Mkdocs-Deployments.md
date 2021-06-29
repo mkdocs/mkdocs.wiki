@@ -119,10 +119,12 @@ directory: extract directory
 root: public_html/site
 features:
 - ssl
+- firewall: off
 nginx:
   ssl: enforce
   error_pages:
   - 404 /404.html
+  fastcgi: off
 commands:
 - pip install --user -r requirements.txt
 - mkdocs build
