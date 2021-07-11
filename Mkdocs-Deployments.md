@@ -130,10 +130,6 @@ commands:
 - mkdocs build
 ```
 
-You can clone GitHub project and `mkdocs build` on server:
-
-https://github.com/fu-sen/DOMCloud-MkDocs
-
 ## Firebase Hosting
 
 https://firebase.google.com/docs/hosting
