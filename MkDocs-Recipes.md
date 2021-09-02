@@ -29,7 +29,7 @@ li.toctree-l2 > a:visited {
 
 Then, all the H2/level two "`## Chapter title`" entries will be more clearly identified as actual chapters of your text.
 
-## Dark Theme Syntax Higlighting
+## Dark Theme Syntax Highlighting
 
 Submitted by @grbd in [#821](https://github.com/mkdocs/mkdocs/issues/821).
 
