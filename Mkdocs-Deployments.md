@@ -1,28 +1,6 @@
-There are web services that you can quickly build and deploy with MkDocs.\
-This is a collection of tips for you to use MkDocs with web services.
-
-<!-- Headings H2 are in alphabetical order, Below is a link to that web service -->
-<!-- Include deploy command-only services in "Servers that can publish Static Sites" -->
-
-- [Cloudflare Pages](#cloudflare-pages)
-- [Cloudflare Workers (Workers Site)](#cloudflare-workers-workers-site)
-- [Docker-based web service (Google Cloud Run, Fly.io, etc.)](#docker-based-web-service-google-cloud-run-flyio-etc)
-- [DOM Cloud Hosting](#dom-cloud-hosting)
-- [Firebase Hosting](#firebase-hosting)
-- [GitHub Pages](#github-pages)
-- [GitLab Pages](#gitlab-pages)
-- [Glitch](#glitch)
-- [Google App Engine](#google-app-engine)
-- [Netlify](#netlify)
-- [Render (render.com)](#render-rendercom)
-- [Replit (old name: Repl.it)](#replit)
-- [Vercel](#vercel)
-- [Servers that can publish Static Sites](#servers-that-can-publish-static-sites)
-  * [Neocities](#neocities)
-  * [Surge (surge.sh)](#surge-surgesh)
+There are web services that you can quickly build and deploy with MkDocs.
 
 Do you know of web services that have not been added here? Please add!
-
 
 ## Cloudflare Pages
 
