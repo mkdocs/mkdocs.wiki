@@ -1,15 +1,5 @@
 A collection of user submitted snippets to customize your MkDocs site in various ways. Please add your own.
 
-* [Bold H2s in the menu](#bold-h2-titles-in-the-menu)
-* [Dark Theme Syntax Higlighting](#dark-theme-syntax-higlighting)
-* [Replace JavaScript code highlighting with Pygments](#replace-javascript-code-highlighting-with-pygments)
-* [Add Support for Checkbox Lists](#add-support-for-checkbox-lists)
-* [Associate github page with current mkdoc page](#associate-github-page-with-current-mkdoc-page)
-* [Remove the "Table of Contents" sidebar from the `mkdocs` theme](#remove-the-table-of-contents-sidebar-from-the-mkdocs-theme)
-* [Add Open graph and Twitter Card](#add-open-graph-and-twitter-card)
-* [Add `apple-touch-icon.png`](#add-apple-touch-iconpng)
-* [Lightbox Add-on using `theme_dir`](#lightbox-add-on-using-theme_dir)
-
 ## Bold H2 titles in the menu
 
 Submitted by [@yPhil](https://github.com/yassinphilip).
