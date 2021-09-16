@@ -833,6 +833,16 @@ Allows pages to have user-defined input values.
 - links: [Pypi](https://pypi.org/project/mkdocs-user-defined-values/) | [Github](https://github.com/rahult/mkdocs-user-defined-values) | [Docs](https://github.com/rahult/mkdocs-user-defined-values/blob/master/README.md)
 - installation: `pip install mkdocs-user-defined-values`
 
+### [mkdocs_protobuf](https://github.com/rymurr/mkdocs-protobuf)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs_protobuf">
+
+Insert protobuf messages directly into documetnation
+
+- author: Ryan Murray [rymurr](https://github.com/rymurr)
+- links: [PyPI](https://pypi.org/project/mkdocs_protobuf/) | [Github](https://github.com/rymurr/mkdocs-protobuf) | [Docs](https://github.com/rymurr/mkdocs-protobuf/README.md)
+- installation: `pip install mkdocs_protobuf`
+
 ## Reusing content, snippets & includes
 
 ### [codeinclude](https://github.com/rnorth/mkdocs-codeinclude-plugin)
