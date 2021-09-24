@@ -1240,6 +1240,16 @@ the site.
 - links: [PyPI](https://pypi.org/project/mkdocs-newsletter/) | [Github](https://github.com/lyz-code/mkdocs-newsletter/) | [Docs](https://lyz-code.github.io/mkdocs-newsletter/)
 - installation: `pip install mkdocs-newsletter`
 
+### [mkdocs-blogging-plugin](https://github.com/liang2kl/mkdocs-blogging-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-blogging-plugin">
+
+Generates a blog page listing selected pages by time, with customization support.
+
+- author: Liang Yesheng [liang2kl](https://github.com/liang2kl)
+- links: [PyPI](https://pypi.org/project/mkdocs-blogging-plugin/) | [Github](https://github.com/liang2kl/mkdocs-blogging-plugin)
+- installation: `pip install mkdocs-blogging-plugin`
+
 ----
 
 ## Web services
