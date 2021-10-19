@@ -1146,7 +1146,7 @@ Exports content pages as PDF files. The pdf-export plugin will export all markdo
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-print-site-plugin">
 
-Adds an additional page that combines your entire site, allowing easy exports to PDF and standalone HTML.
+Adds an additional page that combines all pages, allowing easy exports to PDF and standalone HTML.
 
 - author: Tim Vink [timvink](https://github.com/timvink)
 - links: [Pypi](https://pypi.org/project/mkdocs-print-site-plugin/) \| [Github](https://github.com/timvink/mkdocs-print-site-plugin) \| [Docs](https://timvink.github.io/mkdocs-print-site-plugin/)
