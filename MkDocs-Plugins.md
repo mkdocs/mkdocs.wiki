@@ -1329,6 +1329,17 @@ Adds a `{{ read_csv('table.csv') }}` markdown tag to directly insert CSV files i
 - links: [PyPi](https://pypi.org/project/mkdocs-table-reader-plugin/) \| [Github](https://github.com/timvink/mkdocs-table-reader-plugin) \| [Docs](https://github.com/timvink/mkdocs-table-reader-plugin/blob/master/README.md)
 - installation: `pip install mkdocs-table-reader-plugin`
 
+
+### [charts](https://github.com/timvink/mkdocs-charts-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-charts-plugin">
+
+Mkdocs plugin to add charts to your pages.
+
+- author: Tim Vink [timvink](https://github.com/timvink)
+- links: [PyPi](https://pypi.org/project/mkdocs-charts-plugin/) \| [Github](https://github.com/timvink/mkdocs-charts-plugin) \| [Docs](https://timvink.github.io/mkdocs-charts-plugin/)
+- installation: `pip install mkdocs-charts-plugin`
+
 ### [drawio-exporter](https://github.com/LukeCarrier/mkdocs-drawio-exporter)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-drawio-exporter">
