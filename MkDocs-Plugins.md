@@ -431,6 +431,22 @@ This plugin just make a json file that contains meta data “tags”. To display
 - links: [Github](https://github.com/srymh/MkdocsTagPlugin) \| [Docs](https://github.com/srymh/MkdocsTagPlugin/blob/master/README.md) \| [Demo](https://srymh.github.io/mdoctag-demo/)
 - installation: `pip install git+https://github.com/srymh/MkdocsTagPlugin`
 
+### [Search](https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-search/) (for [mkdocs-material](https://squidfunk.github.io/mkdocs-material/))
+
+Material for MkDocs provides its own search plugin, which provides [rich search previews](https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-search/#rich-search-previews) (rendering text and code blocks in search), advanced [separator support with lookahead](https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-search/#tokenizer-lookahead) and allows for the [exclusion of whole pages, sections, and blocks](https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-search/#search-exclusion).
+
+- author: [squidfunk](https://github.com/squidfunk)
+- links: [GitHub](https://github.com/squidfunk/mkdocs-material)
+- installation: see [documentation](https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-search/)
+
+### [Tags](https://squidfunk.github.io/mkdocs-material/setup/setting-up-tags/) (for [mkdocs-material](https://squidfunk.github.io/mkdocs-material))
+
+Material for MkDocs adds first-class support for categorizing pages with tags, which adds the possibility to group related pages and make them discoverable via search and a dedicated tags index. If your documentation is large, tags can help to discover relevant information faster.
+
+- author: [squidfunk](https://github.com/squidfunk)
+- links: [GitHub](https://github.com/squidfunk/mkdocs-material)
+- installation: see [documentation](https://squidfunk.github.io/mkdocs-material/setup/setting-up-tags/)
+
 ## Links & references
 
 ### [Autolink References](https://github.com/theskumar/autolink-references-mkdocs-plugin/)
@@ -1249,6 +1265,14 @@ Generates a blog page listing selected pages by time, with customization support
 - author: Liang Yesheng [liang2kl](https://github.com/liang2kl)
 - links: [PyPI](https://pypi.org/project/mkdocs-blogging-plugin/) | [Github](https://github.com/liang2kl/mkdocs-blogging-plugin)
 - installation: `pip install mkdocs-blogging-plugin`
+
+### [Social cards](https://squidfunk.github.io/mkdocs-material/setup/setting-up-social-cards/) (for [mkdocs-material](https://squidfunk.github.io/mkdocs-material/))
+
+Social cards, also known as social previews, are images that are displayed when a link to your project documentation is shared on social media. Material for MkDocs can generate beautiful social cards automatically, using the colors, fonts, and logo defined in `mkdocs.yml`.
+
+- author: [squidfunk](https://github.com/squidfunk)
+- links: [GitHub](https://github.com/squidfunk/mkdocs-material)
+- installation: see [documentation](https://squidfunk.github.io/mkdocs-material/setup/setting-up-social-cards/)
 
 ----
 
