@@ -1451,6 +1451,14 @@ Integrate your coverage HTML report into your MkDocs site.
 - links: [Pypi](https://pypi.org/project/mkdocs-coverage/) \| [Github](https://github.com/pawamoy/mkdocs-coverage) \| [Docs](https://pawamoy.github.io/mkdocs-coverage)
 - installation: `pip install mkdocs-coverage`
 
+### [mkdocs-spellcheck](https://github.com/pawamoy/mkdocs-spellcheck)
+
+Spell check your pages.
+
+- author: Timothée Mazzucotelli [pawamoy](https://github.com/pawamoy)
+- links: [Pypi](https://pypi.org/project/mkdocs-spellcheck/) \| [Github](https://github.com/pawamoy/mkdocs-spellcheck) \| [Docs](https://pawamoy.github.io/mkdocs-spellcheck)
+- installation: `pip install mkdocs-spellcheck`
+
 ### [webmsx](https://github.com/fmaida/webmsx-mkdocs-plugin)
 
 Replaces custom tags with web players that launch the WebMSX game emulator.
