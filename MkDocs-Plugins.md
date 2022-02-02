@@ -28,7 +28,7 @@ This page contains a list of some 3rd-party MkDocs plugins, organized in the fol
 ## Site management
 
 ### [mkdocs-multirepo-plugin](https://github.com/jdoiro3/mkdocs-multirepo-plugin) 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=jdoiro3&repo=mkdocs-multirepo-plugin)](https://github.com/anuraghazra/github-readme-stats)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=jdoiro3&repo=mkdocs-multirepo-plugin)](https://github.com/jdoiro3/mkdocs-multirepo-plugin)
 
 - author: Joseph Doiron [jdoiro3](https://github.com/jdoiro3)
 - links: [Github](https://github.com/jdoiro3/mkdocs-multirepo-plugin) | [Docs](https://github.com/jdoiro3/mkdocs-multirepo-plugin#readme)
