@@ -30,9 +30,11 @@ This page contains a list of some 3rd-party MkDocs plugins, organized in the fol
 ### [mkdocs-multirepo-plugin](https://github.com/jdoiro3/mkdocs-multirepo-plugin) 
 [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=jdoiro3&repo=mkdocs-multirepo-plugin)](https://github.com/jdoiro3/mkdocs-multirepo-plugin)
 
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-multirepo-plugin?style=plastic">
+
 - author: Joseph Doiron [jdoiro3](https://github.com/jdoiro3)
-- links: [Github](https://github.com/jdoiro3/mkdocs-multirepo-plugin) | [Docs](https://github.com/jdoiro3/mkdocs-multirepo-plugin#readme)
-- installation: `pip install git+https://github.com/jdoiro3/mkdocs-multirepo-plugin`
+- links: [PyPI](https://pypi.org/project/mkdocs-monorepo-plugin/) | [Github](https://github.com/jdoiro3/mkdocs-multirepo-plugin)
+- installation: `pip install mkdocs-multirepo-plugin`
 
 ### [monorepo](https://github.com/spotify/mkdocs-monorepo-plugin)
 
