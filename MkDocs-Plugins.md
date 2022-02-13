@@ -627,6 +627,14 @@ Simplifies internal links. Very simple mkdocs plugin using [John Gruber's relati
 - links: [Github](https://github.com/cmitu/mkdocs-altlink-plugin) | [Docs](https://github.com/cmitu/mkdocs-altlink-plugin/blob/master/README.md)
 - installation: `pip install git+https://github.com/cmitu/mkdocs-altlink-plugin/`
 
+### [mkdocs-alias-plugin](https://github.com/eddyluten/mkdocs-alias-plugin)
+
+Allows linking to your pages using a custom alias, such as `[[my-alias]]`. The syntax of the alias is reminiscent of MediaWiki links, while aliases themselves are defined in the meta section of the Markdown document. This allows for a decoupling of the wiki page from the file system in case you make frequent changes to filenames or your directory structure without having to fix broken links.
+
+- author: Eddy Luten [EddyLuten](https://github.com/EddyLuten)
+- links: [PyPI](https://pypi.org/project/mkdocs-alias-plugin/) | [Github](https://github.com/eddyluten/mkdocs-alias-plugin)
+- installation: `pip install mkdocs-alias-plugin`
+
 ## HTML processing & CSS styling
 
 ### [docstyler](https://github.com/hfagerlund/mkdocs-docstyler-plugin)
