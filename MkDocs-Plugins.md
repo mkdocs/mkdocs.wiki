@@ -378,6 +378,22 @@ Just add a `{nav}` where you want the list to show up.
 - links: [GitHub](https://github.com/Andre601/mkdocs-pagenav-generator)
 - installation: `pip install git+https://github.com/Andre601/mkdocs-pagenav-generator`
 
+### [mkdocs-categories-plugin](https://github.com/eddyluten/mkdocs-categories-plugin)
+
+This plugin allows you to categorize the pages in your wiki. It allows for multiple categories per page and will generate a category index page with links to each page within the category. The title of your page will be used as the link text. It's easy to configure via the meta section of your pages:
+
+```yaml
+---
+categories:
+    - Novels
+    - Fiction
+---
+```
+
+- author: Eddy Luten [EddyLuten](https://github.com/EddyLuten)
+- links: [PyPI](https://pypi.org/project/mkdocs-categories-plugin/) | [Github](https://github.com/EddyLuten/mkdocs-categories-plugin)
+- installation: `pip install mkdocs-categories-plugin`
+
 ## Search & tables of content
 
 ### [search](https://www.mkdocs.org/user-guide/configuration/#plugins)
