@@ -894,6 +894,17 @@ Insert protobuf messages directly into documetnation
 
 ## Reusing content, snippets & includes
 
+### [mkdocs-embed-external-markdown](https://github.com/fire1ce/mkdocs-embed-external-markdown)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-embed-external-markdown">
+
+Allow to inject **section** or all **full markdown** content from a given url.
+The goal is to show different markdown from different sources inside your MkDocs project.
+
+- author: Stas Yakobov [fire1ce](https://github.com/fire1ce)
+- links: [PyPI](https://pypi.org/project/mkdocs-embed-external-markdown) | [Github](https://github.com/fire1ce/mkdocs-embed-external-markdown) | [Docs](https://github.com/fire1ce/mkdocs-embed-external-markdown)
+- installation: `pip install mkdocs-embed-external-markdown`
+
 ### [codeinclude](https://github.com/rnorth/mkdocs-codeinclude-plugin)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-codeinclude-plugin">
