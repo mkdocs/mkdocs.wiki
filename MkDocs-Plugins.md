@@ -24,6 +24,7 @@ This page contains a list of some 3rd-party MkDocs plugins, organized in the fol
 - Read about [using plugins](https://www.mkdocs.org/user-guide/configuration/#plugins)
 - If you find a plugin that is not listed here, [contribute to this page](#contributing-to-this-page)
 - Check [Additional resources](#additional-resources) for more plugins
+- This list is also available as a [best-of list for MkDocs](https://github.com/pawamoy/best-of-mkdocs)
 
 ## Site management
 
