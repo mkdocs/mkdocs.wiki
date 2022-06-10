@@ -1478,6 +1478,18 @@ Kroki provides a unified API with support for BlockDiag (BlockDiag, SeqDiag, Act
 - links: [Kroko](https://kroki.io) | [Pypi](https://pypi.org/project/mkdocs-kroki-plugin/) | [Github](https://github.com/AVATEAM-IT-SYSTEMHAUS/mkdocs-kroki-plugin) | [Docs](https://github.com/AVATEAM-IT-SYSTEMHAUS/mkdocs-kroki-plugin/blob/main/README.md)
 - installation `pip install mkdocs-kroki-plugin`
 
+### [MkDocs GLightbox](https://github.com/Blueswen/mkdocs-glightbox)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-glightbox">
+
+Supports image lightbox with [GLightbox](https://github.com/biati-digital/glightbox).
+
+GLightbox is pure Javascript lightbox library with mobile support.
+
+- author: Blueswen Liu [blueswen](https://github.com/Blueswen)
+- links: [PyPI](https://pypi.org/project/mkdocs-glightbox/) | [Github](https://github.com/Blueswen/mkdocs-glightbox) | [Demo](https://blueswen.github.io/mkdocs-glightbox/)
+- installation: `pip install mkdocs-glightbox`
+
 ## Other
 
 ### [mkdocs-tooltips](https://roipoussiere.frama.io/mkdocs-tooltips/)
