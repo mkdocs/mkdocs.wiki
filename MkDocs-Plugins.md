@@ -1323,6 +1323,16 @@ Social cards, also known as social previews, are images that are displayed when 
 
 ## Web services
 
+### [Swagger UI Tag](https://github.com/blueswen/mkdocs-swagger-ui-tag)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-swagger-ui-tag">
+
+Support for add [Swagger UI](https://github.com/swagger-api/swagger-ui) in page.
+
+- author: Blueswen Liu [blueswen](https://github.com/blueswen)
+- links: [PyPI](https://pypi.org/project/mkdocs-swagger-ui-tag/) | [Github](https://github.com/blueswen/mkdocs-swagger-ui-tag) | [Demo](https://blueswen.github.io/mkdocs-swagger-ui-tag/)
+- installation: `pip install mkdocs-swagger-ui-tag`
+
 ### [swagger](https://github.com/allevo/mkdocs-swagger-plugin)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-swagger-plugin">
@@ -1478,16 +1488,16 @@ Kroki provides a unified API with support for BlockDiag (BlockDiag, SeqDiag, Act
 - links: [Kroko](https://kroki.io) | [Pypi](https://pypi.org/project/mkdocs-kroki-plugin/) | [Github](https://github.com/AVATEAM-IT-SYSTEMHAUS/mkdocs-kroki-plugin) | [Docs](https://github.com/AVATEAM-IT-SYSTEMHAUS/mkdocs-kroki-plugin/blob/main/README.md)
 - installation `pip install mkdocs-kroki-plugin`
 
-### [MkDocs GLightbox](https://github.com/Blueswen/mkdocs-glightbox)
+### [MkDocs GLightbox](https://github.com/blueswen/mkdocs-glightbox)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-glightbox">
 
-Supports image lightbox with [GLightbox](https://github.com/biati-digital/glightbox).
+Support image lightbox with [GLightbox](https://github.com/biati-digital/glightbox).
 
 GLightbox is pure Javascript lightbox library with mobile support.
 
-- author: Blueswen Liu [blueswen](https://github.com/Blueswen)
-- links: [PyPI](https://pypi.org/project/mkdocs-glightbox/) | [Github](https://github.com/Blueswen/mkdocs-glightbox) | [Demo](https://blueswen.github.io/mkdocs-glightbox/)
+- author: Blueswen Liu [blueswen](https://github.com/blueswen)
+- links: [PyPI](https://pypi.org/project/mkdocs-glightbox/) | [Github](https://github.com/blueswen/mkdocs-glightbox) | [Demo](https://blueswen.github.io/mkdocs-glightbox/)
 - installation: `pip install mkdocs-glightbox`
 
 ## Other
