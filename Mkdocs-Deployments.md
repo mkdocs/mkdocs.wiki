@@ -446,3 +446,6 @@ jobs:
       - run: npm i -g surge
       - run: surge site --token ${{ secrets.SURGE_TOKEN }}
 ```
+
+You can also refer to this:\
+https://github.com/fu-sen/Surge-MkDocs
