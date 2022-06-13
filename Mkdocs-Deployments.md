@@ -257,11 +257,14 @@ mkdocs-bootswatch
 mkdocs-minify-plugin
 ```
 
-Build settings:
+Set Basic build settings:
 
+- **Base dirctory:** (none)
 - **Build command:** `mkdocs build`
 - **Publish directory:** `site`
 
+You can also refer to this:\
+https://github.com/fu-sen/Netlify-MkDocs
 
 ## Render (render.com)
 
