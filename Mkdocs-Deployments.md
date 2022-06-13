@@ -82,7 +82,9 @@ mkdocs-minify-plugin
   protocol = "tcp"
 ```
 
-## DOM Cloud Hosting
+## DOM Cloud
+
+(Old name: DOM Cloud Hosting)
 
 https://domcloud.co/
 
