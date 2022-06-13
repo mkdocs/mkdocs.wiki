@@ -411,6 +411,9 @@ jobs:
       - run: neocel -d site -t ${{ secrets.NEOCITIES_API_KEY }} -y
 ```
 
+You can also refer to this:\
+https://github.com/fu-sen/Neocities-MkDocs
+
 ### Surge (surge.sh)
 
 https://surge.sh/
