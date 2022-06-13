@@ -406,7 +406,7 @@ jobs:
       - run: mkdocs build
       - uses: actions/setup-node@v2-beta
         with:
-          node-version: 14
+          node-version: 16
       - run: npm install -g neocel
       - run: neocel -d site -t ${{ secrets.NEOCITIES_API_KEY }} -y
 ```
@@ -439,7 +439,7 @@ jobs:
       - run: mkdocs build
       - uses: actions/setup-node@v2-beta
         with:
-          node-version: 14
+          node-version: 16
       - run: npm i -g surge
       - run: surge site --token ${{ secrets.SURGE_TOKEN }}
 ```
