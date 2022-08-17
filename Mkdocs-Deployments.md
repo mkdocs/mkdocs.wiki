@@ -141,6 +141,11 @@ mkdocs has great commands for publishing on GitHub Pages:
 mkdocs gh-deploy
 ```
 
+You can also use the following GitHub Actions when you want to publish sources such as MkDocs and Markdown:
+
+https://github.com/marketplace/actions/deploy-mkdocs
+https://github.com/mhausenblas/mkdocs-deploy-gh-pages
+
 ## GitLab Pages
 
 https://docs.gitlab.com/ee/user/project/pages/
