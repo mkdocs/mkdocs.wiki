@@ -146,6 +146,51 @@ You can also use the following GitHub Actions when you want to publish sources s
 https://github.com/marketplace/actions/deploy-mkdocs \
 https://github.com/mhausenblas/mkdocs-deploy-gh-pages
 
+Also, if you want to use GitHub Pages via GitHub Actions.
+
+**requirements.txt**:\
+Please include the required pip package
+
+```
+mkdocs
+mkdocs-bootswatch
+mkdocs-minify-plugin
+```
+
+**.github/workflows/pages.yml**:
+
+```
+name: Deploy Website
+on: [push]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v3
+      - uses: actions/setup-python@v2
+        with:
+          python-version: 3.x
+      - run: pip install -r requirements.txt
+      - run: mkdocs build
+      - uses: actions/upload-pages-artifact@v1
+        with:
+          path: 'site'
+      - id: deployment
+        uses: actions/deploy-pages@v1
+```
+
+Set **Pages** in Project's **Settings**.
+
 ## GitLab Pages
 
 https://docs.gitlab.com/ee/user/project/pages/
