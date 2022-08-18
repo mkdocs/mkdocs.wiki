@@ -443,8 +443,7 @@ neocities push site
 ```
 
 **.github/workflows/deploy.yaml** (use GitHub Actions):  
-There are several other CLIs. Use [neocel](https://github.com/kognise/neocel) as an example  
-Neocities official CLI is recommended for Windows.
+There are several other CLIs. Use [neocel](https://github.com/kognise/neocel) as an example
 
 ```
 name: Deploy Website
