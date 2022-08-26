@@ -135,7 +135,7 @@ https://pages.github.com/
 
 https://www.mkdocs.org/user-guide/deploying-your-docs/
 
-mkdocs has great commands for publishing on GitHub Pages:
+mkdocs has great commands for publishing on GitHub Pages (This method leaves the built HTML in the project):
 
 ```
 mkdocs gh-deploy
@@ -190,6 +190,9 @@ jobs:
 ```
 
 Set **Pages** in Project's **Settings**.
+
+You can also refer to this:\
+https://github.com/fu-sen/GitHubPgaes-MkDocs
 
 ## GitLab Pages
 
