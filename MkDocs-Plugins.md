@@ -792,14 +792,14 @@ Generate documentation pages virtually during the build, using a Python scriptin
 - links: [PyPI](https://pypi.org/project/mkdocs-gen-files/) | [GitHub](https://github.com/oprypin/mkdocs-gen-files) | [Docs](https://oprypin.github.io/mkdocs-gen-files/)
 - installation: `pip install mkdocs-gen-files`
 
-### [mkdocs-markmap](https://github.com/neatc0der/mkdocs-markmap)
+### [mkdocs-markmap](https://github.com/markmap/mkdocs-markmap)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-markmap">
 
 Introduce mindmaps to your documents by either inline markdown conversion or separate file inclusion.
 
 - author: [neatc0der](https://github.com/neatc0der)
-- links: [PyPI](https://pypi.org/project/mkdocs-markmap/) | [GitHub](https://github.com/neatc0der/mkdocs-markmap)
+- links: [PyPI](https://pypi.org/project/mkdocs-markmap/) | [GitHub](https://github.com/markmao/mkdocs-markmap)
 - installation: `pip install mkdocs-markmap`
 
 ### [nbconvert](https://pypi.org/project/mkdocs-nbconvert/) (tanbro)
