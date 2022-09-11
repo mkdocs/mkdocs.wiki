@@ -51,7 +51,7 @@ wrangler publish
 - Google Cloud Run: https://cloud.google.com/run
 - Fly (fly.io): https://fly.io/
 
-[Railway](#raileay) is a member of these, but exists separately.
+[Railway](#railway-railwayapp) is a member of these, but exists separately.
 
 [Caddy](https://caddyserver.com/) is adopted as the Web server on the assumption that the Web will be open to the public.\
 **You should not use `mkdocs serve` for public release!**
