@@ -51,6 +51,8 @@ wrangler publish
 - Google Cloud Run: https://cloud.google.com/run
 - Fly (fly.io): https://fly.io/
 
+[Railway](#raileay) is a member of these, but exists separately.
+
 [Caddy](https://caddyserver.com/) is adopted as the Web server on the assumption that the Web will be open to the public.\
 **You should not use `mkdocs serve` for public release!**
 
@@ -320,6 +322,48 @@ Set Basic build settings:
 
 You can also refer to this:\
 https://github.com/fu-sen/Netlify-MkDocs
+
+## Railway (railway.app)
+
+https://railway.app/
+
+Railway can use `Dockerfile`. But this port number is obtained with the environment variable `$PORT`.
+
+[Caddy](https://caddyserver.com/) is adopted as the Web server on the assumption that the Web will be open to the public.\
+**You should not use `mkdocs serve` for public release!**
+
+**Dockerfile**:
+```
+FROM python:3-slim as mkdocs
+COPY . .
+RUN pip install --no-cache-dir -r requirements.txt
+RUN mkdocs build
+FROM caddy:alpine
+COPY --from=mkdocs ./site/ /usr/share/caddy/
+#COPY ./Caddyfile /etc/caddy/Caddyfile
+```
+
+**Caddyfile**:\
+Add as necessary.
+
+```
+:{$PORT}
+
+root * /usr/share/caddy
+file_server
+```
+
+**requirements.txt**:\
+Please include the required pip package
+
+```
+mkdocs
+mkdocs-bootswatch
+mkdocs-minify-plugin
+```
+
+You can also refer to this:\
+https://github.com/fu-sen/Railway-MkDocs
 
 ## Render (render.com)
 
