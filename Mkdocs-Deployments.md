@@ -46,11 +46,14 @@ mkdocs build
 wrangler publish
 ```
 
-## Docker-based web service (Google Cloud Run, Fly.io, etc.)
+## Docker-based web service
 
 - Google Cloud Run: https://cloud.google.com/run
 - Fly (fly.io): https://fly.io/
+- Dokku: https://dokku.com/
+- CapRover: https://caprover.com/
 
+Other Docker-based PaaS can be used.\
 [Railway](#railway-railwayapp) is a member of these, but exists separately.
 
 [Caddy](https://caddyserver.com/) is adopted as the Web server on the assumption that the Web will be open to the public.\
@@ -82,6 +85,15 @@ mkdocs-minify-plugin
 [[services]]
   internal_port = 80
   protocol = "tcp"
+```
+
+**captain-definition** (CapRover only):
+
+```
+{
+  "schemaVersion": 2,
+  "dockerfilePath": "./Dockerfile"
+}
 ```
 
 ## DOM Cloud
@@ -364,6 +376,8 @@ mkdocs-minify-plugin
 
 You can also refer to this:\
 https://github.com/fu-sen/Railway-MkDocs
+
+You can use the [Docker-based web service](#docker-based-web-service) method on Railway as well, but the first deploy will show an application error because the `PORT` variable needs to be set. It will be displayed by deploying again after setting `PORT`.
 
 ## Render (render.com)
 
