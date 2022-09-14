@@ -352,17 +352,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 RUN mkdocs build
 FROM caddy:alpine
 COPY --from=mkdocs ./site/ /usr/share/caddy/
-#COPY ./Caddyfile /etc/caddy/Caddyfile
-```
-
-**Caddyfile**:\
-Add as necessary.
-
-```
-:{$PORT}
-
-root * /usr/share/caddy
-file_server
+RUN sed -i 's/:80/:{$PORT}/' /etc/caddy/Caddyfile
 ```
 
 **requirements.txt**:\
