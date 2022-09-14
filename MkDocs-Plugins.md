@@ -628,6 +628,8 @@ Validates URLs in rendered HTML files.
 
 ### [tooltipster-links](https://pypi.org/project/mkdocs-tooltipster-links-plugin/)
 
+**Not functional with current release of Mkdocs**
+
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-tooltipster-links-plugin">
 
 Adds tooltips to preview the content of page links using tooltipster.
@@ -974,7 +976,7 @@ Update or override configuration entries based on the current Git branch. Compat
 - links: [Github](https://github.com/effigies/mkdocs-branchcustomization-plugin) \| [Docs](https://github.com/effigies/mkdocs-branchcustomization-plugin/blob/master/README.md)
 - installation: `pip install git+https://github.com/effigies/mkdocs-branchcustomization-plugin`
 
-### [git-revision-date-localized](https://github.com/timvink/mkdocs-git-revision-date-localized-plugin)
+### [git-revision-date-localized](https://img.shields.io/pypi/dm/mkdocs-git-revision-date-localized-plugin)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-git-revision-date-localized-plugin">
 
