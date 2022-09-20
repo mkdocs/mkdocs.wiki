@@ -966,6 +966,14 @@ Generate meta descriptions for your pages using the first paragraph of each page
 - links: [PyPI](https://pypi.org/project/mkdocs-meta-descriptions-plugin/) | [GitHub](https://github.com/prcr/mkdocs-meta-descriptions-plugin) | [Docs](https://github.com/prcr/mkdocs-meta-descriptions-plugin#readme) | [Demo](https://github.com/codacy/docs)
 - installation: `pip install mkdocs-meta-descriptions-plugin`
 
+### [mkdocs-version-annotations](https://github.com/glennmatthews/mkdocs-version-annotations)
+
+A few simple macros to make it quicker and easier to add self-consistent annotations to your documentation about differences between project versions.
+
+- author: Glenn Matthews [glennmatthews](https://github.com/glennmatthews)
+- links: [PyPI](https://pypi.org/project/mkdocs-version-annotations/) | [Github](https://github.com/glennmatthews/mkdocs-version-annotations) | [Docs](https://github.com/glennmatthews/mkdocs-version-annotations)
+- installation: `pip install mkdocs-version-annotations`
+
 ## Git repos & info
 
 ### [branchcustomization](https://github.com/effigies/mkdocs-branchcustomization-plugin)
