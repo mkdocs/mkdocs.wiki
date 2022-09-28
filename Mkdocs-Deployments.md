@@ -327,6 +327,13 @@ mkdocs-bootswatch
 mkdocs-minify-plugin
 ```
 
+**runtime.txt**:
+Netlify Docs don't describe this file, but it's required to build with the latest MkDocs.
+
+```
+3.8
+```
+
 Set Basic build settings:
 
 - **Base dirctory:** (none)
