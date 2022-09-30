@@ -75,6 +75,18 @@ Instead, multirepo adds the MkDocs projects as Git submodules, builds them indiv
 - links: [PyPI](https://pypi.org/project/mkdocs-multirepo/) \| [GitHub](https://github.com/wilhelmer/mkdocs-multirepo) \| [Docs](https://github.com/wilhelmer/mkdocs-multirepo/blob/master/README.md) \| [Demo](https://github.com/wilhelmer/mkdocs-multirepo/tree/master/mkdocs_multirepo/demo)
 - installation: `pip install mkdocs-multirepo`
 
+### [mkdocs-yamp](https://github.com/boozallen/mkdocs-yamp-plugin) 
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-yamp?style=plastic">
+
+Yet Another Multirepo Plugin is another take on how to aggregate content from multiple source code repositories.
+
+Through `mkdocs-yamp`, users can define a list of repositories that are cloned into a local directory within the docs directory, allowing them to reference markdown files in arbitrary locations within the navigational page tree.
+
+- author: Steven Terrana [steven-terrana](https://github.com/steven-terrana)
+- links: [PyPI](https://pypi.org/project/mkdocs-yamp/) | [Github](https://github.com/boozallen/mkdocs-yamp-plugin)
+- installation: `pip install mkdocs-yamp`
+
 ### [subsite](https://github.com/inuits/mkdocs-subsite)
 
 Lets you integrate standalone MkDocs git submodules into a main repo.
@@ -92,6 +104,8 @@ Allows to merge mkdocs documentations dynamically
 - author: [experimaestro](https://github.com/experimaestro)
 - links: [GitHub](https://github.com/experimaestro/mkdocs-multiple) \| [Docs](https://github.com/experimaestro/mkdocs-multiple/blob/master/README.md)
 - installation: `pip install mkdocs-multiple`
+
+
 
 ### [simple](https://github.com/athackst/mkdocs-simple-plugin) (mkdocs-simple-plugin)
 
