@@ -909,6 +909,16 @@ Insert protobuf messages directly into documetnation
 - links: [PyPI](https://pypi.org/project/mkdocs_protobuf/) | [Github](https://github.com/rymurr/mkdocs-protobuf) | [Docs](https://github.com/rymurr/mkdocs-protobuf/README.md)
 - installation: `pip install mkdocs_protobuf`
 
+### [mkjsfiddle](https://github.com/stadiamaps/mkjsfiddle)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkjsfiddle">
+
+Enhance code fences with an "Edit in JSFiddle" button.
+
+- author: Stadia Maps [stadiamaps](https://github.com/stadiamaps)
+- links: [PyPI](https://pypi.org/project/mkjsfiddle/) | [Github](https://github.com/stadiamaps/mkjsfiddle)
+- installation: `pip install mkjsfiddle`
+
 ## Reusing content, snippets & includes
 
 ### [mkdocs-embed-external-markdown](https://github.com/fire1ce/mkdocs-embed-external-markdown)
