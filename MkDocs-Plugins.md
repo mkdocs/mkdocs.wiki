@@ -1609,6 +1609,15 @@ Provides a mechanism to indicate, in Markdown, the desire for PDF files and YouT
 - links: [PyPI](https://pypi.org/project/mkdocs-thumbnails/) | [Github](https://github.com/normanlorrain/mkdocs-thumbnails) | [Docs](https://github.com/normanlorrain/mkdocs-thumbnails#readme)
 - installation: `pip install mkdocs-thumbnails`
 
+### [badges](https://github.com/six-two/mkdocs-badges)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-badges">
+
+Add badges to your pages.
+
+- author: [six-two](https://github.com/six-two)
+- links: [PyPI](https://pypi.org/project/mkdocs-badges/) | [Github](https://github.com/six-two/mkdocs-badges) | [Docs](https://mkdocs-badges.six-two.dev/)
+- installation: `pip install mkdocs-badges`
 
 ## Example & custom plugins
 
