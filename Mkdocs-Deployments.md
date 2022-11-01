@@ -340,9 +340,6 @@ Set Basic build settings:
 - **Build command:** `mkdocs build`
 - **Publish directory:** `site`
 
-You can also refer to this:\
-https://github.com/fu-sen/Netlify-MkDocs
-
 ## Railway (railway.app)
 
 https://railway.app/
