@@ -91,3 +91,9 @@ No screenshot available
 
 [ivory-image]: https://raw.githubusercontent.com/daizutabi/mkdocs-ivory/master/ivory.png
 [ivory-link]: https://github.com/daizutabi/mkdocs-ivory
+
+## [Lantana][lantana-link] ![](https://shields.io/pypi/dm/lantana)
+[![Lantana][lantana-image]][lantana-link]
+
+[lantana-image]: https://raw.githubusercontent.com/WSOFT-Project/lantana/master/screenshot.png
+[lantana-link]: https://github.com/WSOFT-Project/lantana
