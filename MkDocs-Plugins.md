@@ -682,7 +682,7 @@ Adds persistent, preferred and/or alternate stylesheet links to custom MkDocs th
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-add-teaser">
 
-Adds a custom CSS class to the first paragraph after the first heading 1 in all pages of your project. This is useful if the first paragraph of your pages always contains information that should stand out from the rest of the text, e.g., that should be printed in bold.
+Customizes the first paragraph of your pages and uses it as the page's meta description. This is useful if the first paragraph of your pages a) contains information that should stand out from the rest of the text, e.g., should be printed in bold ("teaser" text), b) should appear as the page description in search engines (for SEO).
 
 - author: Lars Wilhelmer [wilhelmer](https://github.com/wilhelmer)
 - links: [Github](https://github.com/wilhelmer/mkdocs-add-teaser)
