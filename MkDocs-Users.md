@@ -5,7 +5,7 @@ A collection of projects using MkDocs. Please add more!
 ## Projects using MkDocs
 
 - [Agorakit](https://agorakit.org/) - Agorakit is an organization tool for people. ([docs](http://docs.agorakit.org/))
-- [angular-gantt](https://github.com/angular-gantt/angular-gantt) - Gantt chart component for AngularJS
+- [angular-gantt](https://www.angular-gantt.com/) - Gantt chart component for AngularJS
 - [Annie](https://github.com/annieapp/annie) - Open source, privacy-focused analytics program
 - [aria2p](https://pawamoy.github.io/aria2p) - Command-line tool and library to interact with an aria2c daemon process with JSON-RPC.
 - [Awesome Home Assistant](https://www.awesome-ha.com) - A curated list of amazingly awesome Home Assistant resources.
