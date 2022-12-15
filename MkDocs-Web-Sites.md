@@ -1,4 +1,4 @@
-# Mkdocs Users
+# MkDocs Web Sites
 
 A collection of projects using MkDocs. Please add more!
 
