@@ -540,6 +540,20 @@ with a variety of features:
 - links: [Github](https://github.com/orbikm/mkdocs-ezlinks-plugin)
 - installation: `pip install mkdocs-ezlinks-plugin`
 
+### [unused-files](https://github.com/wilhelmer/mkdocs-unused-files)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-unused-files">
+
+Find unused (orphaned) files in your project.
+
+This is useful, e.g., if your project contains a lot of image files and you lost track which images are still in use.
+
+A file is considered "used" when it is referenced in at least one Markdown file of your project, either as an image or as a hyperlink reference.
+
+- author: [wilhelmer](https://github.com/wilhelmer)
+- links: [PyPI](https://pypi.org/project/mkdocs-unused-files/) \| [GitHub](https://github.com/wilhelmer/mkdocs-unused-files) \| [Docs](https://github.com/wilhelmer/mkdocs-unused-files/blob/master/README.md)
+- installation: `pip install mkdocs-unused-files`
+
 ### [gitlab](https://gitlab.inria.fr/vidjil/mkdocs-gitlab-plugin/) 
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-gitlab-plugin">
