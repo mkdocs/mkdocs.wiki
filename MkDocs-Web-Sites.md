@@ -29,6 +29,7 @@ intuitive gameplay to produce an immersive gaming experience.
 - [Kodular Docs](https://docs.kodular.io) - Documentation for Kodular Creator, a zero-coding Android app builder
 - [Lorian](https://github.com/lorian-bot/docs) - A Discord bot for Python
 - [Mechanická matematika](http://user.mendelu.cz/marik/mechmat/index-en/) - Documentation about mechanical calculators.
+- [MkDocs](https://www.mkdocs.org/) - Project documentation with Markdown..
 - [mkdocstrings](https://pawamoy.github.io/mkdocstrings) - Automatic documentation from sources, for MkDocs.
 - [Nbt Crafting](https://mcwiki.siphalor.de/nbt-crafting/v2/) - A Minecraft mod extending the definition files for the crafting system
 - [Nebula Container Orchestrator](http://nebula.readthedocs.io/en/latest/) - A Docker orchestration tool designed to manage massive scale distributed clusters
