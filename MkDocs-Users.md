@@ -45,6 +45,7 @@ intuitive gameplay to produce an immersive gaming experience
 - [PyOpenD6](https://hexgear.gitlab.io/pyopendsix) - Restful Python API based on OpenD6
 - [pyspider](https://github.com/binux/pyspider) - A Powerful Spider(Web Crawler) System in Python
 - [pytkdocs](https://pawamoy.github.io/pytkdocs) - Load Python objects documentation
+- [Privacy Guides](https://privacyguides.org/) - Information for protecting your data security and privacy ([repo](https://github.com/privacyguides/privacyguides.org))
 - [Roxbot](https://github.com/Roxxers/roxbot) - A multipurpose modular Discord bot for Python
 - [Ruby Cheatsheet](https://noraj.gitlab.io/ruby-cheatsheet/) - nice Ruby cheat sheet
 - [SUMO Documentation](https://sumo.dlr.de/docs/) - the User Documentation for the Eclipse SUMO traffic simulation package
