@@ -17,6 +17,7 @@ A collection of projects using MkDocs. Please add more!
 - [code.kx.com](http://code.kx.com) – kdb+ and q documentation for [Kx Systems, Inc.](https://kx.com) 
 - [Django REST Framework](http://www.django-rest-framework.org/) - powerful and flexible toolkit that makes it easy to build Web APIs
 - [Drush](https://www.drush.org/) - a command-line shell and scripting interface for Drupal ([repo](https://github.com/drush-ops/drush/))
+- [ElectionGuard](https://www.electionguard.vote/) - Open source voting software development kit ([repo](https://github.com/microsoft/electionguard))
 - [failprint](https://pawamoy.github.io/failprint) - Run a command, print its output only if it fails
 - [FastAPI](https://fastapi.tiangolo.com/) - FastAPI framework, high performance, easy to learn, fast to code, ready for production
 - [git-changelog](https://pawamoy.github.io/git-changelog) - Automatic Changelog generator using Jinja2 templates
