@@ -35,6 +35,7 @@ intuitive gameplay to produce an immersive gaming experience
 - [Nbt Crafting](https://mcwiki.siphalor.de/nbt-crafting/v2/) - A Minecraft mod extending the definition files for the crafting system
 - [Nebula Container Orchestrator](http://nebula.readthedocs.io/en/latest/) - A Docker orchestration tool designed to manage massive scale distributed clusters
 - [netmq](https://github.com/zeromq/netmq) - C# implementation of ZeroMQ for .NET
+- [NN Template](https://grok-ai.github.io/nn-template/) - Generic template to bootstrap your PyTorch project ([repo](https://github.com/grok-ai/nn-template))
 - [OpenFLUID community](https://community.openfluid-project.org/) - Community docs for the [OpenFLUID modelling platform](https://www.openfluid-project.org/) for landscapes and environment systems
 - [osquery](https://github.com/facebook/osquery) - SQL based operating system instrumentation by Facebook
 - [Penetration Testing Guide](https://oxr463.github.io/pentesting-guide) - OWASP-based Web Application Security Testing Guide
