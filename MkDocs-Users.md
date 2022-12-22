@@ -14,8 +14,9 @@ A collection of projects using MkDocs. Please add more!
 - [CiviCRM](https://docs.civicrm.org) - An open source CRM written in PHP aimed at the needs of non-profit and civic organisations. Uses a [custom Symfony application](https://lab.civicrm.org/documentation/docs-publisher) to build various MkDocs "books" including language variant support and a webhook system for automated publishing
 - [Cookiecutter-pypackage](https://zillionare.github.io/cookiecutter-pypackage/) - Cookiecutter is a wizard tool to generate project skeleton. Projects created by template https://github.com/zillionare/cookiecutter-pypackage/ will have mkdocs documentation system
 - [CortexPlatform](https://docs.cortex-ag.com/en/) - A database platform (CortexPlatform) with a multi-model database (CortexDB) and standard web application to develop applications, use for big data and small data and agile database management. Also available: a free version for trial and non-commercial usage [website](https://www.cortex-ag.com/en/)
-- [code.kx.com](http://code.kx.com) – kdb+ and q documentation for [Kx Systems, Inc.](https://kx.com) 
+- [code.kx.com](http://code.kx.com) – kdb+ and q documentation for [Kx Systems, Inc.](https://kx.com)
 - [Django REST Framework](http://www.django-rest-framework.org/) - powerful and flexible toolkit that makes it easy to build Web APIs
+- [doc2dash](https://doc2dash.readthedocs.io/) - Extensible Documentation Set (docset) generator for APIs in Dash.app-compatible API browsers ([repo](https://github.com/hynek/doc2dash))
 - [Drush](https://www.drush.org/) - a command-line shell and scripting interface for Drupal ([repo](https://github.com/drush-ops/drush/))
 - [ElectionGuard](https://www.electionguard.vote/) - Open source voting software development kit ([repo](https://github.com/microsoft/electionguard))
 - [failprint](https://pawamoy.github.io/failprint) - Run a command, print its output only if it fails
