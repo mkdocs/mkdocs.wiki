@@ -40,6 +40,7 @@ intuitive gameplay to produce an immersive gaming experience
 - [Pinax](https://github.com/pinax/pinax) - a Django-based platform for rapidly developing websites
 - [Poetry](https://python-poetry.org/) - Python dependency management and packaging made easy
 - [Pokédex API](https://pokedevs.bastionbot.org/) - A updated & full-featured Pokédex API, based on the Pokémon series, to feed all your Pokémon needs
+- [Portray](https://timothycrosley.github.io/portray/) - Combines pdocs and MkDocs to quickly create documentation ([repo](https://github.com/privacyguides/privacyguides.org))
 - [PRoot Development Blog](https://proot-me.github.io/blog) - A blog for tracking the development of PRoot/CARE
 - [pydantic](https://pydantic-docs.helpmanual.io/) - Data parsing and validation using Python type hints
 - [PyOpenD6](https://hexgear.gitlab.io/pyopendsix) - Restful Python API based on OpenD6
