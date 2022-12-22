@@ -50,6 +50,7 @@ intuitive gameplay to produce an immersive gaming experience
 - [PyOpenD6](https://hexgear.gitlab.io/pyopendsix) - Restful Python API based on OpenD6
 - [pyspider](https://github.com/binux/pyspider) - A Powerful Spider(Web Crawler) System in Python
 - [pytkdocs](https://pawamoy.github.io/pytkdocs) - Load Python objects documentation
+- [python-blueprint](https://johnthagen.github.io/python-blueprint/) - Example Python project that demonstrates how to create a Python package using the latest Python testing, linting, and type checking tooling ([repo](https://github.com/johnthagen/python-blueprint))
 - [Privacy Guides](https://privacyguides.org/) - Information for protecting your data security and privacy ([repo](https://github.com/privacyguides/privacyguides.org))
 - [Roxbot](https://github.com/Roxxers/roxbot) - A multipurpose modular Discord bot for Python
 - [Ruby Cheatsheet](https://noraj.gitlab.io/ruby-cheatsheet/) - nice Ruby cheat sheet
