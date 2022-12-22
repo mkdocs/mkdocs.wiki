@@ -46,6 +46,7 @@ intuitive gameplay to produce an immersive gaming experience
 - [Portray](https://timothycrosley.github.io/portray/) - Combines pdocs and MkDocs to quickly create documentation  ([repo](https://github.com/timothycrosley/portray))
 - [PRoot Development Blog](https://proot-me.github.io/blog) - A blog for tracking the development of PRoot/CARE
 - [pydantic](https://pydantic-docs.helpmanual.io/) - Data parsing and validation using Python type hints
+- [Pydoc Markdown](https://niklasrosenstein.github.io/pydoc-markdown/) - Tool to create Python API documentation in Markdown format ([repo](https://github.com/NiklasRosenstein/pydoc-markdown))
 - [PyOpenD6](https://hexgear.gitlab.io/pyopendsix) - Restful Python API based on OpenD6
 - [pyspider](https://github.com/binux/pyspider) - A Powerful Spider(Web Crawler) System in Python
 - [pytkdocs](https://pawamoy.github.io/pytkdocs) - Load Python objects documentation
