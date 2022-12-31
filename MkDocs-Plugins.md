@@ -471,6 +471,17 @@ This plugin just make a json file that contains meta data “tags”. To display
 - links: [Github](https://github.com/srymh/MkdocsTagPlugin) \| [Docs](https://github.com/srymh/MkdocsTagPlugin/blob/master/README.md) \| [Demo](https://srymh.github.io/mdoctag-demo/)
 - installation: `pip install git+https://github.com/srymh/MkdocsTagPlugin`
 
+### [autotag](https://github.com/six-two/mkdocs-auto-tag-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-auto-tag-plugin">
+
+Automatically add tags to certain pages based on their path or filename.
+You will still need to use another tag plugin (such as `mkdocs-material`) for actually managing/displaying the tags.
+
+- author: [six-two](https://github.com/six-two)
+- links: [PyPI](https://pypi.org/project/mkdocs-auto-tag-plugin/) | [Github](https://github.com/six-two/mkdocs-auto-tag-plugin) | [Docs](https://mkdocs-auto-tag-plugin.six-two.dev/)
+- installation: `pip install mkdocs-auto-tag-plugin`
+
 ### [Search](https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-search/) (for [mkdocs-material](https://squidfunk.github.io/mkdocs-material/))
 
 Material for MkDocs provides its own search plugin, which provides [rich search previews](https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-search/#rich-search-previews) (rendering text and code blocks in search), advanced [separator support with lookahead](https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-search/#tokenizer-lookahead) and allows for the [exclusion of whole pages, sections, and blocks](https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-search/#search-exclusion).
