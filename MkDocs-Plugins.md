@@ -1633,6 +1633,16 @@ Add badges to your pages.
 - links: [PyPI](https://pypi.org/project/mkdocs-badges/) | [Github](https://github.com/six-two/mkdocs-badges) | [Docs](https://mkdocs-badges.six-two.dev/)
 - installation: `pip install mkdocs-badges`
 
+### [placeholder](https://github.com/six-two/mkdocs-placeholder-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-placeholder-plugin">
+
+Add placeholders to your pages, that can dynamically be replaced with values supplied by the site's visitors.
+
+- author: [six-two](https://github.com/six-two)
+- links: [PyPI](https://pypi.org/project/mkdocs-placeholder-plugin/) | [Github](https://github.com/six-two/mkdocs-placeholder-plugin) | [Docs](https://mkdocs-placeholder-plugin.six-two.dev/)
+- installation: `pip install mkdocs-placeholder-plugin`
+
 ## Example & custom plugins
 
 These plugins don’t offer obvious out-of-the-box functionality but may contain useful code that can be adapted for your purposes.
