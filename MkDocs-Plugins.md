@@ -1559,6 +1559,16 @@ GLightbox is pure Javascript lightbox library with mobile support.
 - links: [PyPI](https://pypi.org/project/mkdocs-glightbox/) | [Github](https://github.com/blueswen/mkdocs-glightbox) | [Demo](https://blueswen.github.io/mkdocs-glightbox/)
 - installation: `pip install mkdocs-glightbox`
 
+### [plotly charts](https://github.com/haoda-li/mkdocs-plotly-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-plotly-plugin">
+
+Mkdocs plugin to embed plotly charts to your pages using the plotly JSON export.
+
+- author: Haoda Li [haoda-li](https://github.com/haoda-li)
+- links: [PyPi](https://pypi.org/project/mkdocs-plotly-plugin/) \| [Github](https://github.com/haoda-li/mkdocs-plotly-plugin) \| [Docs](https://haoda-li.github.io/mkdocs-plotly-plugin/)
+- installation: `pip install mkdocs-plotly-plugin`
+
 ## Other
 
 ### [mkdocs-tooltips](https://roipoussiere.frama.io/mkdocs-tooltips/)
