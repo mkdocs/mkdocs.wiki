@@ -97,3 +97,6 @@ No screenshot available
 
 [lantana-image]: https://raw.githubusercontent.com/WSOFT-Project/lantana/master/screenshot.png
 [lantana-link]: https://github.com/WSOFT-Project/lantana
+
+## [Simple Blog](https://github.com/FernandoCelmer/mkdocs-simple-blog) ![](https://img.shields.io/pypi/dm/mkdocs-simple-blog)
+![simple-blog-image](https://raw.githubusercontent.com/FernandoCelmer/mkdocs-simple-blog/master/docs/assets/simple-blog.png)
