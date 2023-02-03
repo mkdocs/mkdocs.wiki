@@ -100,3 +100,9 @@ No screenshot available
 
 ## [Simple Blog](https://github.com/FernandoCelmer/mkdocs-simple-blog) ![](https://img.shields.io/pypi/dm/mkdocs-simple-blog)
 ![simple-blog-image](https://raw.githubusercontent.com/FernandoCelmer/mkdocs-simple-blog/master/docs/assets/simple-blog.png)
+
+## [Terminal for MkDocs][terminal-link] ![](https://img.shields.io/pypi/dm/mkdocs-terminal)
+[![MkDocs Terminal][terminal-image]][terminal-link]
+
+[terminal-image]: https://raw.githubusercontent.com/ntno/mkdocs-terminal/main/mkdocs-terminal.png
+[terminal-link]: https://github.com/ntno/mkdocs-terminal
