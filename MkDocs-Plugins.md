@@ -693,6 +693,14 @@ Allows linking to your pages using a custom alias, such as `[[my-alias]]`. The s
 - links: [PyPI](https://pypi.org/project/mkdocs-alias-plugin/) | [Github](https://github.com/eddyluten/mkdocs-alias-plugin)
 - installation: `pip install mkdocs-alias-plugin`
 
+### [link-marker](https://github.com/timmeinerzhagen/mkdocs-link-marker)
+
+Add an icon behind links that refer to external pages or include a mailto reference. This gives an indicator for what type of link you are currently looking at.
+
+- author: Tim Jonas Meinerzhagen [timmeinerzhagen](https://github.com/timmeinerzhagen)
+- links: [PyPI](https://pypi.org/project/mkdocs-link-marker/) | [Github](https://github.com/timmeinerzhagen/mkdocs-link-marker)
+- installation: `pip install mkdocs-link-marker`
+
 ## HTML processing & CSS styling
 
 ### [docstyler](https://github.com/hfagerlund/mkdocs-docstyler-plugin)
@@ -943,6 +951,14 @@ Enhance code fences with an "Edit in JSFiddle" button.
 - author: Stadia Maps [stadiamaps](https://github.com/stadiamaps)
 - links: [PyPI](https://pypi.org/project/mkjsfiddle/) | [Github](https://github.com/stadiamaps/mkjsfiddle)
 - installation: `pip install mkjsfiddle`
+
+### [meta-manager](https://github.com/timmeinerzhagen/mkdocs-meta-manager)
+
+Add page meta tags to an entire folder using an `meta.yml` file. Meta tags are applied recuresively to all subfolders. Meta tags can be used with page templates to dynamically customize page content e.g. adding a header to all files in a specific folder.
+
+- author: Tim Jonas Meinerzhagen [timmeinerzhagen](https://github.com/timmeinerzhagen)
+- links: [PyPI](https://pypi.org/project/mkdocs-meta-manager/) | [Github](https://github.com/timmeinerzhagen/mkdocs-meta-manager)
+- installation: `pip install mkdocs-meta-manager`
 
 ## Reusing content, snippets & includes
 
