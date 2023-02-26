@@ -1473,6 +1473,16 @@ into
 - links: [Github](https://github.com/stuebersystems/mkdocs-img2fig-plugin) \| [Docs](https://github.com/stuebersystems/mkdocs-img2fig-plugin/blob/develop/README.md)
 - installation: `pip install git+https://github.com/stuebersystems/mkdocs-img2fig-plugin`
 
+### [import-statement](https://github.com/Rj40x40/mkdocs-import-statement-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-import-statement-plugin">
+
+Support `@import "file"` statement to directly insert a jpg/gif/png file as image, and a csv file as a table.
+
+- author: Rj40x40 [Rj40x40](https://github.com/Rj40x40)
+- links: [PyPI](https://pypi.org/project/mkdocs-import-statement-plugin/) | [Github](https://github.com/Rj40x40/mkdocs-import-statement-plugin) | [Docs](https://github.com/Rj40x40/mkdocs-import-statement-plugin/blob/main/README.md)
+- installation: `pip install mkdocs-import-statement-plugin`
+
 ### [table-reader](https://github.com/timvink/mkdocs-table-reader-plugin)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-table-reader-plugin">
