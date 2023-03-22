@@ -106,3 +106,6 @@ No screenshot available
 
 [terminal-image]: https://raw.githubusercontent.com/ntno/mkdocs-terminal/main/mkdocs-terminal.png
 [terminal-link]: https://github.com/ntno/mkdocs-terminal
+
+## [Dracula Theme](https://github.com/dracula/mkdocs)
+![mkdocs-dracula-theme-image](https://raw.githubusercontent.com/dracula/mkdocs/main/screenshot.png)
