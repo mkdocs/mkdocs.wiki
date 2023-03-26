@@ -239,6 +239,16 @@ This plugin is build in top of [mdpo](https://mdpo.readthedocs.io/), allowing to
 
 ## Navigation & page building
 
+### [file-filter](https://github.com/DariuszPorowski/mkdocs-file-filter-plugin)
+
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-file-filter-plugin">
+
+`mkdocs-file-filter-plugin` allows you to exclude/include files using Unix-style wildcards (`globs`), regular expressions (`regexes`), `.mkdocsignore` (gitignore-style file), or Markdown/FrontMatter `tags` (or custom property) metadata. In addition, it supports navigation filtering (`nav:`) based on excludes and external config files with patterns/rules that can be injected based on environmental variables to serve outputs based on different environments, audiences, etc.
+
+- author: Dariusz Porowski [DariuszPorowski](https://github.com/DariuszPorowski)
+- links: [PyPI](https://pypi.org/project/mkdocs-file-filter-plugin) | [Github](https://github.com/DariuszPorowski/mkdocs-file-filter-plugin) | [Docs](https://github.com/DariuszPorowski/mkdocs-file-filter-plugin/blob/main/README.md)
+- installation: `pip install mkdocs-file-filter-plugin`
+
 ### [exclude](https://github.com/apenwarr/mkdocs-exclude)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdocs-exclude">
