@@ -1157,6 +1157,21 @@ Automatic documentation from sources, for MkDocs.
 - links: [Pypi](https://pypi.org/project/mkdocstrings/) \| [Github](https://github.com/pawamoy/mkdocstrings) \| [Docs](https://pawamoy.github.io/mkdocstrings)
 - installation: `pip install mkdocstrings`
 
+### [mkdoxy](https://github.com/JakubAndrysek/MkDoxy/)
+<img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkdoxy">
+
+**MkDocs + Doxygen** = easy documentation generator with **code snippets**.
+Generate documentation based od Doxygen comments and code snippets in your markdown files.
+
+- Features
+  - **Easy to use:** just add `mkdoxy` to your `mkdocs.yml` and config path to your project `src` folder.
+  - **Code snippets:** `mkdoxy` supports code snippets in your documentation. Just add `::: <project_name>.<command_name>` to your markdown file and `mkdoxy` will generate code just in the place where you want it. Inspired from [mkdocstrings](https://mkdocstrings.github.io/).
+  - **Multiple projects:** `mkdoxy` supports multiple projects. You can add multiple source folders and generate documentation for all of them. For example, you can generate documentation for your C++ project and your Python project like in [this example](https://mkdoxy-demo.kubaandrysek.cz/api/).
+  - **Custom API documentation structure** is allowed using Jinja2 templates. You can add your own templates and generate documentation in any structure you want. In the testing phase!
+- author: Jakub Andrýsek [JakubAndrysek](https://github.com/JakubAndrysek)
+- links: [Pypi](https://pypi.org/project/mkdoxy/) \| [Github](https://github.com/JakubAndrysek/MkDoxy/) \| [Docs](https://mkdoxy.kubaandrysek.cz/) \| [Demo](https://mkdoxy-demo.kubaandrysek.cz/)
+- installation: `pip install mkdoxy`
+
 ### [MkAutoDoc](https://github.com/tomchristie/mkautodoc)
 
 <img alt="PyPI - Downloads" src="https://img.shields.io/pypi/dm/mkautodoc">
