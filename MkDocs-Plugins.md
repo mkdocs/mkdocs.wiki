@@ -1,3 +1,10 @@
+The list of MkDocs plugins has moved:
+### &rarr; [Best of MkDocs](https://github.com/mkdocs/best-of-mkdocs) &larr;
+
+---
+
+<details><summary></summary>
+
 This page contains a list of some 3rd-party MkDocs plugins, organized in the following categories:
 
 <!-- A header list (TOC) has been added to the menu. But it's so long, soleaving this list -->
