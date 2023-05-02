@@ -4,7 +4,7 @@ Or you may get hints and useful information from the [Discussions](https://githu
 ## [MkDocs Themes](https://github.com/mkdocs/mkdocs/wiki/MkDocs-Themes)
 A collection of gorgeous third party themes built for MkDocs. Try them out, add your own!
 
-## [MkDocs Plugins](https://github.com/mkdocs/mkdocs/wiki/MkDocs-Plugins)
+## [MkDocs Plugins](https://github.com/mkdocs/best-of-mkdocs)
 A collection of third party plugins built for MkDocs. Try them out, add your own!
 
 ## [Mkdocs Deployments](https://github.com/mkdocs/mkdocs/wiki/Mkdocs-Deployments)
