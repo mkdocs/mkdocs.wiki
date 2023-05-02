@@ -1,4 +1,4 @@
-This page contains a list of some external MkDocs themes.  All these and more can be installed via pip. You can find additional themes on [Wheelodex](https://www.wheelodex.org/entry-points/mkdocs.themes/)
+This page contains a list of some external MkDocs themes. All these and more can be installed via pip. You can find additional themes on [Best-of-MkDocs page](https://github.com/mkdocs/best-of-mkdocs#-theming)
 
 ## [Cinder][cinder-link]
 [![MkDocs Cinder][cinder-image]][cinder-link]
