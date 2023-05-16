@@ -370,9 +370,6 @@ mkdocs-bootswatch
 mkdocs-minify-plugin
 ```
 
-You can also refer to this:\
-https://github.com/fu-sen/Railway-MkDocs
-
 You can use the [Docker-based web service](#docker-based-web-service) method on Railway as well, but the first deploy will show an application error because the `PORT` variable needs to be set. It will be displayed by deploying again after setting `PORT`.
 
 ## Render (render.com)
