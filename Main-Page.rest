@@ -1,0 +1,138 @@
+#Abstract
+
+A lot of people spend a lot of time trying to understand stock prices:  Are they predictable?  Are they random?  Can you make money by identifying trends?  Can you beat the market and make a fortune?
+
+A prevailing theory is that stock prices are essentially random walks; that is, no more predictable than a coin flip.  The amount a price goes up or down at any given moment might follow some pattern (small movement is more likely than large movement, for example), but whether that movement is up or down is basically random.  Now, what random means to mathematicians can get kind of complicated, but that’s another story.
+
+I thought it might be interesting to compare actual stock prices to a randomly-generated trend line.  After playing around with a spreadsheet and experimenting with different parameters, I produced the following two graphs:
+
+One of these graphs represents 200 days of prices of the Dow Jones Industrial average; the other represents a quantity that moves up or down randomly, by some random amount.  Figuring out how to get a good-looking random graph took some time, and is an interesting challenge in and of itself.
+
+So, can you tell which is the Dow and which is a coin toss?  More importantly, how much would you be willing to bet on it?
+
+The purpose of the exercise was to highlight a fundamental question  in economics and finance–are the valuations of things (like stocks and equities) predictable, or are they essentially random?  Can you beat the market, or is it all just a crap-shoot?
+
+I predicted that it would be hard for people to tell the stock prices from the random prices, thereby suggesting that stock prices are random.   I don’t claim that the exercise was rigorous or exhaustive, but the results seem to agree with my prediction:  54% thought Graph A was the stock market, and 46% though Graph B was the stock market.  Whichever is the correct answer, it doesn’t appear obvious.
+
+Some people noted that the variations of the two graphs make it easy to tell which was which.  Highlighted below, we see that Graph A has more places where the graph jumps or drops quickly; mathematically, this would be measured as variation.  But is this an indication of randomness or reality?
+What I found most interesting about the process was how challenging it was to make a sequence of numbers that were essentially “random” but looked like the stock market.  It was harder than I thought, and the few people who knew how I did it seemed to have an easier time picking the correct graph.
+
+## In Cryptocurrencies
+Cryptocurrencies such as Bitcoin rely on a proof-of-work system to validate transactions and prevent attacks or double-spending. A new proof-of-work is introduced which seems to be the first number theoretic proof-of-work unrelated to primes: it is based on a new metric associated to the Collatz algorithm whose natural generalization is algorithmically undecidable: the inflation propensity is defined as the cardinality of new maxima in a developing Collatz orbit. It is numerically verified that the distribution of inflation propensity slowly converges to a geometric distribution of parameter Unknown node type: fontUnknown node type: fontUnknown node type: fontUnknown node type: fontUnknown node type: fontUnknown node type: fontUnknown node type: fontUnknown node type: font
+ as the sample size increases. This pseudo-randomness opens the door to a new class of proofs-of-work based on congruential graphs.
+
+#Graphical abstract
+
+A decentralized electronic payment system relies on a ledger of transactions shared on a network. The decentralization of a transaction ledger raises the question of security and integrity of the ledger. In the original Bitcoin protocol, the problem of double-spending or alteration of the ledger is solved by the use of blockchain, a system that requires proof-of-work by a network of computers to confirm transactions. In cryptography, intensive computation as proof-of-work allows one party to verify with little computational effort that a counterparty has spent a large amount of computational effort. The concept was originally developed by Dwork and Naor (1992) as a spam prevention technique. Nakamoto (2008) used, for Bitcoin, a proof-of-work based on Back (2002). The protocol consists in finding a nonce value such that the application of the SHA-256 hashing algorithm to a combination of that nonce and a block of information gives a hash starting with series of zeroes by targetting a given threshold. The idea behind the proof-of-work allows one party to verify with little computational effort that a counterparty has spent a large amount of computational effort. The concept was originally developed by Dwork and Naor (1992) as a spam prevention technique. Nakamoto (2008) used, for Bitcoin, a proof-of-work based on Back (2002). The protocol consists in finding a nonce value such that the application of the SHA-256 hashing algorithm to a combination of that nonce and a block of information gives a hash starting with series of zeroes by targetting a given threshold. The idea behind the proof-of-work is that participants have an incentive to cooperate rather than to cheat because the computational power required to cheat is too large. However, as cryptocurrencies became more popular and diverse, an over-reliance on mainstream proof-of-work protocols, such as hashcash-SHA256, Ethash (Wood 2014) or hashcash-Scrypt based proof-of-work (Percival 2009) creates a new type of systemic risk in which a cryptographic breakdown would jeopardize cryptocurrencies that rely on these standard proofs-of-work. A weakness of proofs-of-work in cryptocurrency applications is the threat that a single individual (or a coordinated group) would be able to generate blocks faster than 50% of the network. In that case, this entity would completely control the blockchain-based validation system of transactions. In practice, attacks on hash functions could prevent new transactions or alter past ones. In financial markets, exchanges have the possibility to cancel trades in case of infrastructure breakdown or malfunction. By opposition, a systemic failure of the proof-of-work system in decentralized cryptocurrency markets could mean the destruction of the whole history of transactions. Potential risks clouding the proof-of-work system include innovation in technology, mathematics and cryptography that could compromise the existing protocols. Proofs-of-work entirely based on existing hash algorithms such as SHA-256 have been under stress in recent years. Rubin (2017) documented a well-known mining optimization (“ASIC-BOOST”) that allowed to mine Bitcoin blocks faster than the network average by taking advantage of a technical flaw in SHA-256. A specific optimization of the mining instruments allowed reducing the problem’s complexity by exploiting collision attacks on the SHA-256 hash algorithm. The multiplication of proofs-of-work help mitigate this type of hyper-specialized hardware attack. Bitcoin, Ethereum, Bitcoin Cash and Litecoin overwhelmingly dominate the market capitalization of minable coins. Such concentration of the volumes into a few cryptocurrencies represent equally a significant systemic risk. When looking at the top 25 cryptocurrencies by diluted market capitalization (see Table 1), eight of them use Scrypt as underlying hash algorithm for proof-of-work. Introducing new types of proof-of-work is needed to help networks diversifying the protocols in case of increased concentration of hyper-specialized computational power.
+![](https://www.mdpi.com/jrfm/jrfm-14-00361/article_deploy/html/images/jrfm-14-00361-g003.png)
+Table 1. The 25 top cryptocurrencies as of 15 October 2018 as can be seen on https://onchainfx.com/v/SMT45r.
+
+So, even though there exist hundreds of different hash functions already, more diversification of proofs-of-work could further mitigate cryptographic risks and improve robustness of the nascent crypto-economy. Several types of proof-of-work have been designed using new hash functions, such as prime numbers verification (King 2013), graph-theoretic proof-of-work (Tromp 2015) or proof-of-work based on the generalized birthday problem (Biryukov and Khovratovich 2017). Post-quantum algorithms are currently being developed in the field of security, see, for example, Bae et al. (2017). In particular, Kiktenko et al. (2018) propose a quantum-safe blockchain that utilizes quantum key distribution. The application presented in the following sections seems to be the first documented attempt to establish a number theoretic proof-of-work unrelated to primes. The hash proposed is based on properties of the Collatz algorithm. In order to describe this algorithm, consider the following function from N0
+ to N0
+:
+T(x)={x/2(3x+1)/2ifxisevenifxisodd
+(1)
+Now, apply the following iterate of T:
+{T0(x)=xT(k+1)(x)=T(Tk(x))
+(2)
+The Collatz conjecture states that ∀x∈N0,∃afiniteksuchthatTk(x)=1
+. Lagarias (2010) uses the following terminology: the “total stopping time” is defined as σ∞(x)=inf{k:Tk(x)=1}
+. The “stopping time” σ(x)
+ is inf{k:Tk(x)<x}
+. The “gamma value” is defined as γ(x)=σ∞(x)log(x)
+.
+For instance, let us consider the case for x=3
+:
+⎧⎩⎨⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪T0(3)=3,T1(3)=(3×3+1)/2=5,T2(3)=(5×3+1)/2=8,T3(3)=8/2=4,T4(3)=4/2=2,T5(3)=2/2=1.
+(3)
+In this example, the Collatz sequence1 is {3,5,8,4,2,1}
+ and σ∞(3)
+ equals to 5 while σ(3)=4
+. By definition, the value of σ∞(x)
+ depends on the starting point of the algorithm. For example ∀ α
+ ∈ N0
+, σ∞(2α)=α
+ as
+Tα(2α)=1.
+(4)
+Analyzing the total stopping time ∀ x ∈ N0�0 has proven challenging: the lack of clear patterns and the absence of an analytical shortcut to estimate σ∞(x)�∞(�) have left practitioners with numerical methods to compute it and verify the conjecture. e Silva (2010) proved computationally that the conjecture holds up until x=20×258�=20×258. Current computational capabilities have allowed confirming the conjecture for very large numbers. For example, Honda et al. (2017) introduced a GPU-based method to verify the Collatz algorithm. The authors could verify 1.31e12 64-bit numbers per second. A probabilistic approach is also a frequent workaround to justify the validity of the Collatz conjecture: assuming function Tk(x)��(�) is “random enough”, Crandall (1978) showed that half of the time, the next number in the sequence will be (3x+1)/2(3�+1)/2, then for the next iteration, 1/4 of the time it will be (3x+1)/4(3�+1)/4, then for the next iteration, 1/8 of the time it will be (3x+1)/8(3�+1)/8 and so on so that the average growth in the sequence will be (32)1/2(34)1/4(38)1/8(316)1/16(332)1/32⋯=34<1(32)1/2(34)1/4(38)1/8(316)1/16(332)1/32⋯=34<1. Terras (1976) demonstrated that the set of integers {x:- x has stopping time ≤ k} has a limiting asymptotic density F(k)�(�) with F(k)→1�(�)→1 as k→∞�→∞. These elements tend to indicate that Tk(x)��(�) does not diverge to infinity as k grows. Using Minsky (1961) machines, Conway (1972) showed that a problem generalizing the Collatz conjecture is not algorithmically decidable. Kurtz and Simon (2007) extended the proof to show that this generalization is Π20Π02 complete. If the problem is truly algorithmically undecidable, then no information about the future inflation of the Collatz map is passed from one step k to the next step k+1�+1. To explore that hypothesis and the properties of this “pseudo-randomness”, let us define the inflation propensity of order K ξ(x,K)�(�,�) as the cardinality of the set of steps that lead to a number strictly larger than all previous numbers in the same sequence:
+
+ξ(x,K)=card{k:Tk(x)>max(Mx,k)},k=1,…,k,…K,�(�,�)=card�:��(�)>max(��,�),�=1,…,�,…�,
+
+(5)
+
+where Mx,k={T0(x),T1(x),…,Tk−1(x)}��,�=�0(�),�1(�),…,��−1(�). ξ(x,σ∞(x))�(�,�∞(�)) is a particular case. For the ease of notation: ξ(x)=ξ(x,σ∞(x))�(�)=�(�,�∞(�)). In the above example of x=3�=3, ξ(3)=2�(3)=2. Indeed, the set of numbers strictly larger than the previous maxima in the sequence are {5,8}{5,8} so that ξ(3)=card{5,8}=2�(3)=card{5,8}=2. In the other example presented supra with x=2α�=2�, ξ(2α)=0�(2�)=0 ∀ α� ∈ N0�0 since no number in their sequences can be strictly larger than the initial one.
+
+This research paper investigates the distribution of ξ(x)�(�), the inflation propensity as a deterministic variable that resembles a random behavior. If past maxima anywhere in the sequence are independent from new maxima later computed in that orbit, we should have that ξ(x)∼G(ρ)�(�)∼G(�), a geometric distribution of parameter ρ� with density f(ξ(x)=y)=ρy(1−ρ)�(�(�)=�)=��(1−�). The interests of fitting a density distribution to ξ(x)�(�) are multiple. First, in absence of proof of the Collatz conjecture, numerical analysis of the problem stays relevant towards resolving the question. Second, by properly addressing the behavior of the series for large numbers, one can help anticipate the computational challenges related to exploring the orbits of the Collatz map. Third, identifying pseudo-random behavior of Collatz inflation propensity directly leads to a new class of proofs-of-work for blockchain applications. The remainder of this document is built as follows. The next section discusses the empirical distributions of σ∞(x)�∞(�), σ(x)�(�) and ξ(x)�(�) ∀ x ∈ N0�0. The third section details the observed density of ξ(x)�(�). The density parameter of a geometric distribution is estimated using all natural numbers up to 1×1011×1011 as sample. The fourth section presents a new proof-of-work based on inflation propensity, while the last section is a conclusion.
+
+2. Inflation Propensity
+
+Lagarias (1985) describes the 3x+13�+1 conjecture as “a deterministic process that simulates random behavior” and goes further to mention that the problem seems “structureless”. Urvoy (2001) formally proves the non-regularity of the Collatz’s graph. As a visual illustration of this “structurelessness”, the total stopping time for the first 1×106×106 natural numbers as a function of their value is presented in Figure 1. The equally “structureless” empirical distribution of the total stopping time for the same numbers is presented in Figure 2. In this context, “structureless” means that it is impossible to anticipate the frequency of the total stopping time. This is unfortunate since it means observing the total stopping times over a region of N0�0 gives no information whatsoever on the Collatz problem apart from strictly verifying its convergence. The mean of the total stopping time totally depends on the region over which it is computed, and, even when considering a closed subset of N0�0, the distribution of the total stopping time appears to be erratic and does not seem to follow any regular pattern. As such, the total stopping time has no apparent statistical properties that could be useful in applications such as, for instance, generating random numbers.
+
+
+
+Figure 2. “Structureless” distribution of the total stopping time for the first 1×106
+ natural numbers.
+Precisely because the Collatz graph is non-regular, its complexity gives rise to a pseudo-random behavior. Nichols (2018) and Kontorovich and Lagarias (2010) explore similarities between the Collatz model and the following dynamical system:
+log2TK(x)≈log2x−K+b3∑k=0KYk,
+(6)where b3
+ is a constant and Yk
+ are IID (independent and identically distributed) Bernouilli random variables. The stochastic models predict that all orbits converge to a bounded set and that the total stopping time σ∞(x)
+ for the 3x+1
+ map of random starting point x is about 6.95212 logx
+ steps, as x→∞
+ have a normal distribution centered around that value. The authors point out that a suitable scaling limit for the trajectories is a geometric Brownian motion. This approach is extended in the current research in order to find a discrete metric that could exhibit some type of consistency and is independent from the starting point x. If a geometric Brownian motion can properly describe trajectories of large orbits, it means its Markov property can be exploited: each marginal step in the orbit is independent from the previous step. As a consequence, the probability to find new maxima after any random point Tk(x)
+ of a large orbit does not depend on how many new maxima were discovered before that point. In other words, for any x>>4
+ ∈ N
+:
+P(ξ(x)>M∣ξ(x)≥ξ(x,k))=P(ξ(x)>M−ξ(x,k)),
+(7)where M>ξ(x,k)
+ and M∈N
+. If the inflation propensity is memoryless as described by Equation (7), it directly implies that the density f(ξ(x)=y)
+ follows a geometric distribution. It would mean that
+f(ξ(x)=y)=ρy(1−ρ)
+(8)with ρ
+ ∈ ]0;1[
+ and y ∈ N
+. The moment generating function is
+μn=Li−n(ρ)−ρLi−n(ρ),
+(9)where Lin(ρ)
+ is the nth polylogarithm of ρ
+ and
+ρˆ=μ11+μ1
+(10)is the corresponding estimator of ρ
+ based on Equation (9). It is also the maximum likelihood estimator. The empirical distribution of ξ(x)
+ defined in (5) is presented in Figure 3. The next step is to test the hypothesis that ξ(x)∼G(ρ)
+.
+
+Figure 3. Quasi-geometric distribution of the inflation propensity for the first 1×106
+ natural numbers.
+3. Empirical Results
+The samples consist in the first 1 ×108
+, 1 ×109
+, 1 ×1010
+ and 1 ×1011
+ positive integers. For each sample, the maximum likelihood estimator of ρ
+ is computed, then tests are performed to see if elements of the distribution follow a geometric distribution of parameter ρ
+:
+H0:P(ξ(x)=n)=(1−ρ)n−1ρ∀n=1,…,q
+(11)
+H1:P(ξ(x)=n)≠(1−ρ)n−1ρ∀n=1,…,q
+(12)where q∈[0,N]
+ and N is the largest observed maximum in the sample. When q=N
+, the entire distribution is tested for goodness of fit with a geometric distribution of parameter ρˆ
+. The tests are performed using Pearson’s χ2
+ test at a 10% confidence level. Table 2 summarizes the results of the tests. As the sample size increases, the hypothesis is not rejected when it comes to considering the first quantiles of the distribution. For the last sample (1 ×1011
+), the hypothesis that the distribution of the inflation propensity follows a geometric distribution cannot be rejected up to the 91th percentile, compared to the 49th percentile for the 1 ×109
+ sample. Computational limitations prevent at this stage investigating larger sample sizes so that the geometric behavior of the inflation propensity over the entire domain (N0
+) needs to be conjectured. Interestingly, the estimator for ρ
+ seems also to converge to a given value as the size of the sample increases and is very close to π−13
+, which is coincidentally the solution to the equation 3x+1=π
+ (see Figure 4). Table A1 in Appendix A indicates the distribution of inflation propensities for the first 1 ×1011
+ integers.
+
+Figure 4. ρˆ
+ as a function of the sample size (log10-scale).
+Table 2. Pearson’s χ2
+ tests for goodness of fit with a geometric distribution.
+
