@@ -225,3 +225,73 @@ See the [example repo] for a complete working example. Details are provided in t
 
 [example repo]: https://github.com/waylan/mkdocs-theme_dir-example
 [README]: https://github.com/waylan/mkdocs-theme_dir-example#an-example-mkdocs-custom-theme_dir
+
+## Implementing the Abbreviation Extension's Glossary Option
+
+This hook reads the file `/includes/abbreviations.yaml` into a dictionary and then inserts it
+into the MkDocs configuration for `abbr`'s 'glossary` option. You can change the file path (`abbr_path`)
+to fit your needs.
+
+**abbr_import.py**:
+
+```python
+"""
+Import a glossary to the abbreviations plugin by reading a YAML file
+and passing it to the `glossary` option for `abbr`.
+
+This option is added in Python Markdown 3.7.
+"""
+
+import yaml
+from mkdocs.config import Config
+from pathlib import Path
+from packaging.version import parse as parse_version
+import markdown
+import logging
+
+log = logging.getLogger(f"mkdocs.plugins.{__name__}")
+
+abbr_path = '/includes/abbreviations.yaml'
+
+
+def on_config(config: Config, **kwargs):
+    """Run when MkDocs parses the 'mkdocs.yml' file
+
+    :param config: The MkDocs configuration object
+    :type config: Config
+    :return: The MkDocs configuration object
+    :rtype: Config
+    """
+    try:
+        if ('abbr' in config['markdown_extensions'] and
+                parse_version(markdown.__version__) >= parse_version("3.7")):
+            definitions_file = Path('..' + abbr_path)
+
+            doc_folder = Path(config.data.get("docs_dir"))
+            definitions_file = doc_folder.joinpath(definitions_file).resolve()
+
+            # Load definitions from file
+            with open(definitions_file, 'r', encoding='utf-8') as f:
+                # importing the YAML file as a dictionary
+                abbr_plugin = yaml.safe_load(f)
+                if 'abbr' not in config['mdx_configs']:
+                    config['mdx_configs']['abbr'] = {}
+
+                # Because extensions are loaded again by Python Markdown
+                # altering the MkDocs configuration for the extension
+                # allows the glossary to be consistently applied.
+                config['mdx_configs']['abbr']['glossary'] = abbr_plugin
+
+                log.info('Loaded: ' + abbr_path)
+    except FileNotFoundError:
+        log.warning("Could not find " + abbr_path)
+
+    return config
+```
+
+**mkdocs.yaml**:
+
+```yaml
+hooks:
+  - abbr_import.py
+```
