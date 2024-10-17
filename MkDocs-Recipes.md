@@ -229,7 +229,7 @@ See the [example repo] for a complete working example. Details are provided in t
 ## Implementing the Abbreviation Extension's Glossary Option
 
 This hook reads the file `/includes/abbreviations.yaml` into a dictionary and then inserts it
-into the MkDocs configuration for `abbr`'s 'glossary` option. You can change the file path (`abbr_path`)
+into the MkDocs configuration for `abbr`'s `glossary` option. You can change the file path (`abbr_path`)
 to fit your needs.
 
 **abbr_import.py**:
