@@ -1,1 +1,1 @@
-Артем я тебя вижу!
+Everyone can edit this. Fix it
