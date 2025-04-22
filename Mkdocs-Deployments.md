@@ -19,9 +19,14 @@ mkdocs-bootswatch
 mkdocs-minify-plugin
 ```
 
-**runtime.txt**:
+**runtime.txt** (build system V1):
 ```
 3.7
+```
+
+**runtime.txt** (build system V2):
+```
+3.11.5
 ```
 
 You can also refer to this:\
