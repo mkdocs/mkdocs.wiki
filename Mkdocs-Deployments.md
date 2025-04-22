@@ -441,6 +441,10 @@ https://replit.com/@balloonvendor/mkdocs-e
 
 [▲Vercel](https://vercel.com/)
 
+As of April 2025, the following methods may not work. For more information, see:
+
+https://github.com/fu-sen/Vercel-MkDocs/issues/1
+
 In the past it was the name `ZEIT Now`(old domain: `now.sh`, Currently unavailable).
 You may have known.
 
