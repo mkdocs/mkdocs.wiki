@@ -505,7 +505,7 @@ neocities push site
 ```
 
 **.github/workflows/deploy.yaml** (use GitHub Actions):  
-There are several other CLIs. Use [neocel](https://github.com/kognise/neocel) as an example
+This example uses [deploy-to-neocities](https://github.com/bcomnes/deploy-to-neocities).
 
 ```
 name: Deploy Website
@@ -515,17 +515,16 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: 3.x
-      - run: pip install -r requirements.txt
-      - run: mkdocs build
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
-      - run: npm install -g neocel
+          node-version: lts/*
+      - run: pip install -r requirements.txt
+      - run: mkdocs build
       - run: cp site/404.html site/not_found.html
-      - run: neocel -d site -t ${{ secrets.NEOCITIES_API_KEY }} -y
+      - uses: bcomnes/deploy-to-neocities@v3
+        with:
+          api_key: ${{ secrets.NEOCITIES_API_KEY }}
+          dist_dir: site
 ```
 
 You can also refer to this:\
