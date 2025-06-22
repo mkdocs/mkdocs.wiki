@@ -489,6 +489,49 @@ In addition to the ones listed here,
 you can also upload (deploy) the inside of `site/` built with `mkdocs build` to publish the site,  
 The choices are huge!
 
+### Nekoweb
+
+https://nekoweb.org/
+
+You can publish using NekoUp.:
+
+https://codeberg.org/GiikiS2/NekoUp
+
+Therefore:
+
+```
+mkdocs build
+nekoup -p site
+rm nekoup.zip
+```
+
+Note: On Windows, please generate a 'nekoup.zip' in advance.
+
+**.github/workflows/deploy.yaml** (use GitHub Actions):  
+This example uses [ddeploy2nekoweb](https://github.com/indiefellas/deploy2nekoweb).
+
+```
+name: Deploy Website
+on: [push]
+jobs:
+  deploy:
+    runs-on:  macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - run: pip install -r requirements.txt
+      - run: mkdocs build
+      - run: cp site/404.html site/not_found.html
+      - uses: indiefellas/deploy2nekoweb@v4
+        with:
+          nekoweb-api-key: ${{ secrets.NEKOWEB_API_KEY }}
+          nekoweb-folder: '.'
+          directory: 'site'
+```
+
+You can also refer to this:\
+https://github.com/fu-sen/Nekoweb-MkDocs
+
 ### Neocities
 
 https://neocities.org/
