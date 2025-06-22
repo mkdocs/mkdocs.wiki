@@ -525,6 +525,7 @@ jobs:
       - uses: indiefellas/deploy2nekoweb@v4
         with:
           nekoweb-api-key: ${{ secrets.NEKOWEB_API_KEY }}
+          nekoweb-cookie: ${{ secrets.NEKOWEB_COOKIE }}
           nekoweb-folder: '.'
           directory: 'site'
 ```
