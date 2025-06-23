@@ -489,6 +489,40 @@ In addition to the ones listed here,
 you can also upload (deploy) the inside of `site/` built with `mkdocs build` to publish the site,  
 The choices are huge!
 
+### FTP / FTPS
+
+
+**.github/workflows/deploy.yaml** (use GitHub Actions):  
+This example uses [FTP Deploy](https://github.com/marketplace/actions/ftp-deploy).
+
+```
+name: Deploy Website
+on: [push]
+jobs:
+  deploy:
+    runs-on:  macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - run: pip install -r requirements.txt
+      - run: mkdocs build
+      - run: cp site/404.html site/not_found.html
+      - uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ${{ secrets.FTP_PROTOCOL }}
+          local-dir: ./site/
+          server-dir: ${{ secrets.FTP_SERVERDIR }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+```
+
+You can also refer to this:\
+https://github.com/fu-sen/FTP-MkDocs
+
 ### Nekoweb
 
 https://nekoweb.org/
@@ -508,7 +542,7 @@ rm nekoup.zip
 Note: On Windows, please generate a 'nekoup.zip' in advance.
 
 **.github/workflows/deploy.yaml** (use GitHub Actions):  
-This example uses [ddeploy2nekoweb](https://github.com/indiefellas/deploy2nekoweb).
+This example uses [deploy2nekoweb](https://github.com/indiefellas/deploy2nekoweb).
 
 ```
 name: Deploy Website
