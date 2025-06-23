@@ -506,7 +506,6 @@ jobs:
         uses: actions/checkout@v4
       - run: pip install -r requirements.txt
       - run: mkdocs build
-      - run: cp site/404.html site/not_found.html
       - uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
