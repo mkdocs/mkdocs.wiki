@@ -222,41 +222,6 @@ There is a minimal project for that:
 
 https://gitlab.com/pages/mkdocs
 
-## Glitch
-
-http://glitch.com/
-
-Sites built from April 2021 can be treated as static sites. This is also possible with MkDocs.
-
-**package.json**:
-```
-{
-  "glitch": {
-    "projectType": "generated_static"
-  }
-}
-```
-
-When you add `requirements.txt`, Glitch will no longer handle `Static Sites`.  
-So include the `pip install` command in your `package.json`.  
-and you need to build using `mkdocs build` and refer to it using Python http server etc.  
-The `mkdocs serve` is very heavy and this is not for public use!  
-Note that Glitch is also involved in changing files.
-
-**package.json**:
-```
-{
-  "scripts": {
-    "start": "pip3 install --user mkdocs && mkdocs build && cd site && python3 -m http.server"
-  }
-}
-```
-
-A project that reflects these:
-https://glitch.com/edit/#!/mkdocs-p
-
-There are other MkDocs projects, but they don't reflect the latest specs.
-
 ## Google App Engine
 
 https://cloud.google.com/appengine
@@ -441,6 +406,23 @@ If you select **Python** as the Repl language, you can install it from **Package
 
 You can also refer to this (Bash):  
 https://replit.com/@balloonvendor/mkdocs-e
+
+## sourcehut pages
+
+[sourcehut](https://sourcehut.org/)  
+[sourcehut pages](https://srht.site/)
+
+When building with [hut](https://sr.ht/~xenrox/hut/):
+
+```
+mkdocs build
+tar -C site -cvz . > site.tar.gz
+hut pages publish -d username.srht.site site.tar.gz
+```
+
+or you can do automated builds and deployments from a Git repository.
+
+<https://git.sr.ht/~sircmpwn/pages.sr.ht-examples/tree/master/item/debian_mkdocs.yml>
 
 ## Vercel
 
