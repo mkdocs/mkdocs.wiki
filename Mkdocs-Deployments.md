@@ -491,7 +491,6 @@ The choices are huge!
 
 ### FTP / FTPS
 
-
 **.github/workflows/deploy.yaml** (use GitHub Actions):  
 This example uses [FTP Deploy](https://github.com/marketplace/actions/ftp-deploy).
 
@@ -607,6 +606,38 @@ jobs:
 
 You can also refer to this:\
 https://github.com/fu-sen/Neocities-MkDocs
+
+### SFTP
+
+**.github/workflows/deploy.yaml** (use GitHub Actions):  
+This example uses [sftp-upload-action](https://github.com/wangyucode/sftp-upload-action).
+
+```
+name: Deploy Website
+on: [push]
+jobs:
+  deploy:
+    runs-on:  macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - run: pip install -r requirements.txt
+      - run: mkdocs build
+      - uses: wangyucode/sftp-upload-action@v2.0.4
+        with:
+          host: ${{ secrets.SFTP_HOST }}
+          port: ${{ secrets.SFTP_PORT }}
+          username: ${{ secrets.SFTP_USERNAME }}
+          password: ${{ secrets.SFTP_PASSWORD }}
+          privateKey: ${{ secrets.SFTP_PRIVATEKEY }}
+          passphrase: ${{ secrets.SFTP_PASSPHASE }}
+          localDir: ./site/
+          remoteDir: ${{ secrets.SFTP_REMOTEDIR }}
+          exclude: '.git'
+```
+
+You can also refer to this:\
+https://github.com/fu-sen/SFTP-MkDocs
 
 ### Surge (surge.sh)
 
