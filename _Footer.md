@@ -7,3 +7,5 @@ Fix it.
 hehe i can edit it
 :D
 lol
+
+Guys, do not do ``print(chr(sum(range(ord(min(str(not())))))))`` in Python!
