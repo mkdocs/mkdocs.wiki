@@ -537,13 +537,22 @@ jobs:
       - run: pip install -r requirements.txt
       - run: mkdocs build
       - run: cp site/404.html site/not_found.html
-      - uses: indiefellas/deploy2nekoweb@v4
+      - run: mkdir public
+      - env:
+         NEKOWEB_DIRECTORY: ${{ secrets.NEKOWEB_DIRECTORY }}
+        run: mkdir public/$NEKOWEB_DIRECTORY
+      - env:
+         NEKOWEB_DIRECTORY: ${{ secrets.NEKOWEB_DIRECTORY }}
+        run: cp -R site/* public/$NEKOWEB_DIRECTORY/
+      - uses: indiefellas/deploy2nekoweb@main
         with:
           nekoweb-api-key: ${{ secrets.NEKOWEB_API_KEY }}
           nekoweb-cookie: ${{ secrets.NEKOWEB_COOKIE }}
-          nekoweb-folder: '.'
-          directory: 'site'
+          directory: 'public'
 ```
+
+Nekoweb will support Multi-site support from July 25, 2025, and the directory configuration has changed.\
+Here we are using a new directory configuration.
 
 You can also refer to this:\
 https://github.com/fu-sen/Nekoweb-MkDocs
