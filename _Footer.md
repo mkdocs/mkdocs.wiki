@@ -14,3 +14,5 @@ I wuz here
 
 
 HIIHIHIIIHI
+
+![rickroll-roll](https://github.com/user-attachments/assets/0ab6f0fd-c7b7-4a45-a2c9-df976bd79351)
