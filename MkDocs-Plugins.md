@@ -1627,6 +1627,20 @@ Mkdocs plugin to embed plotly charts to your pages using the plotly JSON export.
 - links: [PyPi](https://pypi.org/project/mkdocs-plotly-plugin/) \| [Github](https://github.com/haoda-li/mkdocs-plotly-plugin) \| [Docs](https://haoda-li.github.io/mkdocs-plotly-plugin/)
 - installation: `pip install mkdocs-plotly-plugin`
 
+### [mkdocs-excel-plugin](https://github.com/Wangjunyu/mkdocs-excel-plugin)
+
+  [![PyPI 
+  version](https://badge.fury.io/py/mkdocs-excel-plugin.svg)](https://badge.fury.io/py/mkdocs-excel-plugin)
+
+  A MkDocs plugin that renders Excel files as beautiful HTML tables with complete style preservation including
+  colors, fonts, borders, and merged cells.
+
+  *   author: Wangjunyu [Wangjunyu](https://github.com/Wangjunyu)
+  *   links: [PyPI](https://pypi.org/project/mkdocs-excel-plugin/) |
+  [Github](https://github.com/Wangjunyu/mkdocs-excel-plugin) |
+  [Docs](https://github.com/Wangjunyu/mkdocs-excel-plugin#readme)
+  *   installation: `pip install mkdocs-excel-plugin`
+
 ## Other
 
 ### [mkdocs-tooltips](https://roipoussiere.frama.io/mkdocs-tooltips/)
