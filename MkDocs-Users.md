@@ -22,7 +22,6 @@ A collection of projects using MkDocs. Please add more!
 - [ElectionGuard](https://www.electionguard.vote/) - Open source voting software development kit ([repo](https://github.com/microsoft/electionguard))
 - [failprint](https://pawamoy.github.io/failprint) - Run a command, print its output only if it fails
 - [FastAPI](https://fastapi.tiangolo.com/) - FastAPI framework, high performance, easy to learn, fast to code, ready for production
-- [Fastlane](https://docs.fastlane.tools/) - Automate building and releasing your mobile apps
 - [git-changelog](https://pawamoy.github.io/git-changelog) - Automatic Changelog generator using Jinja2 templates
 - [GlusterFS](https://github.com/gluster/glusterdocs) - scalable network filesystem
 - [HexGear Studio](https://hexgear.gitlab.io) - HexGear Studio develops involved storylines and
