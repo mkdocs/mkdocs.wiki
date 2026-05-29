@@ -29,10 +29,6 @@ mkdocs-minify-plugin
 3.11.5
 ```
 
-You can also refer to this:\
-https://github.com/fu-sen/CloudflarePages-MkDocs
-
-
 ## Cloudflare Workers (Workers Site)
 
 https://developers.cloudflare.com/workers/platform/sites
@@ -210,9 +206,6 @@ jobs:
 ```
 
 Set **Pages** in Project's **Settings**.
-
-You can also refer to this:\
-https://github.com/fu-sen/GitHubPgaes-MkDocs
 
 ## GitLab Pages
 
@@ -404,9 +397,6 @@ mkdocs-minify-plugin
 
 If you select **Python** as the Repl language, you can install it from **Package** in the sidebar instead.
 
-You can also refer to this (Bash):  
-https://replit.com/@balloonvendor/mkdocs-e
-
 ## sourcehut pages
 
 [sourcehut](https://sourcehut.org/)  
@@ -461,10 +451,6 @@ mkdocs-minify-plugin
 You do not have to change the build settings from the initial state. Vercel will refer to **package.json** instead.\
 Now `vercel dev`, `vercel` and `vercel --prod` will work.
 
-You can also refer to this:\
-https://github.com/fu-sen/Vercel-MkDocs
-
-
 ## Servers that can publish Static Sites
 
 In addition to the ones listed here,  
@@ -500,9 +486,6 @@ jobs:
             **/.git*
             **/.git*/**
 ```
-
-You can also refer to this:\
-https://github.com/fu-sen/FTP-MkDocs
 
 ### Nekoweb
 
@@ -554,9 +537,6 @@ jobs:
 Nekoweb will support Multi-site support from July 25, 2025, and the directory configuration has changed.\
 Here we are using a new directory configuration.
 
-You can also refer to this:\
-https://github.com/fu-sen/Nekoweb-MkDocs
-
 ### Neocities
 
 https://neocities.org/
@@ -595,9 +575,6 @@ jobs:
           dist_dir: site
 ```
 
-You can also refer to this:\
-https://github.com/fu-sen/Neocities-MkDocs
-
 ### SFTP
 
 **.github/workflows/deploy.yaml** (use GitHub Actions):  
@@ -626,9 +603,6 @@ jobs:
           remoteDir: ${{ secrets.SFTP_REMOTEDIR }}
           exclude: '.git'
 ```
-
-You can also refer to this:\
-https://github.com/fu-sen/SFTP-MkDocs
 
 ### Surge (surge.sh)
 
@@ -662,6 +636,3 @@ jobs:
       - run: npm i -g surge
       - run: surge site --token ${{ secrets.SURGE_TOKEN }}
 ```
-
-You can also refer to this:\
-https://github.com/fu-sen/Surge-MkDocs
